@@ -57,7 +57,7 @@ So geht nichts verloren:
 1. Firebase-Projekt anlegen, unter **Authentication → Anmeldemethode** den Anbieter **E-Mail/Passwort** aktivieren und unter **Nutzer** das Konto `gruppe@fapla.app` mit dem Seitenpasswort anlegen.
 2. **Authentication → Einstellungen → Autorisierte Domains:** `manufroschi.github.io` ergänzen.
 3. **Firestore** anlegen (Produktionsmodus, z. B. `europe-west3`) und den Inhalt von `firestore.rules` unter **Regeln** veröffentlichen.
-4. Web-App registrieren und die Werte als GitHub-Repo-Variablen (Settings → Secrets and variables → Actions → Variables) eintragen: `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID`. Lokal: `.env.local` nach `.env.example`.
+4. Web-App registrieren und die Werte in `.env.production` eintragen (erledigt für Projekt `fapla-3caaa`). `npm run dev` läuft ohne diese Datei im lokalen Modus; zum Testen gegen Firebase `.env.local` nach `.env.example` anlegen.
 
 Lokal testen mit Emulator: `firebase emulators:start --only auth,firestore --project demo-fapla` und `VITE_FIREBASE_EMULATOR=1` setzen.
 
