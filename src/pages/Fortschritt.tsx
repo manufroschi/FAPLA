@@ -115,7 +115,18 @@ export default function Fortschritt() {
                       {kp.nummer}. {kp.titel}
                     </Link>
                   </td>
-                  <td>{kp.status === 'inhalt' ? (f.gelesen[kp.nummer] ? '✓' : '○') : '–'}</td>
+                  <td>
+                    {kp.status === 'inhalt' ? (
+                      <>
+                        {f.gelesen[kp.nummer] ? '✓ ' : ''}
+                        <span className="klein">
+                          {Object.keys(f.gelesen).filter((x) => x.startsWith(`${kp.nummer}:`) && f.gelesen[x]).length}/{(kp.body.match(/^#{2,3}\s/gm) ?? []).length} Abschnitte
+                        </span>
+                      </>
+                    ) : (
+                      '–'
+                    )}
+                  </td>
                   <td>
                     <Stapel ids={ids} f={f} />
                   </td>

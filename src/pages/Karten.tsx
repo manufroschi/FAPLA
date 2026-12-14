@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { begriffNach, kapitel, karten } from '../data';
+import { begriffNach, formelNach, kapitel, karten } from '../data';
 import type { Karte } from '../types';
 import { ANZAHL_FAECHER, STUFEN, bewerteKarte, istFaellig, useStore, type Stufe } from '../store';
 import Html from '../components/Html';
@@ -30,7 +30,8 @@ function mischen<T>(a: T[]): T[] {
 const umschalten = <T,>(liste: T[], x: T, an: boolean) => (an ? [...liste, x] : liste.filter((y) => y !== x));
 
 export default function Karten() {
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
+  const formelFilter = params.get('f');
   const { f, setze } = useStore();
   const kapMitKarten = kapitel.filter((k) => karten.some((x) => x.kapitel === k.nummer));
   const alleKap = kapMitKarten.map((k) => k.nummer);
@@ -57,12 +58,17 @@ export default function Karten() {
     if (k) setAuswahl([k]);
     const m = params.get('modus') as Modus | null;
     if (m) setModus(m);
-  }, [params]);
+    if (params.get('f')) {
+      setModus('alle');
+      setAuswahl(alleKap);
+    }
+  }, [params]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const kandidaten = useMemo(() => {
     const q = suche.trim().toLowerCase();
     return karten.filter((k) => {
       if (!auswahl.includes(k.kapitel)) return false;
+      if (formelFilter && !k.formeln?.includes(formelFilter)) return false;
       if (typen.length && !typen.includes(String(k.typ))) return false;
       const s = f.karten[k.id];
       if (faecherWahl.length && !faecherWahl.includes(s?.fach ?? 0)) return false;
@@ -76,7 +82,7 @@ export default function Karten() {
       if (modus === 'schwer') return !!s && (s.fach <= 2 || s.falsch > s.richtig);
       return true;
     });
-  }, [auswahl, typen, faecherWahl, suche, modus, f]);
+  }, [auswahl, typen, faecherWahl, suche, modus, f, formelFilter]);
 
   const faecher = useMemo(() => {
     const z = Array(ANZAHL_FAECHER + 1).fill(0);
@@ -275,6 +281,20 @@ export default function Karten() {
         </p>
       )}
 
+      {formelFilter && (
+        <p className="filter-hinweis">
+          Nur Karten zur Formel <strong>{formelNach.get(formelFilter)?.name ?? formelFilter}</strong>{' '}
+          <button
+            className="leise"
+            onClick={() => {
+              params.delete('f');
+              setParams(params);
+            }}
+          >
+            ✕ Filter aufheben
+          </button>
+        </p>
+      )}
       <div className="auswahl-box">
         <h3>
           Kapitel{' '}
