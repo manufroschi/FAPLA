@@ -1,0 +1,9 @@
+[
+  {
+    "id": "u1-rop", "kapitel": 1, "typ": "rechnung", "titel": "Return on Planning berechnen",
+    "aufgabe": "100 Projekttage à 800 €, Gemeinkostensatz 1,25, Sondereinzelkosten 20.000 €. N₀ = 5 Mio. €, andere Leistungen 280.000 €, Investitionen 1,6 Mio. €. Berechne den ROP.",
+    "daten": null, "loesung": "ROP = 1,5",
+    "schritte": ["E = 100 · 800 = 80.000 €", "PK = 80.000 · 1,25 + 20.000 = 120.000 €", "PN_abs = 5.000.000 · 120.000 / 2.000.000 = 300.000 €", "PM = 300.000 − 120.000 = 180.000 €", "ROP = 180.000 / 120.000 = 1,5"],
+    "quelle": "Folie", "formeln": ["return-on-planning"]
+  }
+]

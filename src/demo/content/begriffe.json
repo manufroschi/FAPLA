@@ -1,0 +1,8 @@
+[
+  { "id": "planung", "begriff": "Planung", "kapitel": 1, "abschnitt": "planung-und-planungsanlass", "kurz": "Gedankliche Vorwegnahme der künftigen Realität – Entwurf eines anforderungsgerechten Plans.", "verwandt": ["planungsgrundfaelle"] },
+  { "id": "planungsgrundfaelle", "begriff": "Planungsgrundfälle", "kapitel": 1, "abschnitt": "planungsgrundfaelle", "kurz": "Neuplanung (Greenfield) und Umplanung (Brownfield): Umgestaltung, Erweiterung, Rückbau, Revitalisierung.", "verwandt": ["planung"] },
+  { "id": "planungstiefe", "begriff": "Planungstiefe", "kapitel": 1, "abschnitt": "warum-fabrikplanung-komplex-ist", "kurz": "Fünf Ebenen: Wertschöpfungsnetzwerk, Fabrik, Bereich/Segment, Linie/Gruppe, Arbeitsplatz/Station.", "verwandt": [] },
+  { "id": "aachener-modell", "begriff": "Aachener Modell", "kapitel": 1, "abschnitt": "aachener-modell", "kurz": "Planungsaufgaben in Modulen mit definierten Ein- und Ausgängen, projektspezifisch konfiguriert.", "verwandt": ["phasenmodell"] },
+  { "id": "phasenmodell", "begriff": "Phasenorientiertes Vorgehen", "kapitel": 1, "abschnitt": "phasenorientiertes-vorgehen", "kurz": "Vom Groben zum Feinen, von der Ideal- zur Realplanung.", "verwandt": ["aachener-modell"] },
+  { "id": "zielkonflikte", "begriff": "Vier Zielkonflikte", "kapitel": 1, "abschnitt": "vier-zielkonflikte", "kurz": "Flexibilität/Effizienz, Verfügbarkeit/Auslastung, Scope/Scale, Redundanz/Komplementarität.", "verwandt": [] }
+]
