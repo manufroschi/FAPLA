@@ -1,0 +1,1621 @@
+{
+  "kapitel": 5,
+  "titel": "Produktionslogistikplanung",
+  "quelle": "FAPLAN_T6_Kapitel5.pdf (Blug, WS 2026/27, Termin 6)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz5-1",
+      "text": "Ziele der Materialbereitstellung und ihre Zielkonflikte kennen"
+    },
+    {
+      "id": "lz5-2",
+      "text": "Verbrauchs- und bedarfsorientierte Verfahren unterscheiden und zuordnen"
+    },
+    {
+      "id": "lz5-3",
+      "text": "Die Zahl der Kanban-Karten berechnen"
+    },
+    {
+      "id": "lz5-4",
+      "text": "Material nach ABC und XYZ klassifizieren"
+    },
+    {
+      "id": "lz5-5",
+      "text": "Losbestand, Sicherheitsbestand und Maximalbestand bestimmen"
+    },
+    {
+      "id": "lz5-6",
+      "text": "Eine wirtschaftliche Bestellmenge berechnen und einordnen"
+    },
+    {
+      "id": "lz5-7",
+      "text": "Ein Logistik- und Flusskonzept für die Halle entwerfen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k5-001",
+      "frage": "Wie grenzt man Beschaffungs-, Produktions- und Distributionslogistik ab?",
+      "antwort": "Beschaffungslogistik: Lieferant bis Wareneingang. Produktionslogistik: Wareneingang bis Warenausgang (Lager, Kommissionierung, Puffer, Bereitstellung am Platz) – im Kern innerbetriebliche Materialbereitstellung. Distributionslogistik: Warenausgang bis Kunde. Die Lagerstufen werden maßgeblich durch die Art der Bereitstellung bestimmt.",
+      "typ": "begriff",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 8,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-002",
+      "frage": "Warum ist Logistik Teil der Fabrikplanung?",
+      "antwort": "Bereitstellflächen folgen aus den erwarteten Beständen; jede Lagerstufe braucht Fläche, Regal, Zugang, Fördertechnik; Bestände binden Kapital und Raum; Wege und Transportmittel bestimmen Verkehrsflächen und Tore. Falsche Bereitstellung → falsche Flächen.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 9,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-003",
+      "frage": "Was sind die fünf R der Materialbereitstellung?",
+      "antwort": "Richtiges Material, richtige Menge, richtige Zeit, geforderte Qualität, richtiger Ort. Spannungsfeld: Logistikleistung maximieren (Servicegrad, Fehlteile vermeiden) vs. Logistikkosten minimieren (Bestände, Bereitstellungskosten).",
+      "typ": "begriff",
+      "themen": [
+        "produktionslogistik",
+        "fuenf-r"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 11,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-004",
+      "frage": "Welches Zielsystem hat die Materialbereitstellung?",
+      "antwort": "Hoher Servicegrad, niedrige Bestände, geringer Ressourceneinsatz – alle drei zugleich geht nicht. Gesucht ist eine wirtschaftliche Position, je Prozess, Lagerstufe und Teil eigens festgelegt.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 12,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-005",
+      "frage": "Nenne die drei Zielkonflikte der Materialbereitstellung.",
+      "antwort": "Servicegrad vs. Bestände (Verfügbarkeit verlangt Puffer), Bestände vs. Effizienz (wenig Bestand = kleine Lose, synchron = häufige Transporte), Effizienz vs. Servicegrad (kleine Lose ohne häufigere Transporte gefährden die Verfügbarkeit). Dazu Unsicherheit: der Bedarf ist nicht sicher bekannt.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 13,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-006",
+      "frage": "Was kostet ein Fehlteil?",
+      "antwort": "Verzögerung der Montage einer ganzen Anlage, Überstunden, Kapitalkosten durch Liegezeit, Verzugsstrafen, unnötig belegte Montagefläche, verschobene andere Aufträge an denselben Ressourcen. Logistikleistung ist auftragsübergreifend.",
+      "typ": "analyse",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-007",
+      "frage": "Welche Aufgaben hat die Bereitstellungslogistik nach REFA?",
+      "antwort": "Planung: Bedarfsplanung (wann, wo, wie viel, welches Material), Bestandsplanung (wie viel auf Lager), Beschaffungs- und Transportplanung (wie bereitgestellt). Steuerung: Bestandsbestimmung, Bestandsführung, Bestellauslösung (bestimmt das Verfahren), Bereitstellung.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-1",
+      "folie": 16,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-008",
+      "frage": "Welche Bereitstellungsstrategien gibt es?",
+      "antwort": "Verbrauchsorientiert: Push (Bestellpunkt, Bestellrhythmus) und Pull (Kanban). Bedarfsorientiert: zeitsynchron (Großserie: Just in Time, Just in Sequence) und einzeln nach Bedarfsfall (Einzel- und Kleinserie). Auslöser: Entnahme (Verbrauch) oder Auftrag (Bedarf).",
+      "typ": "begriff",
+      "themen": [
+        "verbrauchsorientierte-bereitstellung",
+        "bedarfsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 18,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-009",
+      "frage": "Push vs. Pull – was ist entscheidend?",
+      "antwort": "Push: Bestellung aus Lagerbestand und disponiblem Bestand, geplante Entnahmen berücksichtigt, Menge theoretisch unbegrenzt (Bestellpunkt-, Bestellrhythmusverfahren). Pull: Entnahme löst Nachlieferung aus, feste Kartenzahl begrenzt den Bestand, selbststeuernder Regelkreis (Kanban). Entscheidend: Gibt es eine Obergrenze für den Bestand?",
+      "typ": "konzept",
+      "themen": [
+        "push-pull"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 19,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-010",
+      "frage": "Wie funktioniert das Bestellpunktverfahren?",
+      "antwort": "Bestellung, wenn der Bestand den Meldebestand s unterschreitet; s deckt den Verbrauch in der Wiederbeschaffungszeit plus Sicherheitsbestand; Bestandsprüfung nach jeder Entnahme.",
+      "typ": "begriff",
+      "themen": [
+        "verbrauchsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-011",
+      "frage": "Wie funktioniert das Bestellrhythmusverfahren?",
+      "antwort": "Bestellung in festen Intervallen T, Auffüllen auf den Sollbestand S (Menge variiert); passt zu festen Touren wie Milk-Run; keine ständige Bestandsprüfung nötig.",
+      "typ": "begriff",
+      "themen": [
+        "verbrauchsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 21,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-012",
+      "frage": "Erkläre die vier Bestellpolitiken.",
+      "antwort": "(s,Q): bei Unterschreiten von s feste Menge Q. (s,S): bei Unterschreiten von s auf S auffüllen. (T,Q): alle T feste Menge – eigentlich prognoseorientiert. (T,S): alle T auf S auffüllen. s = Meldebestand, S = Sollbestand, Q = Bestellmenge, T = Rhythmus.",
+      "typ": "begriff",
+      "themen": [
+        "bestellpolitiken"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-013",
+      "frage": "Was ist Kanban und woher kommt die Idee?",
+      "antwort": "Japanisch für 'Karte': Pull-Verfahren zur Materialflusssteuerung nach dem Vorbild amerikanischer Supermärkte der 1950er. Jeder Prozess bedient sich aus dem Puffer des Vorgängers; die Entnahme erzeugt den Auftrag, die Kartenzahl begrenzt den Bestand.",
+      "typ": "begriff",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 23,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-014",
+      "frage": "Beschreibe den Kanban-Regelkreis.",
+      "antwort": "1 Verbraucher entnimmt einen vollen Behälter aus dem Supermarkt, 2 die Karte geht als Auftrag an den Lieferanten (vorgelagerter Prozess), 3 der Lieferant liefert genau diese Menge nach, 4 voller Behälter mit Karte zurück in den Supermarkt. Mehr Material als Karten im Umlauf ist nicht möglich.",
+      "typ": "konzept",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 24,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-015",
+      "frage": "Wie lautet die Formel für die Zahl der Kanban-Karten?",
+      "antwort": "AK = (WBZm · VRm / LG) · (1 + S) mit WBZm = mittlere Wiederbeschaffungszeit [d], VRm = mittlere Verbrauchsrate [ME/d], LG = Menge pro Behälter, S = Sicherheitsaufschlag. Immer aufrunden; Höchstbestand = AK · LG bestimmt den Platz im Supermarkt. Worst-Case-Variante: AK = Vmax / LG.",
+      "typ": "rechnung",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 25,
+      "formeln": [
+        "kanban-kartenzahl"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-016",
+      "frage": "Wann setzt man zweistufiges Kanban ein?",
+      "antwort": "Wenn ein zentraler Supermarkt mehrere Stationen versorgt und zu weit entfernt ist. Stufe 1 Produktions-Kanban (Supermarkt ↔ Fertigung) gibt Fertigungsaufträge frei; Stufe 2 Entnahme-Kanban (Arbeitsstation ↔ Supermarkt) gibt nur Transportaufträge frei.",
+      "typ": "konzept",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 28,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-017",
+      "frage": "Welche Kanban-Formen ohne Karte gibt es?",
+      "antwort": "Behälter-Kanban (Behälter trägt alle Informationen, begrenzte Zahl), Signal-Kanban (Dreieckskarte, Ampel, Bodenmarkierung min/max), Fifo-Regal (schräge Rollbahn, hinten befüllen, vorne entnehmen), Schubwagen als Umlaufbehälter. Voraussetzung: Information, begrenzte Zahl, umlauffähig.",
+      "typ": "konzept",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 29,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-018",
+      "frage": "Wie funktioniert die bedarfsorientierte Bereitstellung?",
+      "antwort": "Auslöser ist der Bedarf aus Kunden- oder Produktionsaufträgen, nicht der Bestand: Primärbedarf → Stücklistenauflösung → Sekundärbedarf → Rückwärtsterminierung mit WBZ → Bestelltermin. Weitgehend ohne Lager, aber Prognose und Stammdaten müssen stimmen; Mengen- und Terminplanung getrennt.",
+      "typ": "konzept",
+      "themen": [
+        "bedarfsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 31,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-019",
+      "frage": "Wie funktioniert MRP I?",
+      "antwort": "Mengenplanung (Primärbedarf aus Programmplanung → Bruttosekundärbedarf − Lagerbestand → Nettosekundärbedarf → Lose), dann Termin- und Kapazitätsplanung (terminierter Produktionsplan gegen Kapazitätsangebot), dann Auftragsveranlassung (Feinterminierung, Reihenfolge, Überwachung). Kapazität wird erst nachträglich abgeglichen.",
+      "typ": "konzept",
+      "themen": [
+        "mrp"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-020",
+      "frage": "Was ist Just in Time?",
+      "antwort": "Einsatzsynchrone Bereitstellung: Material kommt, wenn es gebraucht wird; Bestände verdecken störanfällige Prozesse und schwache Koordination; Ideal 'Zero Inventories'; Grundlage Aufträge mit Vorlauf oder verlässliche Prognosen; manchmal technisch zwingend (Gießerei → Warmwalzwerk). Vorsicht: Kanban braucht einen Puffer, ist also nicht einsatzsynchron.",
+      "typ": "begriff",
+      "themen": [
+        "just-in-time"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-021",
+      "frage": "Was ist Just in Sequence?",
+      "antwort": "Die Reihenfolge der Anlieferung entspricht der Reihenfolge der Endmontage (z. B. Sitze in Fahrzeugreihenfolge; Tier 1 bildet die Sequenz und montiert vor). Perlenkette: Sequenz früh festlegen, dann nicht mehr ändern; kaum Puffer, kaum Variation.",
+      "typ": "begriff",
+      "themen": [
+        "just-in-sequence"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 34,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-022",
+      "frage": "Wann nutzt man die Einzelbeschaffung im Bedarfsfall?",
+      "antwort": "Wenn weder Lager noch Synchronisation passen: Bestellung erst bei bestehendem Kundenauftrag, Liefertermin rückwärts terminieren und verhandeln (auch interne Lieferanten wie Werkstätten). Zeit- und kostenaufwendig, typisch im Anlagenbau.",
+      "typ": "begriff",
+      "themen": [
+        "einzelbeschaffung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-023",
+      "frage": "Ordne die Bereitstellungsverfahren nach Auslöser, Bestand und typischem Einsatz.",
+      "antwort": "Bestellpunkt (s,Q): Bestand < s, mittlerer Bestand, Lagerteile/feste Gebinde. Bestellrhythmus (T,S): Zeit T, mittel, feste Touren. Kanban: Entnahme, begrenzt, stetiger Verbrauch. MRP/einsatzsynchron: Auftrag/Prognose, gering, planbare Serie. JIS: Montagesequenz, minimal, Automobil-Endmontage. Einzelbeschaffung: Kundenauftrag, kein Bestand, Einzelfertigung/Anlagenbau.",
+      "typ": "analyse",
+      "themen": [
+        "verbrauchsorientierte-bereitstellung",
+        "bedarfsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 36,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-024",
+      "frage": "Was ist Kommissionieren?",
+      "antwort": "Zusammenstellen bestimmter Teilmengen aus einer Gesamtmenge (VDI 3590) – vom lagerspezifischen in den verbrauchsspezifischen Zustand; Ergebnis sind Kommissionen. Schnittstelle zwischen Lagerhaltung und Materialbereitstellung; Sortieren gehört in die Logistik, nicht zum teureren Montagepersonal.",
+      "typ": "begriff",
+      "themen": [
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 38,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-025",
+      "frage": "Welche Kommissioniermethoden nach Auftrag oder Materialart gibt es?",
+      "antwort": "Auftragsorientiert sequenziell (Auftrag für Auftrag; einfach, viele Wege), auftragsorientiert parallel (Material einer Auftragsserie holen, dann verteilen; weniger Anfahrten), materialartorientiert (ein Material für mehrere Aufträge entnehmen, dann verteilen; kein wiederholtes Anfahren).",
+      "typ": "konzept",
+      "themen": [
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 39,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-026",
+      "frage": "Mann zur Ware vs. Ware zum Mann?",
+      "antwort": "Statisch (Mann zur Ware): Lagerplatz suchen, entnehmen, zum Kommissionierbereich bringen. Dynamisch (Ware zum Mann): Gut kommt mit Ladehilfsmittel zum Platz, meist vollautomatisch (Hochregallager), keine Wege, hohe Investition.",
+      "typ": "konzept",
+      "themen": [
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 40,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-027",
+      "frage": "Einzonige vs. mehrzonige Kommissionierung?",
+      "antwort": "Einzonig: eine Person stellt die ganze Kommission zusammen – klare Verantwortung, aber lange Wege. Mehrzonig: jede Person hat eine Zone, der Auftrag läuft durch – kürzere Wege, mehr Koordination.",
+      "typ": "konzept",
+      "themen": [
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 41,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-028",
+      "frage": "Welche Gestaltungsprinzipien gelten für die Kommissionierung?",
+      "antwort": "Wege: Pickliste in Lagerreihenfolge, mehrere Artikel je Gang, Renner vorn (Gängigkeitszonen). Ordnung: feste Plätze, Zusammengehöriges zusammen, Sets vorab packen. Nachschub/Technik: Zwei-/Drei-Kasten-System (Kanban), zweistufig bei großer Vielfalt, Pick by Voice/Light. Hebel Nummer eins: Wegezeit + Totzeit.",
+      "typ": "konzept",
+      "themen": [
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 42,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-029",
+      "frage": "Welche vier Schritte hat die Bereitstellungsplanung?",
+      "antwort": "Bedarfsplanung (was wird gebraucht?), Bestandsplanung (was liegt wo, wie viel?), Bestellmengenplanung (wie viel auf einmal?), Transportplanung (wie kommt es hin?). Ausgangspunkt: Programm oder Bedarfsprognose; Ergebnis: Position jedes Materials zwischen Servicegrad, Beständen und Bereitstellungskosten.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 47,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-030",
+      "frage": "Was gehört zur Bedarfsplanung in der Logistik?",
+      "antwort": "Materialspektrum festlegen, Materialbedarf klassifizieren (ABC, XYZ), mittel- bis langfristig prognostizieren, Methode wählen (deterministisch oder stochastisch). Regelmäßig wiederholen.",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 48,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-031",
+      "frage": "ABC-Analyse in der Logistik: Mengen- vs. Kostenanalyse?",
+      "antwort": "Mengenanalyse nach Stückzahl; Kostenanalyse nach Wertanteil – zeigt die Kapitalbindung. Typische Richtwerte: A ≈ 20 % Artikel / 75–80 % Wert, B ≈ 30 % / 15 %, C ≈ 50 % / 5–10 %.",
+      "typ": "begriff",
+      "themen": [
+        "abc-analyse"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 49,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-032",
+      "frage": "Welche Bereitstellung empfiehlt die ABC-XYZ-Matrix (vereinfacht)?",
+      "antwort": "AX: einsatzsynchron/JIT; BX: Kanban oder JIT; CX: Kanban, Zwei-Behälter. AY: bedarfsorientiert (MRP); BY: abwägen; CY: Bestellpunkt (s,Q). AZ: Einzelbeschaffung; BZ: bedarfsorientiert; CZ: Puffer, abwägen. Grundgedanke: A = hoher Wertanteil, Z = unsicherer Bedarf.",
+      "typ": "analyse",
+      "themen": [
+        "abc-xyz-matrix",
+        "verbrauchsorientierte-bereitstellung",
+        "bedarfsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 51,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-033",
+      "frage": "Was umfasst die Bestandsplanung?",
+      "antwort": "Lagersortenplanung (was wo?): bedarfs- oder verbrauchsorientiert, lohnt Lager überhaupt, braucht das Material Puffer – zu sparsam: Fehlteilrisiko, zu großzügig: Kapitalbindung. Lagermengenplanung (wie viel?): Losbestand aus Losgröße, Sicherheitsbestand aus Unsicherheiten, Ziel Servicegrad → Durchschnitts- und Maximalbestand.",
+      "typ": "konzept",
+      "themen": [
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 52,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-034",
+      "frage": "Wie ist der Servicegrad definiert?",
+      "antwort": "SG = ABN / AN · 100 % mit ABN = Anzahl befriedigter Nachfragen, AN = Anzahl aller Nachfragen. Real liegt die Kurve über dem Bestand unter der Idealkurve (Defizit am Losbestand durch Unsicherheit); oben flach – jedes Prozent wird teurer.",
+      "typ": "rechnung",
+      "themen": [
+        "servicegrad-begriff"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 53,
+      "formeln": [
+        "servicegrad"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-035",
+      "frage": "Warum ist ein Servicegrad von 99 % teuer?",
+      "antwort": "Die Sicherheitsbestandskosten steigen progressiv (z. B. 80 → 82 %: +5 % Lagerkosten; 97 → 99 %: bis ×2), die Fehlmengenkosten fallen. Das Optimum der Summe liegt meist unter 100 %.",
+      "typ": "analyse",
+      "themen": [
+        "servicegrad-begriff",
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 54,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-036",
+      "frage": "Wie berechnet man Losbestand, Durchschnitts- und Maximalbestand (Sägezahn)?",
+      "antwort": "Losbestand LB = LG / 2 (= Vm · ZIm / 2). Durchschnittsbestand DB = LB + SB → Kapitalbindung. Maximalbestand (verbrauchsorientiert) = 2 · LB + SB = LG + SB → Lagerfläche.",
+      "typ": "rechnung",
+      "themen": [
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 55,
+      "formeln": [
+        "losbestand",
+        "durchschnittsbestand",
+        "maximalbestand"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-037",
+      "frage": "Warum hat Umlauf-Kanban keinen Sägezahn?",
+      "antwort": "Weil Zugangs- und Entnahmelose gleich sind: Die Entnahme eines Loses entspricht der Bestellung eines Loses. Der Losbestand ist im Ideal null.",
+      "typ": "analyse",
+      "themen": [
+        "kanban",
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 56,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-038",
+      "frage": "Wie wirkt sich ein Losgrößenwechsel zwischen Zugang und Entnahme aus?",
+      "antwort": "LB1 = (LG1 + LG2)/2 − LG1 · LG2 / KGV(LG1, LG2). Gleiche Losgrößen oder ein kleines gemeinsames Vielfaches wählen. Beispiel Zugang 20: Entnahme 3 → 10,5; Entnahme 20 → 0; Entnahme 40 → 10.",
+      "typ": "rechnung",
+      "themen": [
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 57,
+      "formeln": [
+        "losbestand-losgroessenwechsel"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-039",
+      "frage": "Wofür braucht man Sicherheitsbestand?",
+      "antwort": "Nachfrage (Kunde braucht mehr als erwartet, SBN), Beschaffung (Wiederbeschaffung dauert länger, SBB), Liefermenge (weniger geliefert oder Ausschuss, SBL). Auch bei einsatzsynchroner Bereitstellung können Puffer nötig sein.",
+      "typ": "begriff",
+      "themen": [
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 58,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-040",
+      "frage": "Welche drei Wege zur Berechnung des Sicherheitsbestands gibt es?",
+      "antwort": "Konservativ (Maximum ansetzen, z. B. Vmax · ZIm − 2 · LB0; ≈ 100 %, teuer, Vmax unsicher), Prozentmethode (SB = Vm · ZIm · S = LG · S; einfach, braucht Erfahrung), statistisch (Standardabweichung des Bedarfs im Intervall; 1σ ≈ 68,3 %, 2σ ≈ 95,4 %).",
+      "typ": "konzept",
+      "themen": [
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 59,
+      "formeln": [
+        "sicherheitsbestand-prozent"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-041",
+      "frage": "Wie werden mehrere Sicherheitspuffer zusammengeführt?",
+      "antwort": "Quadratisch: SB = √(SBN² + SBB² + SBL²), weil alle drei Störungen gleichzeitig unwahrscheinlich sind. Beispiel 40/30/20: addiert 90, quadratisch ≈ 54 (−40 %).",
+      "typ": "rechnung",
+      "themen": [
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 60,
+      "formeln": [
+        "sicherheitsbestand-quadratisch"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-042",
+      "frage": "Welcher Zielkonflikt steckt in der Bestellmenge?",
+      "antwort": "Große Lose: wenige Bestellungen, viel Bestand. Kleine Lose: wenig Bestand, viele Bestellungen. Das Minimum der Summe aus bestellfixen und Lager-/Zinskosten ist die wirtschaftliche Bestellmenge.",
+      "typ": "konzept",
+      "themen": [
+        "bestellmengenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-043",
+      "frage": "Wie lautet die Andler-Formel in Kap. 5 und welche Prämissen gelten?",
+      "antwort": "LGopt = √(2 · BT · CR / ((CL + CZ) · T)) mit BT Bedarf der Periode, CR Kosten je Bestellung/Rüstvorgang, CL + CZ Lager- und Zinskosten je Tag und ME, T Periodenlänge. Prämissen: Bedarf bekannt und konstant, gleiche Bestellmengen, kontinuierlicher Abgang, keine Engpässe, kein Sicherheitsbestand, konstante Preise ohne Rabatte.",
+      "typ": "rechnung",
+      "themen": [
+        "bestellmengenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 63,
+      "formeln": [
+        "andler-bestellmenge"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-044",
+      "frage": "Was gilt im Optimum der Andler-Formel?",
+      "antwort": "Bestellfixe Kosten und Lagerkosten sind gleich groß.",
+      "typ": "analyse",
+      "themen": [
+        "bestellmengenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 64,
+      "formeln": [
+        "andler-bestellmenge"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-045",
+      "frage": "Was kennt die Andler-Formel nicht und warum ist das kein Problem?",
+      "antwort": "Nicht berücksichtigt: Lagerraum, Finanzspielraum, Lagerfähigkeit, Transport-/Verpackungseinheiten, Lieferfähigkeit, Rabatte, Flexibilität. Kein Problem, weil die Kostenkurve flach ist: ±30 % → nur etwa 3–6 % Mehrkosten, halbe/doppelte Menge +25 %. Im Streubereich nach anderen Kriterien wählen.",
+      "typ": "analyse",
+      "themen": [
+        "bestellmengenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 65,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-046",
+      "frage": "Was ist ein Milk-Run und wie berechnet man das Bereitstellungsintervall?",
+      "antwort": "Feste Route, fester Takt, eine Richtung; der Logistiker trägt Material mit. Wird der Bedarf übergeben (Kanban, s,Q): BI = MZ (Dauer eines Zyklus). Bei (T,S) oder JIS: BI = MZ / AL (AL = Zahl der Logistiker). Kürzeres Intervall: Route kürzen oder nach Bedarf fahren.",
+      "typ": "rechnung",
+      "themen": [
+        "milk-run"
+      ],
+      "lernziel": "lz5-7",
+      "folie": 67,
+      "formeln": [
+        "milk-run-intervall"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-047",
+      "frage": "Transport nach Bedarf vs. Milk-Run?",
+      "antwort": "Nach Bedarf: jeder Bereitstellungsauftrag erzeugt einen Transportauftrag, keine feste Route/Takt, Prioritätsregeln (einfachste Fifo), theoretisch Problem des Handlungsreisenden, praktisch Heuristiken. Einfacher in der Form, aufwendiger in der Koordination, flexibel bei unregelmäßigem Bedarf, mehr Leerfahrten, wenn ungeregelt.",
+      "typ": "konzept",
+      "themen": [
+        "milk-run"
+      ],
+      "lernziel": "lz5-7",
+      "folie": 68,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-048",
+      "frage": "Welche vier Einflussgrößen bestimmen die Bereitstellungsstrategie?",
+      "antwort": "Wiederbeschaffungszeit (länger als gefordert → Lagerstufe nötig), Bedarfsschwankung (Z-Teile bräuchten riesige Puffer), Wert pro Einheit (teures Material bindet Kapital), Bedarfsmenge (hohe Mengen sind verbrauchsorientiert leichter zu steuern).",
+      "typ": "konzept",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 70,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-049",
+      "frage": "Wie unterscheiden sich Kosten- und Mengensicht der ABC-XYZ-Bewertung?",
+      "antwort": "Kostensicht (A = teuer): A und Z eher bedarfsorientiert, C eher verbrauchsorientiert. Mengensicht (A = hohe Menge): X und hohe Mengen eher verbrauchsorientiert, Z eher bedarfsorientiert. (Tendenz vereinfacht nach Abb. 5.19.)",
+      "typ": "analyse",
+      "themen": [
+        "abc-xyz-matrix",
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-050",
+      "frage": "Wann (s,Q), wann (T,S)?",
+      "antwort": "(s,Q) bei festen Mengen und hohen Rüst- oder Transportkosten bzw. spontanem Transport; (T,S) bei organisiertem Transport (feste Touren) und wenig Steuerung. Dazwischen abwägen; (T,Q) und (s,S) sind Spezialfälle.",
+      "typ": "analyse",
+      "themen": [
+        "bestellpolitiken",
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 72,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-051",
+      "frage": "Signal-Kanban vs. Umlauf-Kanban?",
+      "antwort": "Signal-Kanban entspricht im Prinzip (s,Q) bzw. (T,S); operativ zählt nur der physische Bestand; sinnvoll bei ungleichen Losgrößen. Umlauf-Kanban: Vorteil bei gleichen Zugangs- und Entnahmelosen (Entnahme = Bestellung), Karten zeigen Bestand und Aufträge transparent, einfache Handhabung.",
+      "typ": "analyse",
+      "themen": [
+        "kanban",
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 73,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-052",
+      "frage": "Welche fünf Faktoren braucht Just in Time?",
+      "antwort": "Zuverlässige Versorgung und Nachfrage entlang der Kette, Mitarbeiterpotenziale (Störungen vorbeugen und schnell beheben), kontinuierlicher Materialfluss (minimale Puffer), strukturierte Flüsse (Produkte klar Ressourcen zugeordnet), harmonisierte Produktion (kleine Transport- und Fertigungslose).",
+      "typ": "konzept",
+      "themen": [
+        "just-in-time",
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 74,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-053",
+      "frage": "Wann lohnen Einzelbeschaffung bzw. Kommissionierung?",
+      "antwort": "Einzelbeschaffung: Bedarf ungewiss, Vorrat nicht nötig, Material sehr teuer oder nicht lagerfähig, typisch Einzelfertigung. Kommissionierung: günstiger als losweise Bereitstellung, Monteure suchen und holen nicht mehr, Aufwandsbilanz sinkt, Technik und Organisation passen.",
+      "typ": "analyse",
+      "themen": [
+        "einzelbeschaffung",
+        "kommissionierung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 75,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-054",
+      "frage": "Welche Schlüsse zieht die Vorlesung für die Logistik der Halle?",
+      "antwort": "Ohne Kran sind Verkehrsfläche und Tor die logistische Hauptressource; Lager klein, also Losgrößen nach Platz und nicht nur nach Formel; Batteriemodule: Einzelbeschaffung plus Sicherheitscontainer; Kleinteile: Kanban und eine feste tägliche Runde.",
+      "typ": "analyse",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-7",
+      "folie": 91,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k5-055",
+      "frage": "Welches Verfahren hätte typische Fehlteile in der Halle verhindert?",
+      "antwort": "Schrauben fehlen → Zwei-Behälter-Kanban. Sensor fehlt → Bestellung je Versuch rechtzeitig rückwärts terminieren. Batteriemodul noch im Container → Transport nach Bedarf einplanen. Stapler nicht geladen → Ladepunkt und Stellplatz als Teil des Konzepts.",
+      "typ": "analyse",
+      "themen": [
+        "produktionslogistik"
+      ],
+      "lernziel": "lz5-7",
+      "folie": 90,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a5-01",
+      "typ": "rechnung",
+      "titel": "Kanban-Karten (Folienbeispiel)",
+      "aufgabe": "Wiederbeschaffungszeit 2 Tage, Verbrauch 300 Stück pro Tag, 50 Stück pro Behälter, Sicherheitsaufschlag 20 %. Wie viele Karten braucht der Kreis und wie hoch ist der Höchstbestand?",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 26,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kanban-kartenzahl"
+      ],
+      "loesungsweg": [
+        "Verbrauch in der WBZ: 2 · 300 = 600 Stück",
+        "600 / 50 = 12 Behälter",
+        "12 · (1 + 0,2) = 14,4 → aufrunden: 15 Karten",
+        "Höchstbestand: 15 · 50 = 750 Stück"
+      ],
+      "ergebnis": "15 Karten, Höchstbestand 750 Stück",
+      "antworten": [
+        {
+          "label": "Karten",
+          "wert": 15,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Höchstbestand",
+          "wert": 750,
+          "einheit": "Stück",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-02",
+      "typ": "rechnung",
+      "titel": "Übung: Karten rechnen",
+      "aufgabe": "Wiederbeschaffungszeit 3 Tage, Verbrauch 120 Stück pro Tag, 40 Stück pro Behälter, Sicherheitsaufschlag 25 %. Wie viele Kanban-Karten braucht der Kreis? Zusatz: Wie hoch ist der Höchstbestand?",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 30,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt nur die Aufgabe; Lösung nach Formel 5.1 selbst gerechnet.",
+      "formeln": [
+        "kanban-kartenzahl"
+      ],
+      "loesungsweg": [
+        "Verbrauch in der WBZ: 3 · 120 = 360 Stück",
+        "360 / 40 = 9 Behälter",
+        "9 · (1 + 0,25) = 11,25 → aufrunden: 12 Karten",
+        "Höchstbestand: 12 · 40 = 480 Stück"
+      ],
+      "ergebnis": "12 Karten, Höchstbestand 480 Stück",
+      "antworten": [
+        {
+          "label": "Karten",
+          "wert": 12,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Höchstbestand",
+          "wert": 480,
+          "einheit": "Stück",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-03",
+      "typ": "rechnung",
+      "titel": "Kanban Worst Case (Folienbeispiel)",
+      "aufgabe": "Im ungünstigsten Fall werden in der maximalen Wiederbeschaffungszeit 100 Stück entnommen. Ein Behälter fasst 10 Teile. Wie viele Karten sind nach der Worst-Case-Formel nötig?",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 27,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kanban-kartenzahl"
+      ],
+      "loesungsweg": [
+        "AK = Vmax / LG = 100 / 10 = 10 Karten"
+      ],
+      "ergebnis": "10 Karten",
+      "antworten": [
+        {
+          "label": "Karten",
+          "wert": 10,
+          "einheit": "",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-04",
+      "typ": "rechnung",
+      "titel": "Sicherheitsbestand quadratisch (Folienbeispiel)",
+      "aufgabe": "Die Puffer betragen für Nachfrage 40, Beschaffung 30 und Liefermenge 20 Stück. Berechne den Gesamtpuffer additiv und quadratisch sowie die Ersparnis.",
+      "themen": [
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 60,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "sicherheitsbestand-quadratisch"
+      ],
+      "loesungsweg": [
+        "Addiert: 40 + 30 + 20 = 90 Stück",
+        "Quadratisch: √(1.600 + 900 + 400) = √2.900 ≈ 54 Stück",
+        "Ersparnis: 90 − 54 = 36 Stück (≈ −40 %)"
+      ],
+      "ergebnis": "≈ 54 Stück statt 90 (−36 Stück)",
+      "antworten": [
+        {
+          "label": "Addiert",
+          "wert": 90,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Quadratisch",
+          "wert": 53.85164807134504,
+          "einheit": "Stück",
+          "toleranz": 0.6
+        }
+      ]
+    },
+    {
+      "id": "a5-05",
+      "typ": "rechnung",
+      "titel": "Durchschnitts- und Maximalbestand (Folienbeispiel)",
+      "aufgabe": "Losgröße 200 Stück, Sicherheitsbestand 54 Stück (verbrauchsorientiert). Berechne Losbestand, Durchschnittsbestand und Maximalbestand.",
+      "themen": [
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 61,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "losbestand",
+        "durchschnittsbestand",
+        "maximalbestand"
+      ],
+      "loesungsweg": [
+        "LB = 200 / 2 = 100",
+        "DB = 100 + 54 = 154 → Kapitalbindung",
+        "Max = 2 · 100 + 54 = 254 → Lagerplätze"
+      ],
+      "ergebnis": "LB 100, DB 154, Max 254",
+      "antworten": [
+        {
+          "label": "LB",
+          "wert": 100,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "DB",
+          "wert": 154,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Max",
+          "wert": 254,
+          "einheit": "Stück",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-06",
+      "typ": "rechnung",
+      "titel": "Losgrößenwechsel (Folienbeispiel)",
+      "aufgabe": "Die Zugangslosgröße beträgt 20. Berechne den Losbestand LB1 für Entnahmelosgrößen von 3, 20 und 40.",
+      "themen": [
+        "bestandsarten"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 57,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "losbestand-losgroessenwechsel"
+      ],
+      "loesungsweg": [
+        "LG2 = 3: (20+3)/2 − 60/KGV(20,3)=60 → 11,5 − 1 = 10,5",
+        "LG2 = 20: 20 − 400/20 = 0",
+        "LG2 = 40: 30 − 800/40 = 10"
+      ],
+      "ergebnis": "10,5 · 0 · 10 → gleiche Losgrößen oder kleines gemeinsames Vielfaches wählen",
+      "antworten": [
+        {
+          "label": "LB1 (3)",
+          "wert": 10.5,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "LB1 (20)",
+          "wert": 0,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "LB1 (40)",
+          "wert": 10,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a5-07",
+      "typ": "rechnung",
+      "titel": "Andler-Bestellmenge (Folienbeispiel)",
+      "aufgabe": "Jahresbedarf 12.000 Stück, Kosten je Bestellung 60 €, Lager- und Zinskosten 1,60 € je Stück und Jahr. Berechne die wirtschaftliche Bestellmenge, die Zahl der Bestellungen und beide Kostenblöcke.",
+      "themen": [
+        "bestellmengenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 64,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "andler-bestellmenge"
+      ],
+      "loesungsweg": [
+        "LGopt = √(2 · 12.000 · 60 / 1,60) = √900.000 ≈ 949 Stück",
+        "Bestellungen: 12.000 / 949 ≈ 12,6 pro Jahr",
+        "Bestellfix: 12.000 / 949 · 60 ≈ 759 €",
+        "Lager: 949 / 2 · 1,60 ≈ 759 € – im Optimum gleich groß"
+      ],
+      "ergebnis": "≈ 949 Stück, ≈ 12,6 Bestellungen, je ≈ 759 € bestellfixe und Lagerkosten",
+      "antworten": [
+        {
+          "label": "LGopt",
+          "wert": 948.6832980505138,
+          "einheit": "Stück",
+          "toleranz": 2
+        },
+        {
+          "label": "Bestellungen pro Jahr",
+          "wert": 12.649110640673516,
+          "einheit": "",
+          "toleranz": 0.1
+        },
+        {
+          "label": "Bestellfixe Kosten",
+          "wert": 758.946638440411,
+          "einheit": "€",
+          "toleranz": 3
+        }
+      ]
+    },
+    {
+      "id": "a5-08",
+      "typ": "rechnung",
+      "titel": "Dynamische Losgrößen nach Stückkosten (Folienbeispiel)",
+      "aufgabe": "Bedarfe 60 · 30 · 80 · 50; bestellfix 250 €; Lager 1,80 € je Stück und Periode. Bilde die Lose nach minimalen Kosten pro Stück.",
+      "themen": [
+        "bestellmengenplanung",
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 66,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "loesungsweg": [
+        "Periode 1: 250 / 60 = 4,17 €",
+        "1–2: Lager 30 · 1 · 1,80 = 54 € → 304 / 90 = 3,38 €",
+        "1–3: 54 + 80 · 2 · 1,80 = 342 € → 592 / 170 = 3,48 € (steigt) → Los 1 = 90",
+        "Neues Los ab Periode 3: 3–4: 50 · 1 · 1,80 = 90 € → 340 / 130 = 2,62 €"
+      ],
+      "ergebnis": "Lose 90 (Perioden 1–2) und 130 (Perioden 3–4)",
+      "antworten": [
+        {
+          "label": "Los 1",
+          "wert": 90,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Los 2",
+          "wert": 130,
+          "einheit": "Stück",
+          "toleranz": 0
+        }
+      ],
+      "formeln": []
+    },
+    {
+      "id": "a5-09",
+      "typ": "wahr-falsch",
+      "titel": "Kurzquiz Teil 2 (Folienlösung)",
+      "aufgabe": "Entscheide, ob die Aussage zutrifft.",
+      "themen": [
+        "servicegrad-begriff",
+        "bestandsarten",
+        "sicherheitsbestand",
+        "bestellmengenplanung",
+        "milk-run"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 77,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "aussagen": [
+        {
+          "aussage": "Steigt der Servicegrad von 97 auf 99 %, können sich die Lagerkosten verdoppeln.",
+          "korrekt": true,
+          "begruendung": "Die Kennlinie ist oben flach."
+        },
+        {
+          "aussage": "Bei Losgröße 400 beträgt der mittlere Losbestand 400 Stück.",
+          "korrekt": false,
+          "begruendung": "LB = 400 / 2 = 200 Stück."
+        },
+        {
+          "aussage": "Puffer SBN 30, SBB 40, SBL 0 ergeben quadratisch 50 Stück.",
+          "korrekt": true,
+          "begruendung": "√(900 + 1.600) = √2.500 = 50 (statt 70 addiert)."
+        },
+        {
+          "aussage": "Bei 2.400 Stück/Jahr, 50 € je Bestellung und 6 € Lager je Stück und Jahr ist x_opt = 200.",
+          "korrekt": true,
+          "begruendung": "√(2 · 2.400 · 50 / 6) = √40.000 = 200."
+        },
+        {
+          "aussage": "Bei einem Milk-Run-Zyklus von 45 min mit Kanban beträgt das Bereitstellungsintervall 90 min.",
+          "korrekt": false,
+          "begruendung": "Bedarf wird übergeben → BI = MZ = 45 min."
+        }
+      ]
+    },
+    {
+      "id": "a5-10",
+      "typ": "rechnung",
+      "titel": "Kurzquiz Teil 2: fünf schnelle Rechnungen",
+      "aufgabe": "Berechne: (2) mittlerer Losbestand bei Losgröße 400; (3) Gesamtpuffer quadratisch bei SBN 30, SBB 40, SBL 0; (4) x_opt bei 2.400 Stück/Jahr, 50 € je Bestellung, 6 € Lager je Stück und Jahr; (5) Bereitstellungsintervall bei Milk-Run-Zyklus 45 min und Kanban.",
+      "themen": [
+        "bestandsarten",
+        "sicherheitsbestand",
+        "bestellmengenplanung",
+        "milk-run"
+      ],
+      "lernziel": "lz5-5",
+      "folie": 77,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "formeln": [
+        "andler-bestellmenge",
+        "sicherheitsbestand-quadratisch",
+        "milk-run-intervall"
+      ],
+      "loesungsweg": [
+        "(2) 400 / 2 = 200 Stück",
+        "(3) √(900 + 1.600) = √2.500 = 50 Stück",
+        "(4) √(2 · 2.400 · 50 / 6) = √40.000 = 200 Stück",
+        "(5) Bedarf wird übergeben → BI = MZ = 45 min"
+      ],
+      "ergebnis": "200 · 50 · 200 · 45 min",
+      "antworten": [
+        {
+          "label": "Losbestand",
+          "wert": 200,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Puffer",
+          "wert": 50,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "x_opt",
+          "wert": 200,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "BI",
+          "wert": 45,
+          "einheit": "min",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-11",
+      "typ": "zuordnung",
+      "titel": "Kurzquiz Teil 1: Welches Verfahren passt?",
+      "aufgabe": "Ordne jeder Situation das passende Bereitstellungsverfahren zu.",
+      "themen": [
+        "verbrauchsorientierte-bereitstellung",
+        "bedarfsorientierte-bereitstellung"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 44,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Schrauben, gleichmäßiger Verbrauch, zwei Behälter am Platz",
+          "rechts": "Kanban (Zwei-Behälter)"
+        },
+        {
+          "links": "Sitze, die in Fahrzeugreihenfolge ans Band kommen",
+          "rechts": "Just in Sequence"
+        },
+        {
+          "links": "Ein Bauteil, das nur für einen Kundenauftrag gebraucht wird",
+          "rechts": "Einzelbeschaffung im Bedarfsfall"
+        },
+        {
+          "links": "Alle 2 Tage füllt ein Logistiker auf den Sollbestand auf",
+          "rechts": "(T,S)-Politik"
+        },
+        {
+          "links": "Bestellung, sobald der Bestand unter 40 fällt, immer 200 Stück",
+          "rechts": "(s,Q)-Politik"
+        }
+      ]
+    },
+    {
+      "id": "a5-12",
+      "typ": "zuordnung",
+      "titel": "Bestellpolitiken",
+      "aufgabe": "Ordne jeder Bestellpolitik ihre Regel zu.",
+      "themen": [
+        "bestellpolitiken"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 22,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "(s,Q)",
+          "rechts": "Bei Unterschreiten von s eine feste Menge Q bestellen"
+        },
+        {
+          "links": "(s,S)",
+          "rechts": "Bei Unterschreiten von s auf den Sollbestand S auffüllen"
+        },
+        {
+          "links": "(T,Q)",
+          "rechts": "Alle T eine feste Menge Q – eigentlich prognoseorientiert"
+        },
+        {
+          "links": "(T,S)",
+          "rechts": "Alle T auf den Sollbestand S auffüllen"
+        }
+      ]
+    },
+    {
+      "id": "a5-13",
+      "typ": "zuordnung",
+      "titel": "ABC-XYZ-Matrix",
+      "aufgabe": "Ordne dem Feld der Matrix die empfohlene Bereitstellung zu (vereinfacht nach Folie 51).",
+      "themen": [
+        "abc-xyz-matrix"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 51,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "AX",
+          "rechts": "Einsatzsynchron, JIT"
+        },
+        {
+          "links": "CX",
+          "rechts": "Kanban, Zwei-Behälter"
+        },
+        {
+          "links": "AY",
+          "rechts": "Bedarfsorientiert (MRP)"
+        },
+        {
+          "links": "CY",
+          "rechts": "Bestellpunkt (s,Q)"
+        },
+        {
+          "links": "AZ",
+          "rechts": "Einzelbeschaffung"
+        }
+      ]
+    },
+    {
+      "id": "a5-14",
+      "typ": "zuordnung",
+      "titel": "Kanban-Formen",
+      "aufgabe": "Ordne jeder Kanban-Form ihre Umsetzung zu.",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 29,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Behälter-Kanban",
+          "rechts": "Behälter trägt alle Informationen, läuft in begrenzter Zahl um"
+        },
+        {
+          "links": "Signal-Kanban",
+          "rechts": "Dreieckskarte, Ampel oder Bodenmarkierung mit min/max"
+        },
+        {
+          "links": "Fifo-Regal",
+          "rechts": "Schräge Rollbahn – hinten befüllen, vorne entnehmen"
+        },
+        {
+          "links": "Zweistufiges Kanban",
+          "rechts": "Produktions-Kanban und Entnahme-Kanban über einen zentralen Supermarkt"
+        }
+      ]
+    },
+    {
+      "id": "a5-15",
+      "typ": "reihenfolge",
+      "titel": "Kanban-Regelkreis",
+      "aufgabe": "Bringe die Schritte des Kanban-Regelkreises in die richtige Reihenfolge.",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 24,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Verbraucher entnimmt einen vollen Behälter",
+        "Karte geht als Auftrag an den Lieferanten",
+        "Lieferant liefert genau diese Menge nach",
+        "Voller Behälter mit Karte zurück in den Supermarkt"
+      ]
+    },
+    {
+      "id": "a5-16",
+      "typ": "reihenfolge",
+      "titel": "MRP-I-Logik",
+      "aufgabe": "Bringe die Schritte der MRP-I-Logik in die richtige Reihenfolge.",
+      "themen": [
+        "mrp"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 32,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Primärbedarf aus der Programmplanung",
+        "Bruttosekundärbedarf",
+        "Nettosekundärbedarf (minus Lagerbestand)",
+        "Lose bilden",
+        "Termin- und Kapazitätsplanung",
+        "Auftragsveranlassung"
+      ]
+    },
+    {
+      "id": "a5-17",
+      "typ": "rechnung",
+      "titel": "Praxisphase A1: ABC-XYZ der Materialgruppen",
+      "aufgabe": "Übungsdaten (Menge/Jahr · Preis · VK): M1 Schrauben 6.000 · 0,10 € · 15 %; M2 Pneumatik 800 · 4 € · 30 %; M3 Sensoren 120 · 80 € · 45 %; M4 Greiferfinger 300 · 15 € · 60 %; M5 Batteriemodule 40 · 1.500 € · 80 %; M6 Fahrzeugkomponenten 10 · 3.000 € · 100 %; M7 Bauteile Bestückung 2.000 · 2 € · 20 %; M8 Probenbleche 1.500 · 6 € · 25 %; M9 Verbrauchsmaterial 3.000 · 0,80 € · 10 %. Regeln: A bis 75 % kumuliert, B bis 90 %, C Rest; X bis 25 % VK, Y bis 50 %, Z darüber. Klassifiziere alle Gruppen.",
+      "themen": [
+        "abc-analyse",
+        "xyz-analyse",
+        "abc-xyz-matrix"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 82,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Keine Musterlösung auf den Folien; selbst gerechnet. M8 liegt mit VK 25 % genau auf der Grenze und ist hier X ('bis 25 %').",
+      "formeln": [],
+      "loesungsweg": [
+        "Gesamtwert: 123.300 €",
+        "M5: 60.000 € (48,7 %, kum. 48,7 %) → A, VK 80 % → Z",
+        "M6: 30.000 € (24,3 %, kum. 73,0 %) → A, VK 100 % → Z",
+        "M3: 9.600 € (7,8 %, kum. 80,8 %) → B, VK 45 % → Y",
+        "M8: 9.000 € (7,3 %, kum. 88,1 %) → B, VK 25 % → X",
+        "M4: 4.500 € (3,6 %, kum. 91,7 %) → C, VK 60 % → Z",
+        "M7: 4.000 € (3,2 %, kum. 95,0 %) → C, VK 20 % → X",
+        "M2: 3.200 € (2,6 %, kum. 97,6 %) → C, VK 30 % → Y",
+        "M9: 2.400 € (1,9 %, kum. 99,5 %) → C, VK 10 % → X",
+        "M1: 600 € (0,5 %, kum. 100,0 %) → C, VK 15 % → X"
+      ],
+      "ergebnis": "M1 CX; M2 CY; M3 BY; M4 CZ; M5 AZ; M6 AZ; M7 CX; M8 BX; M9 CX",
+      "antworten": [
+        {
+          "label": "Gesamtwert",
+          "wert": 123300.0,
+          "einheit": "€",
+          "toleranz": 1
+        },
+        {
+          "label": "Anteil M5",
+          "wert": 48.7,
+          "einheit": "%",
+          "toleranz": 0.2
+        }
+      ]
+    },
+    {
+      "id": "a5-18",
+      "typ": "zuordnung",
+      "titel": "Praxisphase A1: Materialgruppen in der ABC-XYZ-Matrix",
+      "aufgabe": "Ordne jede Materialgruppe ihrem Matrixfeld zu (Ergebnis der Rechnung A1).",
+      "themen": [
+        "abc-xyz-matrix"
+      ],
+      "lernziel": "lz5-4",
+      "folie": 82,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Selbst gerechnet, keine Musterlösung auf den Folien.",
+      "paare": [
+        {
+          "links": "M1 Schrauben, Normteile",
+          "rechts": "CX"
+        },
+        {
+          "links": "M2 Pneumatik-Kleinteile",
+          "rechts": "CY"
+        },
+        {
+          "links": "M3 Sensoren",
+          "rechts": "BY"
+        },
+        {
+          "links": "M4 Greiferfinger (3D-Druck)",
+          "rechts": "CZ"
+        },
+        {
+          "links": "M5 Batteriemodule",
+          "rechts": "AZ"
+        },
+        {
+          "links": "M6 Fahrzeugkomponenten",
+          "rechts": "AZ"
+        },
+        {
+          "links": "M7 Bauteile Bestückungszellen",
+          "rechts": "CX"
+        },
+        {
+          "links": "M8 Laser-Probenbleche",
+          "rechts": "BX"
+        },
+        {
+          "links": "M9 Verbrauchsmaterial",
+          "rechts": "CX"
+        }
+      ]
+    },
+    {
+      "id": "a5-19",
+      "typ": "rechnung",
+      "titel": "Praxisphase A2: Kanban-Kreise M1 und M8",
+      "aufgabe": "240 Arbeitstage pro Jahr. M1 Schrauben (6.000/Jahr): WBZ 5 d, Behälter 100 Stück, S = 30 %. M8 Probenbleche (1.500/Jahr): WBZ 10 d, 25 Bleche je Palette, S = 20 %. Wie viele Karten bzw. Behälter, welcher Höchstbestand?",
+      "themen": [
+        "kanban"
+      ],
+      "lernziel": "lz5-3",
+      "folie": 83,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Keine Musterlösung auf den Folien; selbst gerechnet.",
+      "formeln": [
+        "kanban-kartenzahl"
+      ],
+      "loesungsweg": [
+        "M1: Verbrauch 6.000 / 240 = 25 Stück/d; WBZ-Verbrauch 125 Stück",
+        "M1: 125 / 100 · 1,3 = 1,625 → 2 Karten; Höchstbestand 200 Stück",
+        "M8: Verbrauch 1.500 / 240 = 6,25 Bleche/d; WBZ-Verbrauch 62,5",
+        "M8: 62,5 / 25 · 1,2 = 3,0 → 3 Paletten; Höchstbestand 75 Bleche"
+      ],
+      "ergebnis": "M1: 2 Karten, max. 200 Stück · M8: 3 Paletten, max. 75 Bleche",
+      "antworten": [
+        {
+          "label": "Karten M1",
+          "wert": 2,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Höchstbestand M1",
+          "wert": 200,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Behälter M8",
+          "wert": 3,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Höchstbestand M8",
+          "wert": 75,
+          "einheit": "Bleche",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-20",
+      "typ": "rechnung",
+      "titel": "Praxisphase A3: Bestellmenge und Lager für Probenbleche",
+      "aufgabe": "M8 Probenbleche: 1.500 Bleche/Jahr, 80 € je Bestellung, Lager und Zins 1,50 € je Blech und Jahr. Berechne die Andler-Menge, Losbestand, Sicherheitsbestand (Prozentmethode, S = 25 %), Durchschnitt, Maximum und die Palettenplätze (50 Bleche je Platz). Vergleiche mit Losgröße 200.",
+      "themen": [
+        "bestellmengenplanung",
+        "bestandsarten",
+        "sicherheitsbestand"
+      ],
+      "lernziel": "lz5-6",
+      "folie": 84,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Keine Musterlösung auf den Folien; selbst gerechnet. Sicherheitsbestand nach Prozentmethode als LG · S angesetzt, Lagerkosten nur auf den Losbestand (Andler ohne SB).",
+      "formeln": [
+        "andler-bestellmenge",
+        "losbestand",
+        "durchschnittsbestand",
+        "maximalbestand",
+        "sicherheitsbestand-prozent"
+      ],
+      "loesungsweg": [
+        "LGopt = √(2 · 1.500 · 80 / 1,5) = √160.000 = 400 Bleche",
+        "LB = 200; SB = 400 · 0,25 = 100; DB = 300; Max = 2 · 200 + 100 = 500 → 10 Palettenplätze",
+        "Kosten bei 400: 1.500/400 · 80 + 400/2 · 1,5 = 300 + 300 = 600 €/Jahr",
+        "Losgröße 200: 600 + 150 = 750 €/Jahr (+25 %); SB = 50; Max = 200 + 50 = 250 → 5 Plätze",
+        "Empfehlung: bei nur 36 m² Lager eher Losgröße 200 – Losgrößen nach Platz, nicht nur nach Formel"
+      ],
+      "ergebnis": "Andler 400 Bleche (600 €/a, 10 Plätze) vs. 200 Bleche (750 €/a, 5 Plätze)",
+      "antworten": [
+        {
+          "label": "LGopt",
+          "wert": 400.0,
+          "einheit": "Bleche",
+          "toleranz": 1
+        },
+        {
+          "label": "Maximalbestand bei 400",
+          "wert": 500,
+          "einheit": "Bleche",
+          "toleranz": 0
+        },
+        {
+          "label": "Palettenplätze bei 400",
+          "wert": 10,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Kosten bei 200",
+          "wert": 750,
+          "einheit": "€/Jahr",
+          "toleranz": 1
+        },
+        {
+          "label": "Palettenplätze bei 200",
+          "wert": 5,
+          "einheit": "",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a5-21",
+      "typ": "multiple-choice",
+      "titel": "Push oder Pull?",
+      "aufgabe": "Welche Aussage beschreibt den entscheidenden Unterschied zwischen Push und Pull?",
+      "themen": [
+        "push-pull"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 19,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "optionen": [
+        "Ob es eine Obergrenze für den Bestand gibt",
+        "Ob elektronisch oder mit Karten bestellt wird",
+        "Ob der Lieferant intern oder extern ist",
+        "Ob die Bestellmenge fest oder variabel ist"
+      ],
+      "korrekt": [
+        0
+      ],
+      "erklaerung": "Folie 19: Entscheidend ist, ob es eine Obergrenze für den Bestand gibt."
+    },
+    {
+      "id": "a5-22",
+      "typ": "multiple-choice",
+      "titel": "Ist Kanban einsatzsynchron?",
+      "aufgabe": "Welche Aussagen sind richtig? (mehrere richtig)",
+      "themen": [
+        "kanban",
+        "just-in-time"
+      ],
+      "lernziel": "lz5-2",
+      "folie": 33,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "optionen": [
+        "Kanban braucht einen Puffer und ist daher nicht einsatzsynchron",
+        "JIT strebt 'Zero Inventories' an",
+        "JIS ist bedarfsorientiert und zeitsynchron",
+        "Kanban ist ein bedarfsorientiertes Verfahren"
+      ],
+      "korrekt": [
+        0,
+        1,
+        2
+      ],
+      "erklaerung": "Kanban ist verbrauchsorientiert (Pull)."
+    }
+  ]
+}

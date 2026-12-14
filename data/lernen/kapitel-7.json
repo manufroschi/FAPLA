@@ -1,0 +1,1010 @@
+{
+  "kapitel": 7,
+  "titel": "Gestaltung der Produktionssteuerung",
+  "quelle": "Burggräf/Schuh (Hrsg.): Fabrikplanung, 2. Aufl., Springer Vieweg 2021, Kap. 7 (Folien zu Termin 8 folgen)",
+  "quellentyp": "lehrbuch",
+  "stand": "2026-12-14",
+  "hinweis": "Folien liegen noch nicht vor. Inhalte aus dem Lehrbuch Burggräf/Schuh; Lernziele aus der Buchgliederung abgeleitet. Wird nach Eingang der Folien abgeglichen.",
+  "lernziele": [
+    {
+      "id": "lz7-1",
+      "text": "Rekonfiguration und inkrementelle Anpassung der Produktionssteuerung unterscheiden"
+    },
+    {
+      "id": "lz7-2",
+      "text": "Stabilität und Synchronisation als Ziele der Produktionssteuerung erklären"
+    },
+    {
+      "id": "lz7-3",
+      "text": "Push- und Pull-Steuerung abgrenzen und Wechselwirkungen mit dem Layout benennen"
+    },
+    {
+      "id": "lz7-4",
+      "text": "Den Kundenkopplungspunkt positionieren und Entkopplungspunkte begründen"
+    },
+    {
+      "id": "lz7-5",
+      "text": "Die vier Kernaufgaben der Produktionssteuerung und ihre Konfiguration beschreiben"
+    },
+    {
+      "id": "lz7-6",
+      "text": "Logistische Kenngrößen definieren, berechnen und im Zielsystem positionieren"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k7-001",
+      "frage": "Was ist die Aufgabe der Produktionssteuerung?",
+      "antwort": "Sie definiert den organisatorischen Ablauf der Produktionsaufträge unter Berücksichtigung des Produktionsprogramms innerhalb der Vorgaben der Produktionsplanung – und setzt diese Vorgaben trotz unvermeidbarer Störungen um. Die daraus folgenden Materialflüsse wirken unmittelbar auf Arbeitsplatzstrukturen und damit auf Flächen- und Raumbedarf.",
+      "typ": "begriff",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7 (Einleitung), 7.2"
+    },
+    {
+      "id": "k7-002",
+      "frage": "Rekonfiguration vs. inkrementelle Anpassung der Produktionssteuerung?",
+      "antwort": "Rekonfiguration: radikale, gezielt eingeleitete Veränderung von Steuerungslogik und -konfiguration (Prozessmusterwechsel), z. B. bei veränderter Nachfrage, neuer Prozessstabilität, neuen Produkten oder Ressourcen; initiiert von der Produktionsleitung. Inkrementelle Anpassung: kontinuierliche Verbesserung an der bestehenden Konfiguration.",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung",
+        "wandlungsfaehigkeit",
+        "rekonfiguration-steuerung"
+      ],
+      "lernziel": "lz7-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1"
+    },
+    {
+      "id": "k7-003",
+      "frage": "Warum ist eine Rekonfiguration eine kritische Übergangsphase und wie hält man sie kurz?",
+      "antwort": "Es ist mit Leistungseinbußen zu rechnen: Mitarbeitende müssen sich an neue Prozesse gewöhnen, und die Prozesse müssen IT-seitig verankert und Stammdaten angepasst werden. Empfehlung: vorab ein überschaubares Pilotprojekt, neue Steuerungsprinzipien zuerst manuell umsetzen und erst nach positiven Erfahrungen automatisieren.",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung",
+        "rekonfiguration-steuerung"
+      ],
+      "lernziel": "lz7-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1"
+    },
+    {
+      "id": "k7-004",
+      "frage": "Welche zwei übergeordneten Ziele hat die Gestaltung der Produktionssteuerung?",
+      "antwort": "Stabilität und Synchronisation der Prozesse. Stabile Prozesse (angeglichene Kapazitätsbedarfe, ausgeglichene Schwankungen) machen Abläufe vorhersagbar – Voraussetzung für eine erfolgreiche Synchronisation. Beide dienen einer möglichst effizienten Produktion.",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.1"
+    },
+    {
+      "id": "k7-005",
+      "frage": "Wann gilt ein Produktionsprozess als stabil, und welches Werkzeug stabilisiert ihn?",
+      "antwort": "Wenn sich die Zustandsvariablen trotz wechselnder Parameter (Störgrößen) weitgehend im Gleichgewicht befinden (analog zum stabilen Regelkreis). Werkzeug: Bedarfsglättung – Nachfrage innerhalb einer Produktionsphase künstlich glätten, um ein gleichbleibendes tägliches Volumen zu erreichen; Voraussetzung für Standardisierung und hohe Auslastung.",
+      "typ": "begriff",
+      "themen": [
+        "produktionssteuerung",
+        "nivellierung"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.1.1"
+    },
+    {
+      "id": "k7-006",
+      "frage": "Was bedeutet Synchronisation in der Produktion?",
+      "antwort": "Abgleich von Frequenz und Phase der Prozesse ('gleicher Rhythmus zur gleichen Zeit'), sodass sie parallel oder in definierter Abfolge durchlaufen werden. Ziel: Verschwendung reduzieren. Formal: identische, verallgemeinerte sowie Frequenz- und Phasensynchronisation; in der Produktion meist Letztere.",
+      "typ": "begriff",
+      "themen": [
+        "produktionssteuerung",
+        "synchronisation-stabilitaet"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.1.2"
+    },
+    {
+      "id": "k7-007",
+      "frage": "Wie unterscheiden sich das Synchronisationsverständnis von Ford und von Takeda?",
+      "antwort": "Ford: Materialfluss nach einem festgelegten, sequenzierten, gleichmäßigen Produktionsplan – eng mit der Fließmontage verbunden, für heutige Dynamik zu eng. Takeda: benötigte Teile in notwendiger Stückzahl zum geforderten Zeitpunkt herstellen, transportieren, weitergeben, managen, verbessern – mit wenig Personal und Maschinen, kurzer Durchlaufzeit, autonome Kontrollinstanz für Abweichungen. Das Buch folgt dem weiteren Verständnis (Just-in-Time).",
+      "typ": "analyse",
+      "themen": [
+        "produktionssteuerung",
+        "just-in-time",
+        "synchronisation-stabilitaet"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.1.2"
+    },
+    {
+      "id": "k7-008",
+      "frage": "Welche Rolle spielt die Taktzeit für die Synchronisation?",
+      "antwort": "Taktzeit = Gesamtzeit der Produktion / Kundennachfrage der Periode. Alle Arbeitsinhalte werden auf annähernd gleiche Zykluszeit angeglichen; die Station mit der längsten Zykluszeit ist der Engpass und gibt als Schrittmacher den Takt vor. Taktzeit je Periode neu ermitteln, Annahmen aber wegen Umrüst- und Schulungsaufwand höchstens zweimal im Jahr anpassen.",
+      "typ": "rechnung",
+      "themen": [
+        "produktionssteuerung",
+        "leistungsabstimmung",
+        "synchronisation-stabilitaet"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "formeln": [
+        "taktzeit"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.1.2"
+    },
+    {
+      "id": "k7-009",
+      "frage": "Wie beeinflussen sich Layout und Produktionssteuerung gegenseitig?",
+      "antwort": "Layout → Steuerung mittelbar über Stammdaten (Transport- und Wegezeiten, Vorgabezeiten, Suchaufwände) und unmittelbar (Puffer- und Bereitstellflächen begrenzen die Auftragsfreigabe; Rollenbahnen oder Durchlaufregale schränken die Reihenfolge ein; Segmente prägen die Ziele). Steuerung → Layout: z. B. Flächenbedarf für Lagerung am Arbeitsplatz. Layout = strukturbezogene, starre Steuerung; Produktionssteuerung = informationsbasiert, flexibel.",
+      "typ": "analyse",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.2"
+    },
+    {
+      "id": "k7-010",
+      "frage": "Wertorientierung vs. Planungsorientierung bei der Steuerungsauslegung?",
+      "antwort": "Wertorientierung stellt wertschöpfende Prozesse in den Mittelpunkt und setzt auf effiziente, schlanke Steuerung – hier ist layoutbedingte Steuerung verortet. Planungsorientierung optimiert die Wertschöpfung mit hohem Steuerungsaufwand (einschließlich hoher Personalkosten).",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.2"
+    },
+    {
+      "id": "k7-011",
+      "frage": "Welche fünf Merkmale haben Fertigungssegmente nach Wildemann?",
+      "antwort": "Markt- und Zielausrichtung (spezifische Wettbewerbsstrategie), Produktorientierung (keine Leistungsinterdependenzen), mehrere Stufen der Prozesskette (Transparenz), Integration indirekter Bereiche (weniger Schnittstellen), Kosten- und Ergebnisverantwortung. Wirkung: Qualität, Kosten und Zeit verbessern sich.",
+      "typ": "begriff",
+      "themen": [
+        "segmentierung",
+        "gestaltungsprinzipien-segmente",
+        "segmentierte-steuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.3"
+    },
+    {
+      "id": "k7-012",
+      "frage": "Was ist die Maxime einer segmentierten Produktionssteuerung – und was ist sie nicht?",
+      "antwort": "Abgestimmte, je Segment unterschiedliche Steuerungslogiken für eine optimierte logistische Zielerreichung; lokal testen, dann zentral integrieren. Sie ist keine uneingeschränkte Dezentralisierung oder 'Anarchie': Datenkonsistenz und klare Strukturen und Grenzen bleiben Pflicht.",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung",
+        "produktionssteuerung",
+        "segmentierte-steuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.3"
+    },
+    {
+      "id": "k7-013",
+      "frage": "Push vs. Pull in der Produktionssteuerung (operatives Verständnis)?",
+      "antwort": "Push: antizipierend, zentral gesteuert – aus Plan- oder Prognosedaten die Endproduktmenge, per Stückliste die Teilebedarfe; Aufträge an die Stationen, Teile werden in die Folgestation 'geschoben'. Pull: reaktiv – die tatsächliche Nachfrage bzw. der Verbrauch löst einen Auftrag an die vorgelagerte Station aus; das Produkt wird 'gezogen' (z. B. Kanban). Dazu hybride Formen.",
+      "typ": "konzept",
+      "themen": [
+        "push-pull",
+        "produktionssteuerung",
+        "push-pull-steuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.1.4"
+    },
+    {
+      "id": "k7-014",
+      "frage": "Wo liegen die Grenzen von Pull-Systemen wie Kanban?",
+      "antwort": "Sie verankern Steuerungsaufgaben in der Struktur (Kopplung, begrenzte Behälterzahl → begrenzter WIP), wirken aber nur in engen Prozessgrenzen. Starke Nachfrageschwankungen oder schwankende Wiederbeschaffungszeiten/-mengen können sie kollabieren lassen; bei variierenden Bearbeitungszeiten sinkt die Produktivität ohne ausreichende Puffer.",
+      "typ": "analyse",
+      "themen": [
+        "kanban",
+        "push-pull",
+        "push-pull-steuerung"
+      ],
+      "lernziel": "lz7-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2"
+    },
+    {
+      "id": "k7-015",
+      "frage": "Was bedeutet logistische Positionierung nach der Theorie der Produktionskennlinien?",
+      "antwort": "Einen Zielbestand als Betriebspunkt der Produktion oder eines Arbeitssystems einstellen (Wiendahl/Nyhuis). Daraus folgen Zielwerte für Auslastung und Durchlaufzeit, die als Stammdaten in die Planung gehen. Danach muss die Steuerung den Betriebspunkt im Betrieb halten.",
+      "typ": "begriff",
+      "themen": [
+        "produktionssteuerung",
+        "produktionskennlinien"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2"
+    },
+    {
+      "id": "k7-016",
+      "frage": "Welche drei Stufen hat der Leitfaden zur Konfiguration der Produktionssteuerung?",
+      "antwort": "1 Wertstromanalyse (Ist-Wertstrom, Anforderungen), 2 Bildung von Steuerungsabschnitten (Segmentierung mit Kunden- und Entkopplungspunkten), 3 Gestaltung der Steuerungsaufgaben (Verfahren für Auftragserzeugung, -freigabe, Reihenfolgebildung, Kapazitätssteuerung).",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2"
+    },
+    {
+      "id": "k7-017",
+      "frage": "Was ist ein Wertstrom und was leistet die produktionslogistische Wertstromanalyse?",
+      "antwort": "Wertstrom: alle wertschöpfenden und nicht wertschöpfenden Aktivitäten, die den Fluss eines Produkts über die Supply Chain ermöglichen. Die Analyse visualisiert und verknüpft Material- und Informationsfluss, deckt Verschwendung und Flussabrisse auf und wird um logistische Kennzahlen erweitert (Termintreue, Auslastung, Varianzen von Durchlaufzeit und Losgrößen, Schwankungen von Bedarfsrate und Wiederbeschaffungszeit).",
+      "typ": "begriff",
+      "themen": [
+        "wertstromanalyse"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.1"
+    },
+    {
+      "id": "k7-018",
+      "frage": "Wie wird ein Ist-Wertstrom aufgenommen?",
+      "antwort": "Produktfamilie festlegen (gleiche/ähnliche Produktionsschritte, Sicht der Produktion). Grundelemente: Produktions- und Geschäftsprozesse, Material- und Informationsfluss, Kunde, Lieferant. Prozesskästen je ununterbrochenem Materialfluss (parallel untereinander), Datenkästen mit Kennzahlen, Warndreiecke für Bestände (mit Menge und Reichweite), am Ende Zeitlinie für die Verweilzeit.",
+      "typ": "konzept",
+      "themen": [
+        "wertstromanalyse"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.1"
+    },
+    {
+      "id": "k7-019",
+      "frage": "Vertikale vs. horizontale Segmentierung?",
+      "antwort": "Vertikal: Fertigungsressourcen prozessorientiert auf Produkt-Markt-Kombinationen ausrichten → parallele Wertschöpfungsketten (physische Ebene; im Werkstatt-geprägten Maschinenbau oft nur bedingt möglich). Horizontal: Wertschöpfungskette anhand logistischer Anforderungen in Steuerungsabschnitte teilen, getrennt durch Entkopplungspunkte (informatorische Ebene) → differenzierte Steuerungslogik.",
+      "typ": "analyse",
+      "themen": [
+        "segmentierung",
+        "produktionssteuerung",
+        "steuerungsabschnitte"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2"
+    },
+    {
+      "id": "k7-020",
+      "frage": "Was ist der Kundenkopplungspunkt (KKP)?",
+      "antwort": "Die Stelle in der Kette Beschaffung–Fertigung–Montage–Versand, ab der Aufträge bestimmten Kunden zugeordnet sind: Übergang von kundenneutraler (Lagerfertigung, prognose- oder verbrauchsorientiert) zu kundenauftragsspezifischer Produktion. Wichtigstes Merkmal zur Segmentierung.",
+      "typ": "begriff",
+      "themen": [
+        "kundenkopplungspunkt"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.1"
+    },
+    {
+      "id": "k7-021",
+      "frage": "Wovon hängt die Position des Kundenkopplungspunkts ab?",
+      "antwort": "1 Verhältnis von erwarteter Lieferzeit zu Durchlaufzeit: je kleiner, desto mehr Schritte müssen kundenanonym laufen (kürzere Durchlaufzeit durch Rüstzeit, Bestand, Losgröße verschiebt den KKP). 2 Variantenentstehung: Bestände im Synchronisationslager steigen mit jedem variantenbildenden Schritt → KKP möglichst vor die Variantenentstehung. Zielkonflikt Lagerbestandskosten gegen Lieferzeit.",
+      "typ": "analyse",
+      "themen": [
+        "kundenkopplungspunkt"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.1"
+    },
+    {
+      "id": "k7-022",
+      "frage": "Welche logistischen Ziele dominieren vor und nach dem Kundenkopplungspunkt?",
+      "antwort": "Vorher: Betriebskosten und Bestände. Nachher: Durchlaufzeit und Liefertermintreue. Am KKP wechselt das Steuerungsparadigma; das Synchronisationslager dazwischen muss sorgfältig dimensioniert werden (zu früh/zu viel → Bestand, zu spät/zu wenig → Engpass, längere Durchlaufzeit).",
+      "typ": "analyse",
+      "themen": [
+        "kundenkopplungspunkt"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.1"
+    },
+    {
+      "id": "k7-023",
+      "frage": "Nach welchen Kriterien setzt man weitere Entkopplungspunkte?",
+      "antwort": "Prozessstabilität (instabile Prozesse abtrennen, stabile zusammenfassen), Prozesskommunalität (vor Abknickpunkten, an denen Bauteilwege auseinanderlaufen), Fertigungstechnologien (vor und hinter Chargenprozessen wie Wärmebehandlung), Organisationsstrukturen (Verantwortungsübergänge, Fremdfertiger), Engpässe (gegen vorgelagerte Störungen entkoppeln).",
+      "typ": "konzept",
+      "themen": [
+        "entkopplungsmechanismen"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.2"
+    },
+    {
+      "id": "k7-024",
+      "frage": "Welche Entkopplungsmechanismen gibt es?",
+      "antwort": "Entkopplung durch Bestand (Lagerbestände: Sicherheits- und Losgrößenbestand; gleichen zeitliche und mengenmäßige Diskrepanzen aus; kosten Kapital und Platz) und Entkopplung durch Kapazität (flexible Kapazitäten kompensieren Rückstände; Retardationszeit beachten). Zeitliche Sicherheitspuffer lassen sich immer in einen der beiden überführen.",
+      "typ": "konzept",
+      "themen": [
+        "entkopplungsmechanismen"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.3"
+    },
+    {
+      "id": "k7-025",
+      "frage": "Warum bevorzugt man nach dem Kundenkopplungspunkt die Entkopplung durch Kapazität?",
+      "antwort": "Entkopplung durch Bestand verlängert die Durchlaufzeit und damit im kundenauftragsbezogenen Teil die Lieferzeit.",
+      "typ": "analyse",
+      "themen": [
+        "entkopplungsmechanismen",
+        "kundenkopplungspunkt"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.3"
+    },
+    {
+      "id": "k7-026",
+      "frage": "Woraus setzt sich Kapazitätsflexibilität zusammen?",
+      "antwort": "Aus Betriebsmittel- und Mitarbeiterflexibilität; die Gesamtflexibilität ist das Minimum beider. Betriebsmittel: Anzahl ändern, fremd vergeben, Wartung verschieben, Ausweichmaschinen, Intensität erhöhen. Mitarbeitende: Arbeitszeitflexibilität (Überstunden, Wochenendschichten, Kurzarbeit), Mehrfachqualifikation, Einstellung/Entlassung. Kapazitätserhöhung am Durchsatzengpass ausrichten.",
+      "typ": "konzept",
+      "themen": [
+        "entkopplungsmechanismen",
+        "personalbedarf"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "formeln": [
+        "kapazitaetsflexibilitaet"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.2.3"
+    },
+    {
+      "id": "k7-027",
+      "frage": "Welche vier Kernaufgaben hat die Produktionssteuerung nach Lödding?",
+      "antwort": "Auftragserzeugung, Auftragsfreigabe (beide vor dem Produktionsprozess), Reihenfolgebildung und Kapazitätssteuerung (greifen kurzfristig in die laufende Produktion ein). Für alle vier müssen abgestimmte Mechanismen gewählt werden.",
+      "typ": "begriff",
+      "themen": [
+        "steuerungsaufgaben"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3"
+    },
+    {
+      "id": "k7-028",
+      "frage": "Was umfasst die Auftragserzeugung?",
+      "antwort": "Übergang von Planung zu Steuerung: Nettobedarfe ermitteln und in Produktionsaufträge umwandeln (stückzahl- → auftragszeitorientiert). Funktionen: Durchlaufterminierung, Disposition der Beschaffung, Arbeitsplanzuordnung, Losgrößenbildung, Kapazitätsgrobplanung. Ergebnis: Plan-Zugang, Plan-Abgang und geplante Reihenfolge.",
+      "typ": "konzept",
+      "themen": [
+        "steuerungsaufgaben",
+        "auftragserzeugung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.1"
+    },
+    {
+      "id": "k7-029",
+      "frage": "Welche Konfigurationsmerkmale hat die Auftragserzeugung?",
+      "antwort": "Auslöseart (Kundenauftrag/Auftragsfertigung, Verbrauch/Lagerfertigung, Programm/programmorientierte Lagerfertigung), Auslöselogik (periodisch oder ereignisorientiert), Erzeugungsumfang (ein- oder mehrstufig), Verfahrenscharakter (spezifisch oder generisch). Auftragsfertigung ist nur möglich, wenn die Durchlaufzeit kleiner ist als die geforderte Lieferzeit.",
+      "typ": "konzept",
+      "themen": [
+        "steuerungsaufgaben",
+        "auftragserzeugung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.1"
+    },
+    {
+      "id": "k7-030",
+      "frage": "Welche Kriterien der Auftragsfreigabe gibt es?",
+      "antwort": "1 Sofortige Freigabe (Null-Kriterium; lange, streuende Durchlaufzeiten, kaum geeignet). 2 Nach Plan-Starttermin (MRP II, in PPS-Systemen verbreitet, störanfällig). 3 Bestandsregelnd: Freigabe, wenn der Bestand eine Grenze unterschreitet, z. B. ConWIP – stabilisiert Durchlaufzeiten. 4 Nach Belastung der Arbeitssysteme (Sonderfall der Bestandsregelung).",
+      "typ": "konzept",
+      "themen": [
+        "steuerungsaufgaben",
+        "auftragsfreigabe",
+        "conwip"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.2"
+    },
+    {
+      "id": "k7-031",
+      "frage": "Zentrale vs. dezentrale Bestandsregelung; periodische vs. ereignisorientierte Freigabe?",
+      "antwort": "Zentral (niedriger Detaillierungsgrad): Bestand der ganzen Fertigung, Freigabe ganzer Aufträge. Dezentral (hoch): Bestand einzelner Arbeitssysteme, Freigabe je Arbeitsvorgang – komplexer, aber planbarere Durchlaufzeiten. Periodisch: zu festen Zeitpunkten, wenig Aufwand, aber Bestandsschwankungen. Ereignisorientiert: bei Ereignissen (Auftrag erzeugt, Starttermin, Bestandsgrenze), gleichmäßiger, aufwendiger.",
+      "typ": "analyse",
+      "themen": [
+        "auftragsfreigabe",
+        "conwip"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.2"
+    },
+    {
+      "id": "k7-032",
+      "frage": "Wovon hängt der Einfluss der Reihenfolgebildung ab, und welche Regeln gibt es?",
+      "antwort": "Vom Bestand: je größer die Warteschlange, desto größer der Dispositionsspielraum – mit sinkendem Bestand sinkt die Bedeutung. Größter Einfluss auf die Termintreue. Regeln: FIFO, frühester Plan-Starttermin, frühester Plan-Endtermin, kürzeste und längste Operationszeit, geringster Restschlupf; dazu Servicegrad-Regeln (Lagerfertigung) und rüstzeitoptimierende Reihenfolge (Konflikt mit Termintreue und Bestand). Entscheidend ist die Reihenfolgedisziplin.",
+      "typ": "konzept",
+      "themen": [
+        "steuerungsaufgaben",
+        "reihenfolgebildung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.3"
+    },
+    {
+      "id": "k7-033",
+      "frage": "Leistungsmaximierende vs. rückstandsregelnde Kapazitätssteuerung?",
+      "antwort": "Leistungsmaximierend: Engpässe mit maximaler Kapazität versorgen, wenn hoher Output gefragt ist oder Standardprodukte auf teuren Anlagen laufen. Rückstandsregelnd: Kapazität so steuern, dass der Rückstand (Plan-Abgang − Ist-Abgang) minimal wird – verbessert die Termintreue bei hoher Kapazitätsflexibilität; periodisch (z. B. Wochenendschichten planen) plus ereignisorientiert ergänzen.",
+      "typ": "konzept",
+      "themen": [
+        "steuerungsaufgaben",
+        "kapazitaetssteuerung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.2.3.4"
+    },
+    {
+      "id": "k7-034",
+      "frage": "Wie ist die Logistikeffizienz definiert?",
+      "antwort": "Logistikeffizienz = Logistikleistung / Logistikkosten. Leistung: Durchsatz, Durchlaufzeit, Termintreue. Kosten: Bestandskosten und Betriebskosten. Die Auslastung ist bewusst keine eigene Zielgröße – sie verlängert Durchlaufzeiten und verschlechtert die Termintreue; sie wird durch Betriebskosten und Durchsatz abgelöst.",
+      "typ": "rechnung",
+      "themen": [
+        "logistische-kenngroessen",
+        "logistikeffizienz"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [
+        "logistikeffizienz"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1"
+    },
+    {
+      "id": "k7-035",
+      "frage": "Welche Bestandsarten unterscheidet Lödding und warum ist der Bestand eine wichtige Kenngröße?",
+      "antwort": "Lagerbestand (Rohmaterial, Halbfabrikate, Fertigware) und Fertigungsbestand (freigegebene, nicht fertige Aufträge); dazu Umlaufbestand zwischen zwei Erfassungsstellen. Bestand bindet Kapital und Fläche, ist Regelgröße für die Durchlaufzeit und verdeckt Störungen. Wert: Materialeinzelkosten der Fremdbezugsteile, Kenngröße ist der mittlere Bestandswert.",
+      "typ": "konzept",
+      "themen": [
+        "logistische-kenngroessen",
+        "bestandsarten"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1.1"
+    },
+    {
+      "id": "k7-036",
+      "frage": "Was sind Betriebskosten im Sinne der Theory of Constraints?",
+      "antwort": "Die Mittel, die ein System ausgibt, um Bestände in Durchsatz umzuwandeln: alle nicht-variablen Kosten zur Sicherung eines Kapazitätsniveaus (Gemeinkosten, Löhne und Gehälter, Zinsen, Abschreibungen, Energie, Steuern, auch PPS-Kosten). Finanzierungskosten gekaufter Maschinen sind 'sunk costs' – deshalb ist hohe Auslastung kein Selbstzweck.",
+      "typ": "begriff",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1.2"
+    },
+    {
+      "id": "k7-037",
+      "frage": "Wie ist der Durchsatz nach Goldratt definiert?",
+      "antwort": "Die Mittel, die ein System durch Verkäufe verdient: Nettoerlös minus total variable Kosten der verkauften Produkte im Zeitraum. Nicht verkaufte Produkte zählen zum Bestand. Variable Kosten: Material, ggf. Fremdbezug, Auftragsbearbeitung, Zölle, Transport – keine direkten Löhne (außer stückabhängig bezahlt) und keine Gemeinkosten. In der Lagerfertigung das Äquivalent zum Servicegrad.",
+      "typ": "begriff",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [
+        "durchsatz-toc"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1.3"
+    },
+    {
+      "id": "k7-038",
+      "frage": "Wie berechnet man die Durchlaufzeit eines Auftrags?",
+      "antwort": "ZDL = TAE − TAB in Betriebskalendertagen (Bearbeitungsende minus Bearbeitungsanfang bzw. Freigabe bis Fertigstellung). Kenngröße: mittlere Durchlaufzeit aller im Zeitraum fertiggestellten Aufträge. In der Auftragsfertigung Untergrenze der Lieferzeit; in der Lagerfertigung sinkt der Servicegrad mit Länge und Streuung.",
+      "typ": "rechnung",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [
+        "durchlaufzeit-auftrag"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1.4"
+    },
+    {
+      "id": "k7-039",
+      "frage": "Wie berechnet man die Termintreue und welche Arten gibt es?",
+      "antwort": "TT = Anzahl Aufträge mit TAUG ≤ TA ≤ TAOG / Anzahl aller Aufträge im Zeitraum (Terminabweichung innerhalb der Toleranz). Arten: Zugangs-, Abgangs- und relative Termintreue von Produktions- und Lageraufträgen sowie Liefertreue (gegenüber dem Kundenwunschtermin). Hohe Abgangstermintreue ist Voraussetzung für kostengünstige Liefertreue.",
+      "typ": "rechnung",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [
+        "termintreue"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.1.5"
+    },
+    {
+      "id": "k7-040",
+      "frage": "Wie werden die logistischen Ziele zueinander positioniert?",
+      "antwort": "Im Gesamtzielsystem der Logistikeffizienz, weil die Ziele komplementär, konkurrierend oder unabhängig sind (hoher Durchsatz, kurze Durchlaufzeit, hohe Termintreue vs. niedrige Bestände und Betriebskosten). Normiert vergleichen mit anderen Standorten oder Best Practice; heuristisch mit Nutzwertanalyse, AHP oder Data Envelopment Analysis.",
+      "typ": "konzept",
+      "themen": [
+        "logistische-kenngroessen",
+        "logistikeffizienz"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.2"
+    },
+    {
+      "id": "k7-041",
+      "frage": "Wofür nutzt man Simulation bei der Produktionssteuerung?",
+      "antwort": "Neue Steuerungsstrategien entwickeln und die Wirksamkeit konkreter Strategien validieren (z. B. Reihenfolgeregel vs. Durchlaufzeit). Ebenen: strategisch (aggregierte Kennzahlen), taktisch (Wochenplan), operativ (kurzfristige Störungen). Diskrete ereignisorientierte Simulation (DES) bildet – anders als MRP – begrenzte Kapazitäten ab; auch online und mit Heuristiken (Simulated Annealing u. a.).",
+      "typ": "konzept",
+      "themen": [
+        "produktionssteuerung",
+        "simulation-produktionssteuerung"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "7.3.3"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a7-01",
+      "typ": "zuordnung",
+      "titel": "Kernaufgaben der Produktionssteuerung",
+      "aufgabe": "Ordne jede Steuerungsfunktion ihrer Kernaufgabe zu.",
+      "themen": [
+        "steuerungsaufgaben"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 7.2.3 zusammengestellt.",
+      "buchabschnitt": "7.2.3",
+      "paare": [
+        {
+          "links": "Losgrößenbildung und Durchlaufterminierung",
+          "rechts": "Auftragserzeugung"
+        },
+        {
+          "links": "Verfügbarkeitsprüfung und Umlaufbestandskontrolle",
+          "rechts": "Auftragsfreigabe"
+        },
+        {
+          "links": "Prioritätsregel für die Warteschlange",
+          "rechts": "Reihenfolgebildung"
+        },
+        {
+          "links": "Überstunden, Springer, Rückstandsregelung",
+          "rechts": "Kapazitätssteuerung"
+        }
+      ]
+    },
+    {
+      "id": "a7-02",
+      "typ": "zuordnung",
+      "titel": "Kriterien der Auftragsfreigabe",
+      "aufgabe": "Ordne jedem Freigabekriterium seine Wirkung zu.",
+      "themen": [
+        "auftragsfreigabe",
+        "conwip"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 7.2.3.2 zusammengestellt.",
+      "buchabschnitt": "7.2.3.2",
+      "paare": [
+        {
+          "links": "Sofortige Freigabe",
+          "rechts": "Null-Kriterium – lange, stark streuende Durchlaufzeiten"
+        },
+        {
+          "links": "Freigabe nach Plan-Starttermin",
+          "rechts": "setzt den Plan exakt um (MRP II), aber störanfällig"
+        },
+        {
+          "links": "Bestandsregelnde Freigabe (ConWIP)",
+          "rechts": "koppelt Ist-Zugang an Ist-Abgang, stabilisiert Durchlaufzeiten"
+        },
+        {
+          "links": "Belastungsorientierte Freigabe",
+          "rechts": "berücksichtigt die Belastung der Arbeitssysteme, Sonderfall der Bestandsregelung"
+        }
+      ]
+    },
+    {
+      "id": "a7-03",
+      "typ": "zuordnung",
+      "titel": "Entkopplungspunkte setzen",
+      "aufgabe": "Ordne die Situation dem Kriterium für einen Entkopplungspunkt zu.",
+      "themen": [
+        "entkopplungsmechanismen"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Situationen beispielhaft formuliert nach Burggräf/Schuh Abschn. 7.2.2.2.",
+      "buchabschnitt": "7.2.2.2",
+      "paare": [
+        {
+          "links": "Härterei arbeitet in großen Chargen",
+          "rechts": "Fertigungstechnologie"
+        },
+        {
+          "links": "Ein Lohnfertiger liefert mit stark schwankender Durchlaufzeit",
+          "rechts": "Organisationsstruktur (Schnittstelle zum Fremdfertiger)"
+        },
+        {
+          "links": "Ab einem Arbeitsgang laufen die Wege der Bauteile auseinander",
+          "rechts": "Prozesskommunalität"
+        },
+        {
+          "links": "Eine Maschine bestimmt den Durchsatz der Fertigung",
+          "rechts": "Engpass"
+        },
+        {
+          "links": "Ein Bereich hat stark schwankende Termintreue und Losgrößen",
+          "rechts": "Prozessstabilität"
+        }
+      ]
+    },
+    {
+      "id": "a7-04",
+      "typ": "wahr-falsch",
+      "titel": "Kundenkopplungspunkt",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "kundenkopplungspunkt",
+        "entkopplungsmechanismen"
+      ],
+      "lernziel": "lz7-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aussagen aus Burggräf/Schuh Abschn. 7.2.2 zusammengestellt.",
+      "buchabschnitt": "7.2.2",
+      "aussagen": [
+        {
+          "aussage": "Vor dem Kundenkopplungspunkt wird kundenanonym nach Prognose oder Verbrauch gefertigt.",
+          "korrekt": true,
+          "begruendung": "Erst nach dem KKP sind Aufträge bestimmten Kunden zugeordnet."
+        },
+        {
+          "aussage": "Nach dem Kundenkopplungspunkt dominieren Bestände und Betriebskosten als Ziele.",
+          "korrekt": false,
+          "begruendung": "Nachher dominieren Durchlaufzeit und Liefertermintreue; vorher Bestände und Betriebskosten."
+        },
+        {
+          "aussage": "Der KKP sollte möglichst vor den Punkten der Variantenentstehung liegen.",
+          "korrekt": true,
+          "begruendung": "Sonst steigen die Bestände im Synchronisationslager mit jeder Variante."
+        },
+        {
+          "aussage": "Im kundenauftragsbezogenen Teil ist Entkopplung durch Bestand vorzuziehen.",
+          "korrekt": false,
+          "begruendung": "Bestand verlängert die Durchlaufzeit und damit die Lieferzeit; dort Kapazität nutzen."
+        },
+        {
+          "aussage": "Auftragsfertigung ist nur möglich, wenn die Durchlaufzeit kleiner als die geforderte Lieferzeit ist.",
+          "korrekt": true,
+          "begruendung": "Grundregel der Auftragserzeugung (Abschn. 7.2.3.1)."
+        }
+      ]
+    },
+    {
+      "id": "a7-05",
+      "typ": "multiple-choice",
+      "titel": "Logistikeffizienz",
+      "aufgabe": "Welche Größe ist im Zielsystem der Logistikeffizienz bewusst KEINE eigene Zielgröße?",
+      "themen": [
+        "logistische-kenngroessen",
+        "logistikeffizienz"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Frage aus Burggräf/Schuh Abschn. 7.3.1.",
+      "buchabschnitt": "7.3.1",
+      "optionen": [
+        "Durchsatz",
+        "Auslastung",
+        "Termintreue",
+        "Bestand"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Die Auslastung wird durch Betriebskosten und Durchsatz abgelöst; hohe Auslastung verlängert Durchlaufzeiten und verschlechtert die Termintreue."
+    },
+    {
+      "id": "a7-06",
+      "typ": "zuordnung",
+      "titel": "Kenngrößen zuordnen",
+      "aufgabe": "Ordne die Kenngröße der Logistikleistung oder den Logistikkosten zu und nenne ihre Definition.",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 7.3.1 zusammengestellt.",
+      "buchabschnitt": "7.3.1",
+      "paare": [
+        {
+          "links": "Durchsatz",
+          "rechts": "Leistung – Nettoerlös minus variable Kosten der verkauften Produkte"
+        },
+        {
+          "links": "Durchlaufzeit",
+          "rechts": "Leistung – Freigabe bis Fertigstellung eines Auftrags"
+        },
+        {
+          "links": "Termintreue",
+          "rechts": "Leistung – Anteil der Aufträge innerhalb der Termintoleranz"
+        },
+        {
+          "links": "Bestand",
+          "rechts": "Kosten – mittlerer Wert der Fremdbezugsteile in Fertigung und Lager"
+        },
+        {
+          "links": "Betriebskosten",
+          "rechts": "Kosten – Mittel zur Umwandlung von Bestand in Durchsatz"
+        }
+      ]
+    },
+    {
+      "id": "a7-07",
+      "typ": "rechnung",
+      "titel": "Mittlere Durchlaufzeit",
+      "aufgabe": "Acht Aufträge wurden im Zeitraum fertig (Bearbeitungsanfang → Bearbeitungsende in BKT): 3→7, 4→9, 10→15, 12→12, 14→20, 15→18, 20→24, 21→27. Berechne die mittlere Durchlaufzeit.",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Formel 7.2 aus Burggräf/Schuh.",
+      "buchabschnitt": "7.3.1.4",
+      "formeln": [
+        "durchlaufzeit-auftrag"
+      ],
+      "loesungsweg": [
+        "ZDL = TAE − TAB je Auftrag: 4, 5, 5, 0, 6, 3, 4, 6 BKT",
+        "Summe 33 BKT / 8 Aufträge = 4,12 BKT"
+      ],
+      "ergebnis": "Mittlere Durchlaufzeit 4,12 BKT.",
+      "antworten": [
+        {
+          "label": "Mittlere Durchlaufzeit",
+          "wert": 4.125,
+          "einheit": "BKT",
+          "toleranz": 0.05
+        }
+      ]
+    },
+    {
+      "id": "a7-08",
+      "typ": "rechnung",
+      "titel": "Termintreue",
+      "aufgabe": "Zehn Aufträge haben die Terminabweichungen (BKT): -3, -1, 0, 0, 1, 1, 2, 2, 3, 5. Toleriert wird −1 bis +2 BKT. Wie hoch ist die Termintreue?",
+      "themen": [
+        "logistische-kenngroessen"
+      ],
+      "lernziel": "lz7-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Formel 7.3 aus Burggräf/Schuh.",
+      "buchabschnitt": "7.3.1.5",
+      "formeln": [
+        "termintreue"
+      ],
+      "loesungsweg": [
+        "Innerhalb −1 ≤ TA ≤ +2: 7 Aufträge (-1, 0, 0, 1, 1, 2, 2)",
+        "TT = 7 / 10 = 70 %"
+      ],
+      "ergebnis": "Termintreue 70 %.",
+      "antworten": [
+        {
+          "label": "Termintreue",
+          "wert": 70.0,
+          "einheit": "%",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a7-09",
+      "typ": "rechnung",
+      "titel": "Taktzeit",
+      "aufgabe": "Eine Linie arbeitet 20 Tage à 480 min im Monat; die Kundennachfrage beträgt 4.800 Stück. Wie lang ist die Taktzeit? Eine Station braucht 2,4 min – was folgt daraus?",
+      "themen": [
+        "produktionssteuerung",
+        "leistungsabstimmung",
+        "synchronisation-stabilitaet"
+      ],
+      "lernziel": "lz7-2",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Taktzeitdefinition aus Burggräf/Schuh Abschn. 7.1.1.2.",
+      "buchabschnitt": "7.1.1.2",
+      "formeln": [
+        "taktzeit"
+      ],
+      "loesungsweg": [
+        "Gesamtzeit 20 · 480 = 9.600 min",
+        "Taktzeit 9.600 / 4.800 = 2,0 min/Stück",
+        "2,4 min > 2,0 min → die Station ist Engpass; Arbeitsinhalt verringern oder verteilen"
+      ],
+      "ergebnis": "Taktzeit 2,0 min; die Station mit 2,4 min ist der Engpass.",
+      "antworten": [
+        {
+          "label": "Taktzeit",
+          "wert": 2.0,
+          "einheit": "min",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a7-10",
+      "typ": "reihenfolge",
+      "titel": "Konfiguration der Produktionssteuerung",
+      "aufgabe": "Bringe die Schritte des Leitfadens in die richtige Reihenfolge.",
+      "themen": [
+        "produktionssteuerung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Reihenfolge aus Burggräf/Schuh Abschn. 7.2.",
+      "buchabschnitt": "7.2",
+      "elemente": [
+        "Produktfamilie festlegen",
+        "Ist-Wertstrom mit logistischen Kennzahlen aufnehmen",
+        "Kundenkopplungspunkt und Entkopplungspunkte festlegen (Steuerungsabschnitte)",
+        "Verfahren für Auftragserzeugung, -freigabe, Reihenfolge und Kapazität wählen",
+        "Konfiguration simulieren und mit der Logistikeffizienz bewerten"
+      ]
+    },
+    {
+      "id": "a7-11",
+      "typ": "multiple-choice",
+      "titel": "Reihenfolgebildung",
+      "aufgabe": "Was passiert mit dem Einfluss der Reihenfolgebildung, wenn die Bestände sinken?",
+      "themen": [
+        "reihenfolgebildung"
+      ],
+      "lernziel": "lz7-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Frage aus Burggräf/Schuh Abschn. 7.2.3.3.",
+      "buchabschnitt": "7.2.3.3",
+      "optionen": [
+        "Er steigt, weil jede Entscheidung wichtiger wird",
+        "Er sinkt, weil die Warteschlangen und damit der Dispositionsspielraum kleiner werden",
+        "Er bleibt gleich",
+        "Er wird nur für den Durchsatz relevant"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Je größer der Bestand, desto größer der Dispositionsspielraum; mit abnehmendem Bestand sinkt der Einfluss."
+    }
+  ]
+}

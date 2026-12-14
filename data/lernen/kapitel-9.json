@@ -1,0 +1,588 @@
+{
+  "kapitel": 9,
+  "titel": "Gebäudeplanung und Technische Gebäudeausrüstung",
+  "quelle": "Burggräf/Schuh (Hrsg.): Fabrikplanung, 2. Aufl., Springer Vieweg 2021, Kap. 9 (Folien zu Termin 10 folgen)",
+  "quellentyp": "lehrbuch",
+  "stand": "2026-12-14",
+  "hinweis": "Folien liegen noch nicht vor. Inhalte aus dem Lehrbuch Burggräf/Schuh; Lernziele aus der Buchgliederung abgeleitet. Wird nach Eingang der Folien abgeglichen.",
+  "lernziele": [
+    {
+      "id": "lz9-1",
+      "text": "Die Beteiligten der Gebäudeplanung und die HOAI-Leistungsphasen kennen"
+    },
+    {
+      "id": "lz9-2",
+      "text": "Äußere und innere Einflussfaktoren auf das Fabrikgebäude unterscheiden"
+    },
+    {
+      "id": "lz9-3",
+      "text": "Gebäudetypologien, Tragwerksraster und Hüllen bewerten"
+    },
+    {
+      "id": "lz9-4",
+      "text": "Zentrale und dezentrale Medienversorgung abwägen"
+    },
+    {
+      "id": "lz9-5",
+      "text": "Grundregeln des Brandschutzes im Industriebau kennen"
+    },
+    {
+      "id": "lz9-6",
+      "text": "Den Luftvolumenstrom einer RLT-Anlage aus Schadstoff- und Wärmelasten bestimmen"
+    },
+    {
+      "id": "lz9-7",
+      "text": "Ansätze zur Energiebedarfsreduzierung nennen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k9-001",
+      "frage": "Warum ist das Fabrikgebäude mehr als eine Hülle?",
+      "antwort": "Flexible Raumstrukturen, gute Arbeitsplätze und Kommunikation steigern die Produktivität. Wichtige Gebäudeeigenschaften (Tragwerk, Raster, Typologie) werden früh festgelegt und sind später kaum änderbar. Eingang sind die Ergebnisse der Layoutplanung: Layout, Flächen, Raumhöhe, Bodentragfähigkeit, Ver- und Entsorgung.",
+      "typ": "konzept",
+      "themen": [
+        "gebaeudeplanung"
+      ],
+      "lernziel": "lz9-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9 (Einleitung)"
+    },
+    {
+      "id": "k9-002",
+      "frage": "Wer ist an der Gebäudeplanung beteiligt?",
+      "antwort": "Bauherr (mit den Fabrikplanern: Investitionsrahmen, Raumprogramm, Material- und Fertigungsfluss, Unternehmenskultur), Architekt/in (gesetzeskonforme, gestalterische, technische, wirtschaftliche, ökologische Planung, koordiniert alle Fachplaner), Bauingenieur/in (Tragwerk, Statik), Gebäudetechnik (Klima, Energie, Ver- und Entsorgung); dazu Brandschutz, Licht, Bauphysik, Baugrund, Verkehrsplanung, Vermessung u. a.",
+      "typ": "begriff",
+      "themen": [
+        "gebaeudeplanung"
+      ],
+      "lernziel": "lz9-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-003",
+      "frage": "Welche Leistungsphasen hat die HOAI?",
+      "antwort": "1 Grundlagenermittlung, 2 Vorplanung (Kostenschätzung DIN 276), 3 Entwurfsplanung (Kostenberechnung), 4 Genehmigungsplanung, 5 Ausführungsplanung, 6 Vorbereitung der Vergabe, 7 Mitwirkung bei der Vergabe, 8 Objektüberwachung, 9 Objektbetreuung und Dokumentation. In der Fabrikplanung ist eine Zielplanung vorgeschaltet; größte Honoraranteile: Objektüberwachung und Ausführungsplanung.",
+      "typ": "begriff",
+      "themen": [
+        "hoai-leistungsphasen"
+      ],
+      "lernziel": "lz9-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-004",
+      "frage": "Wie lassen sich HOAI-Phasen und Fabrikplanungsphasen zuordnen?",
+      "antwort": "Vorplanung ≈ Grobplanung (Ideal- und Realplanung), Entwurfsplanung ≈ Feinplanung, LPH 5–8 ≈ Ausführung, danach Betrieb (Facility Management). Davor steht die Zielplanung.",
+      "typ": "analyse",
+      "themen": [
+        "hoai-leistungsphasen",
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz9-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-005",
+      "frage": "Welche äußeren Einflussfaktoren wirken auf das Fabrikgebäude?",
+      "antwort": "Erwerbbarkeit, Erschließung, Bebaubarkeit, Umwelt (Altlasten, Immissionsschutz), Personalverfügbarkeit. Baurecht: Flächennutzungsplan (Innen-/Außenbereich), Bebauungsplan, Gebietsart nach Baunutzungsverordnung, Grundflächenzahl (bebaute Fläche / Grundstücksfläche), Geschossflächenzahl, Abstandsflächen, Baugrenzen und Baulinien. Lkw-Erschließung kann viel Grundstück beanspruchen.",
+      "typ": "konzept",
+      "themen": [
+        "gebaeude-einflussfaktoren",
+        "standortwahl"
+      ],
+      "lernziel": "lz9-2",
+      "folie": null,
+      "formeln": [
+        "grundflaechenzahl"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-006",
+      "frage": "Welche inneren Einflussfaktoren wirken auf das Gebäude?",
+      "antwort": "Harte Faktoren: Logistik (zentral mit Hauptlager oder dezentral am Verbrauchsort), Flexibilität und Variabilität (Gebäude überdauert mehrere Maschinen- und noch mehr Produktgenerationen). Weiche Faktoren: Arbeitsplatzqualität, Kommunikation, Unternehmenskultur (Corporate Architecture) – kaum per Kosten-Nutzen-Rechnung erfassbar. Das Gebäude wird von innen heraus entwickelt.",
+      "typ": "konzept",
+      "themen": [
+        "gebaeude-einflussfaktoren",
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz9-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-007",
+      "frage": "Welche Gebäudetypologien gibt es und was sind ihre Vor- und Nachteile?",
+      "antwort": "Campus (mehrere Gebäude um einen Außenraum, je Nutzung passend, Verbindungen eingeschränkt), kompakter Rechteckbau (alles unter einem Dach, wächst nur längs, wird bandartig mit langen Wegen), flächig-modulare, organisch wachsende Struktur (große Spannweiten, wenige Fixpunkte, wächst an beliebiger Stelle), axiale (klare Orientierung, gut für Logistik) und zentrale Strukturen (kompakt, kurze Wege, 'Marktplatz').",
+      "typ": "konzept",
+      "themen": [
+        "gebaeudetypologien"
+      ],
+      "lernziel": "lz9-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-008",
+      "frage": "Welche Rolle spielen Tragwerk und Raster?",
+      "antwort": "Das Tragwerk bestimmt die Lebensdauer und ist kaum änderbar; größere Spannweiten und Lastreserven bedeuten mehr Flexibilität, aber höhere Investition (auch dynamische Lasten wie Kranbahnen). Raster 12 × 12 m bis 24 × 24 m üblich, bis 18 × 18 m wirtschaftlich; Rechteckraster bei Spannweite : Achsabstand 3:1 bis 5:1; biaxiale Raster in beide Richtungen erweiterbar. Aussteifungen sind Zwangspunkte.",
+      "typ": "konzept",
+      "themen": [
+        "gebaeudetypologien"
+      ],
+      "lernziel": "lz9-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-009",
+      "frage": "Stahlbeton, Stahl oder Holz – was spricht wofür?",
+      "antwort": "Stahl-/Spannbeton: wirtschaftlich, Fertigteile, gut bei Korrosion und Brand, aber schwer. Stahl: teurer, schnell montiert, flexibel für Leitungen, Brand- und Korrosionsschutz schwieriger. Holz: leicht, unempfindlich gegen aggressive Medien, behält unter Hitze seine Festigkeit.",
+      "typ": "analyse",
+      "themen": [
+        "gebaeudetypologien"
+      ],
+      "lernziel": "lz9-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-010",
+      "frage": "Wie wird die Gebäudehülle ausgeführt?",
+      "antwort": "Fassaden meist nicht tragend und vorgehängt (Sandwichpaneele, Porenbeton wirtschaftlich), modulare Elemente geschlossen, semitransparent oder transparent. Im Dach Lichtkuppeln für Belichtung, Lüftung und Entrauchung.",
+      "typ": "begriff",
+      "themen": [
+        "gebaeudetypologien"
+      ],
+      "lernziel": "lz9-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-011",
+      "frage": "Zentrale vs. dezentrale Medienversorgung – und wo liegen Technikzentralen?",
+      "antwort": "Zentral: geringere Investition und Wartung, aber lange Leitungen und größere Querschnitte. Dezentral: Redundanz bei Störungen. Technikzentralen im Untergeschoss (Lärm/Schwingungen abgeschirmt, schwere Trafos) oder auf dem Dach (zugänglich, Lasten beachten), nicht im Erdgeschoss (feste Einbauten mindern die Variabilität). Schächte sind Zwangspunkte; horizontale Verteilung am besten unter dem Dach im Tragwerk statt in Bodenkanälen.",
+      "typ": "analyse",
+      "themen": [
+        "gebaeudeplanung",
+        "tga"
+      ],
+      "lernziel": "lz9-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-012",
+      "frage": "Welche vier Säulen hat der Brandschutz nach Industriebaurichtlinie?",
+      "antwort": "Baulicher Brandschutz, anlagentechnischer (Brandmelde-, Lösch-, Rauch- und Wärmeabzugsanlagen), betrieblich-organisatorischer und abwehrender Brandschutz (Feuerwehr).",
+      "typ": "begriff",
+      "themen": [
+        "brandschutz"
+      ],
+      "lernziel": "lz9-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-013",
+      "frage": "Welche Regeln gelten für Rettungswege und Abschnitte im Industriebau?",
+      "antwort": "Haupterschließungsgänge mind. 2,0 m breit, von jeder Stelle nach max. 15 m erreichbar. Räume > 200 m² mit mind. zwei Ausgängen; Rettungsweglänge hängt von Raumhöhe und Brandmeldetechnik ab. Brandabschnitte durch Brandwände (Größe nach Geschosszahl, Feuerwiderstand, Sicherheitskategorie). Rauchabschnitte max. 1.600 m² mit Rauchschürzen. Sprinkler können bauliche Maßnahmen kompensieren und größere Flächen ermöglichen.",
+      "typ": "konzept",
+      "themen": [
+        "brandschutz"
+      ],
+      "lernziel": "lz9-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-014",
+      "frage": "Was gehört zum nachhaltigen Bauen?",
+      "antwort": "Ökonomische, ökologische, technische und soziokulturelle Qualität: wenig Flächenverbrauch, nachwachsende Rohstoffe, geringer Energie- und Wasserverbrauch, rückbaubare und recycelbare Konstruktionen. Allgemeingültige Gebäudeempfehlungen gibt es nicht – individuell auf den Bauherrn abstimmen.",
+      "typ": "konzept",
+      "themen": [
+        "gebaeudeplanung"
+      ],
+      "lernziel": "lz9-7",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.1"
+    },
+    {
+      "id": "k9-015",
+      "frage": "Welche Aufgaben hat die Technische Gebäudeausrüstung (TGA)?",
+      "antwort": "Raumklima für die Beschäftigten, Qualitätskriterien für den Prozess (Temperatur, Schadstoffe, Feuchte), Versorgung mit Prozessmedien (Wasser, Strom, Schmierstoffe, Druckluft) und Brandschutz. Zentrales Element ist die RLT-Anlage. Geplant ebenfalls nach HOAI.",
+      "typ": "begriff",
+      "themen": [
+        "tga"
+      ],
+      "lernziel": "lz9-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-016",
+      "frage": "Welche Behaglichkeitsgrößen sind für die RLT-Auslegung wichtig?",
+      "antwort": "Behaglichkeit anstreben, Erträglichkeit immer einhalten. Aktivität in met (1 met = 58 W/m²), Kleidung in clo. Ziel: max. 26 °C und örtlich max. 0,4 m/s Luftgeschwindigkeit (im Arbeitsbereich 0,25–0,4 m/s). Luftfeuchte branchenabhängig: Metall niedrig (Korrosion), Textil/Papier hoch (statische Aufladung).",
+      "typ": "konzept",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-017",
+      "frage": "Wie bestimmt man den Volumenstrom einer RLT-Anlage aus der Schadstofflast?",
+      "antwort": "Stoffbilanz: V̇ = Ġ / (C_R − C_AU) mit Ġ freigesetzter Schadstoffstrom [mg/h], C_R zulässige Raumluftkonzentration (Arbeitsplatzgrenzwert AGW) [mg/m³], C_AU Außenluftkonzentration (oft 0).",
+      "typ": "rechnung",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "formeln": [
+        "rlt-volumenstrom-schadstoff"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-018",
+      "frage": "Wie bestimmt man den Volumenstrom einer RLT-Anlage aus der Wärmelast?",
+      "antwort": "V̇ = Q̇_K / (c · ρ · Δϑ) mit Kühllast Q̇_K (innere Lasten: Maschinen, Menschen ca. 100–250 W je Person, Beleuchtung, Stoffdurchsatz), c ≈ 1.005 J/(kg·K), ρ ≈ 1,2 kg/m³, Δϑ = Abluft − Zuluft. Gleichzeitigkeitsfaktoren gegen Überdimensionierung. Für die Auslegung zählt der größte der Volumenströme (Wärme, Feuchte, Stoff).",
+      "typ": "rechnung",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "formeln": [
+        "rlt-volumenstrom-waerme"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-019",
+      "frage": "Welche Luftführungsarten gibt es und welche eignen sich bei hoher Last?",
+      "antwort": "(I) unten → oben (Quelllüftung), (II) oben → unten als Verdrängung, (III) oben → unten als Mischung, (IV) seitlich. Bei hoher Wärme- oder Schadstofflast eignen sich I und IV; II und III verdünnen nur. Absaugung direkt an der Quelle verkleinert das Kanalnetz. Optimaler Kanalquerschnitt im Minimum der Jahreskosten.",
+      "typ": "analyse",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-020",
+      "frage": "Wie werden Fabrikhallen beheizt und mit Medien versorgt?",
+      "antwort": "Heizung über die Lüftung (mit Wärmerückgewinnung), Deckenstrahlplatten oder Heizflächen an der Fassade; Heizlast aus Transmissions- und Lüftungswärmeverlusten (bei guter Dämmung dominiert die Lüftung; Fenster sind die Schwachstelle). Schmierstoffe zentral (mehr Investition, weniger Wartung); Druckluft hat oft nur ca. 5 % Wirkungsgrad → zentrale Netze, Leckagen vermeiden. Brandschutzklappen lösen bei 72 °C aus.",
+      "typ": "konzept",
+      "themen": [
+        "tga"
+      ],
+      "lernziel": "lz9-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    },
+    {
+      "id": "k9-021",
+      "frage": "Wie lässt sich der Energiebedarf einer Fabrik senken?",
+      "antwort": "Wärmerückgewinnung in der RLT-Anlage (Umluft, Kreislaufverbundsystem), Gebäudeleittechnik und Energie-Monitoring (falsch eingestellte Regelung ist oft Ursache hohen Verbrauchs), Blockheizkraftwerk bei gleichzeitigem Wärme- und Strombedarf, Holzpellets bei reinem Wärmebedarf, Photovoltaik/Solarthermie unterstützend. Wirtschaftlichkeit mit Verbrauchs- und Betriebskosten bewerten.",
+      "typ": "konzept",
+      "themen": [
+        "tga"
+      ],
+      "lernziel": "lz9-7",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "9.2"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a9-01",
+      "typ": "reihenfolge",
+      "titel": "HOAI-Leistungsphasen",
+      "aufgabe": "Bringe die Leistungsphasen der HOAI in die richtige Reihenfolge.",
+      "themen": [
+        "hoai-leistungsphasen"
+      ],
+      "lernziel": "lz9-1",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Reihenfolge nach Burggräf/Schuh Abschn. 9.1 (Tab. 9.2).",
+      "buchabschnitt": "9.1",
+      "elemente": [
+        "Grundlagenermittlung",
+        "Vorplanung",
+        "Entwurfsplanung",
+        "Genehmigungsplanung",
+        "Ausführungsplanung",
+        "Vorbereitung der Vergabe",
+        "Mitwirkung bei der Vergabe",
+        "Objektüberwachung",
+        "Objektbetreuung und Dokumentation"
+      ]
+    },
+    {
+      "id": "a9-02",
+      "typ": "zuordnung",
+      "titel": "Gebäudetypologien",
+      "aufgabe": "Ordne der Typologie ihre Eigenschaft zu.",
+      "themen": [
+        "gebaeudetypologien"
+      ],
+      "lernziel": "lz9-3",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 9.1 zusammengestellt.",
+      "buchabschnitt": "9.1",
+      "paare": [
+        {
+          "links": "Campus",
+          "rechts": "mehrere Gebäude um einen Außenraum, Verbindungen eingeschränkt"
+        },
+        {
+          "links": "Kompakter Rechteckbau",
+          "rechts": "alles unter einem Dach, wächst nur längs, lange Wege"
+        },
+        {
+          "links": "Flächig-modulare Struktur",
+          "rechts": "wenige Fixpunkte, wächst an beliebiger Stelle"
+        },
+        {
+          "links": "Zentrale Struktur",
+          "rechts": "kompakt, kurze Wege, zentraler 'Marktplatz'"
+        }
+      ]
+    },
+    {
+      "id": "a9-03",
+      "typ": "wahr-falsch",
+      "titel": "Brandschutz im Industriebau",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "brandschutz"
+      ],
+      "lernziel": "lz9-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aussagen aus Burggräf/Schuh Abschn. 9.1 (Brandschutz) zusammengestellt.",
+      "buchabschnitt": "9.1",
+      "aussagen": [
+        {
+          "aussage": "Haupterschließungsgänge müssen mindestens 2,0 m breit und von jeder Stelle nach max. 15 m erreichbar sein.",
+          "korrekt": true,
+          "begruendung": "Vorgabe der Industriebaurichtlinie."
+        },
+        {
+          "aussage": "Ein Produktionsraum mit 150 m² braucht zwei Ausgänge ins Freie.",
+          "korrekt": false,
+          "begruendung": "Zwei Ausgänge sind ab mehr als 200 m² Pflicht."
+        },
+        {
+          "aussage": "Rauchabschnitte sollen 1.600 m² nicht überschreiten.",
+          "korrekt": true,
+          "begruendung": "Abgrenzung mit Rauchschürzen."
+        },
+        {
+          "aussage": "Die Hauptgefahr im Brandfall ist die Hitze, nicht der Rauch.",
+          "korrekt": false,
+          "begruendung": "Hauptgefahr ist der Rauch; deshalb Rauchabschnitte und Entrauchung."
+        },
+        {
+          "aussage": "Sprinkleranlagen können bauliche Maßnahmen kompensieren und größere Brandabschnitte ermöglichen.",
+          "korrekt": true,
+          "begruendung": "Anlagentechnik ersetzt teils baulichen Brandschutz, kostet aber mehr."
+        }
+      ]
+    },
+    {
+      "id": "a9-04",
+      "typ": "zuordnung",
+      "titel": "Medienversorgung und Technik",
+      "aufgabe": "Ordne die Entscheidung ihrem Hauptargument zu.",
+      "themen": [
+        "tga",
+        "gebaeudeplanung"
+      ],
+      "lernziel": "lz9-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 9.1–9.2 zusammengestellt.",
+      "buchabschnitt": "9.1–9.2",
+      "paare": [
+        {
+          "links": "Zentrale Stromversorgung",
+          "rechts": "geringere Investition und Wartung, aber lange Leitungen"
+        },
+        {
+          "links": "Dezentrale Versorgung",
+          "rechts": "Redundanz bei Störungen"
+        },
+        {
+          "links": "Technikzentrale im Untergeschoss",
+          "rechts": "Lärm und Schwingungen abgeschirmt, schwere Trafos"
+        },
+        {
+          "links": "Horizontale Verteilung unter dem Dach",
+          "rechts": "keine Zwangspunkte durch Bodenkanäle"
+        },
+        {
+          "links": "Zentrales Druckluftnetz",
+          "rechts": "großer Verdichter, weil Druckluft nur ca. 5 % Wirkungsgrad hat"
+        }
+      ]
+    },
+    {
+      "id": "a9-05",
+      "typ": "rechnung",
+      "titel": "Volumenstrom einer RLT-Anlage",
+      "aufgabe": "In einer Schweißhalle werden 3.000 mg/h eines Schadstoffs frei (AGW 5 mg/m³, Außenluft unbelastet). Die Kühllast beträgt 30 kW; Δϑ = 6 K, c = 1.005 J/(kg·K), ρ = 1,2 kg/m³. Welcher Volumenstrom ist maßgebend?",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Formeln nach Burggräf/Schuh Abschn. 9.2 (Stoffbilanz und Kühllast).",
+      "buchabschnitt": "9.2",
+      "formeln": [
+        "rlt-volumenstrom-schadstoff",
+        "rlt-volumenstrom-waerme"
+      ],
+      "loesungsweg": [
+        "Schadstoff: V̇ = 3.000 / (5 − 0) = 600 m³/h",
+        "Wärme: V̇ = 30.000 / (1.005 · 1,2 · 6) = 4,146 m³/s = 14.925 m³/h",
+        "Der größere Wert ist maßgebend → Wärmelast"
+      ],
+      "ergebnis": "Schadstoff 600 m³/h, Wärme ≈ 14.925 m³/h → die Wärmelast bestimmt die Auslegung.",
+      "antworten": [
+        {
+          "label": "Volumenstrom Schadstoff",
+          "wert": 600.0,
+          "einheit": "m³/h",
+          "toleranz": 5
+        },
+        {
+          "label": "Volumenstrom Wärme",
+          "wert": 14925,
+          "einheit": "m³/h",
+          "toleranz": 100
+        }
+      ]
+    },
+    {
+      "id": "a9-06",
+      "typ": "rechnung",
+      "titel": "Grundflächenzahl",
+      "aufgabe": "Ein Grundstück hat 20.000 m². Der Bebauungsplan erlaubt eine Grundflächenzahl von 0,6. Wie viel Fläche darf höchstens überbaut werden? Geplant sind 10.500 m² Halle und 2.000 m² Büro – passt das?",
+      "themen": [
+        "gebaeude-einflussfaktoren"
+      ],
+      "lernziel": "lz9-2",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Grundflächenzahl = bebaute Fläche / Grundstücksfläche nach Burggräf/Schuh Abschn. 9.1. Ländersonderregeln (Überschreitung z. B. für Nebenanlagen) nicht betrachtet.",
+      "buchabschnitt": "9.1",
+      "loesungsweg": [
+        "Max. bebaute Fläche: 0,6 · 20.000 = 12.000 m²",
+        "Geplant: 10.500 + 2.000 = 12.500 m² > 12.000 m² → passt nicht",
+        "Tatsächliche GRZ: 12.500 / 20.000 = 0,625"
+      ],
+      "ergebnis": "Höchstens 12.000 m²; mit 12.500 m² (GRZ 0,625) wird die Vorgabe überschritten.",
+      "antworten": [
+        {
+          "label": "Max. bebaute Fläche",
+          "wert": 12000,
+          "einheit": "m²",
+          "toleranz": 0
+        },
+        {
+          "label": "Geplante GRZ",
+          "wert": 0.625,
+          "einheit": "",
+          "toleranz": 0.005
+        }
+      ],
+      "formeln": [
+        "grundflaechenzahl"
+      ]
+    },
+    {
+      "id": "a9-07",
+      "typ": "multiple-choice",
+      "titel": "Luftführung",
+      "aufgabe": "Welche Luftführungsarten eignen sich bei hoher Wärme- oder Schadstofflast?",
+      "themen": [
+        "rlt-anlage"
+      ],
+      "lernziel": "lz9-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Frage aus Burggräf/Schuh Abschn. 9.2.",
+      "buchabschnitt": "9.2",
+      "optionen": [
+        "unten → oben (Quelllüftung)",
+        "oben → unten als Mischlüftung",
+        "seitliche Luftführung",
+        "oben → unten als Verdrängung"
+      ],
+      "korrekt": [
+        0,
+        2
+      ],
+      "erklaerung": "Arten I (unten → oben) und IV (seitlich) transportieren Lasten ab; II und III verdünnen nur."
+    }
+  ]
+}

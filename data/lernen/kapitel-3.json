@@ -1,0 +1,1533 @@
+{
+  "kapitel": 3,
+  "titel": "Dimensionierung und Strukturierung",
+  "quelle": "FAPLAN_T4_Kapitel3.pdf (Blug, WS 2026/27, Termin 4)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz3-1",
+      "text": "Dimensionierung und Strukturierung unterscheiden und einordnen"
+    },
+    {
+      "id": "lz3-2",
+      "text": "Ein Produktionsprogramm unter Unsicherheit mit Szenarien und Korridoren planen"
+    },
+    {
+      "id": "lz3-3",
+      "text": "Verfahren der Bedarfsermittlung sowie ABC- und XYZ-Analyse kennen"
+    },
+    {
+      "id": "lz3-4",
+      "text": "Den Kapazitätsbedarf berechnen und daraus die Maschinenanzahl ableiten"
+    },
+    {
+      "id": "lz3-5",
+      "text": "Ansätze und Prinzipien der Produktionssegmentierung kennen"
+    },
+    {
+      "id": "lz3-6",
+      "text": "Fertigungs- und Montageformen auswählen, z. B. über den Kooperationsgrad"
+    },
+    {
+      "id": "lz3-7",
+      "text": "Ein Raumprogramm mit Zonen für die Halle erstellen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k3-001",
+      "frage": "Was unterscheidet Dimensionierung und Strukturierung?",
+      "antwort": "Dimensionierung (wie viel?): Ressourcen für ein geplantes Produktionsprogramm für einen definierten Zeithorizont bestimmen → Bedarf an Betriebsmitteln, Personal, Fläche. Strukturierung (wie geordnet?): Funktionseinheiten mit ihren Beziehungen, Abhängigkeiten, Wechselwirkungen ordnen → Segmente, Organisationsform, Grundstruktur.",
+      "typ": "konzept",
+      "themen": [
+        "dimensionierung",
+        "strukturierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 6,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-002",
+      "frage": "Was ist die Struktur einer Fabrik und was ist eine Funktionseinheit?",
+      "antwort": "Struktur: Ordnung von Funktionseinheiten und deren Beziehungen, Abhängigkeiten und Wechselwirkungen. Funktionseinheit: Baustein einer komplexen Struktur, dem eine bestimmte Funktion obliegt (z. B. Produktion, Arbeitsstationen, Logistik, indirekte Bereiche, Verwaltung). Strukturbestimmend sind vor allem Produktion und Logistik.",
+      "typ": "begriff",
+      "themen": [
+        "strukturierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 7,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-003",
+      "frage": "Was ist das Ziel der Dimensionierung?",
+      "antwort": "Weil der Bedarf über die Zeit schwankt, werden Szenarien betrachtet; Ergebnis ist ein Korridor für die vorzuhaltenden Ressourcen, dessen Breite von der Prognosegenauigkeit abhängt. Gütekriterium: geplanter Bedarf passt zum Bedarf für wirtschaftliche Fertigung.",
+      "typ": "konzept",
+      "themen": [
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 9,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-004",
+      "frage": "Was ist das Ziel der Strukturierung?",
+      "antwort": "Die Struktur bestimmt Wege für Mensch und Material (Durchlaufzeit) und Bestände. Klare Strukturen erhöhen Transparenz (weniger verzweigte Ströme, weniger Schnittstellen); entkoppelte Funktionseinheiten verhindern, dass sich Störungen fortpflanzen. Ziele: funktionierende Struktureinheiten, Kosten senken, Produktivität und Qualität steigern.",
+      "typ": "konzept",
+      "themen": [
+        "strukturierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 10,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-005",
+      "frage": "Welche zwei Zielkonflikte prägen Dimensionierung und Strukturierung?",
+      "antwort": "Flexibilität vs. Effizienz bestimmt die Art der Ressourcen (flexibles Bearbeitungszentrum vs. effiziente Transferstraße; festgelegt mit der Scale-/Scope-Strategie). Auslastung vs. Verfügbarkeit bestimmt die Menge (Verfügbarkeit: überdimensionieren, Schwankungen auffangen; Auslastung: wirtschaftlich, ohne Reserve). Mittelweg: Grundkapazität plus Ausbaustufen oder Fremdvergabe in Spitzen.",
+      "typ": "konzept",
+      "themen": [
+        "zielkonflikte",
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 11,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-006",
+      "frage": "Wie verläuft der Weg vom Programm zur Struktur?",
+      "antwort": "Produktprogramm (was verkauft wird) → Produktionsprogramm (Art, Menge, Zeit; 3.2) → Kapazitätsbedarf (Betriebsmittel, Personal; 3.3) → Flächenbedarf (grob über Kennzahlen) → Segmentierung (Struktureinheiten; 3.4) → Organisationsform (Fertigung, Montage; 3.5) → Bewertung (3.6). Ausgangspunkt ist immer das Produktprogramm.",
+      "typ": "konzept",
+      "themen": [
+        "dimensionierung",
+        "strukturierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 14,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-007",
+      "frage": "Statische vs. dynamische Dimensionierung?",
+      "antwort": "Statisch: Annahme gleichmäßiger Belastung – reicht für grobe Auslegung oder Investitionsabschätzung. Dynamisch: berücksichtigt Diskontinuitäten im Belastungsverlauf – für genaue Auslegung, auf Basis der statischen Rechnung. Fehler führen zu Kapazitätsdisproportionen, die sich im Betrieb nur bedingt ausgleichen lassen.",
+      "typ": "konzept",
+      "themen": [
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-008",
+      "frage": "Welche organisatorischen Ansätze und räumlichen Grundformen der Struktur gibt es?",
+      "antwort": "Organisatorisch: Produktorientierung (Produkt A, B, C), Betriebsmittelorientierung (Montage, Lackiererei, Prüfzentrum), Materialflussorientierung; Organisationsform Linie, Werkstatt, Gruppe. Räumlich: Spine, U-Form, Ring-Form. Die räumliche Struktur macht die organisatorische als Layout sichtbar.",
+      "typ": "konzept",
+      "themen": [
+        "strukturierung",
+        "raeumliche-grundformen"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 17,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-009",
+      "frage": "Vergleiche Spine, U-Form und Ring-Form.",
+      "antwort": "Spine: zentrale Achse, Bereiche docken links und rechts an – gut erweiterbar entlang der Achse, aber lange Wege an den Enden. U-Form: Eingang und Ausgang auf derselben Seite – kurze Wege für Anlieferung und Versand, Erweiterung nur in die Länge. Ring: umlaufender Fluss um einen Kern – ein zentraler Ein-/Ausgang, kurze Rückwege, schwer erweiterbar.",
+      "typ": "analyse",
+      "themen": [
+        "raeumliche-grundformen"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 18,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-010",
+      "frage": "Was legt die Produktionsprogrammplanung fest?",
+      "antwort": "Art und Menge der Erzeugnisse und den Zeitpunkt ihrer Fertigung für einen definierten Planungszeitraum. Erzeugnisse = verkaufsfähige Produkte und kundenanonym vorproduzierte Standardkomponenten. Mit der Fertigungstiefe folgt, was wann extern beschafft wird.",
+      "typ": "begriff",
+      "themen": [
+        "produktionsprogramm"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-011",
+      "frage": "Welche Ein- und Ausgangsgrößen hat die Produktionsprogrammplanung?",
+      "antwort": "Eingang: Strategie/Lösungsrichtung, Produktprogramm, Kundenaufträge, Absatzprognosen, kapazitive Restriktionen, Lieferzeit je Produkt. Ausgang: Produktionsprogramm, Referenzprodukte, Stückzahlszenarien, Bedarfsschwankungen, Kundentakt, Zulieferaufträge.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprogramm"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 21,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-012",
+      "frage": "Warum muss das Produktionsprogramm unter Unsicherheit geplant werden?",
+      "antwort": "Kürzere Produktlebenszyklen, Turbulenzen und Diskontinuitäten, diversifiziertes Spektrum, schneller technologischer Wandel, politische/gesellschaftliche Änderungen, knappe Ressourcen → das Programm ändert sich laufend, eine eindeutige Vorhersage gibt es nicht.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprogramm",
+        "stueckzahlkorridor"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-013",
+      "frage": "Was ist ein Stückzahlkorridor und wozu dient er?",
+      "antwort": "Obere und untere Grenze des Absatzes je Produktgruppe (aus Szenarien). Der Korridor gibt den Handlungsspielraum der Fabrik vor. Eintrittswahrscheinlichkeiten lassen sich meist nicht seriös angeben; für das Restrisiko braucht es Wandlungsfähigkeit.",
+      "typ": "begriff",
+      "themen": [
+        "stueckzahlkorridor"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 24,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-014",
+      "frage": "Welche drei Ebenen der Programmplanung gibt es?",
+      "antwort": "Langfristig/strategisch (5–10 Jahre): Produktfelder und Größenordnungen; Grundlage für Standort, Gebäude, Anlagen. Mittelfristig/taktisch (2–5 Jahre): Produktarten, Sortimente, Mengenszenarien; Dimensionierung der Bereiche. Kurzfristig/operativ (1 Jahr, teils ½ oder ¼): Produkttypen und Mengen im Detail; Abläufe, Termine, Material. Die Dimensionierung nutzt vor allem strategisch und taktisch.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprogramm"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 26,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-015",
+      "frage": "Wie überträgt man die Programmebenen auf die Halle?",
+      "antwort": "Gebäude steht Jahrzehnte → strategisch planen; Förderprojekte laufen 3–5 Jahre → Ausstattung taktisch; Versuchsaufbauten wechseln in Monaten → operativ. Was langfristig feststeht, muss alle mittelfristigen Szenarien tragen.",
+      "typ": "analyse",
+      "themen": [
+        "produktionsprogramm"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 27,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-016",
+      "frage": "Welche drei Verfahren der Bedarfsermittlung gibt es?",
+      "antwort": "Deterministisch (konkrete Kundenaufträge, Stücklisten auflösen; typisch Sondermaschinen-/Anlagenbau), heuristisch (Erfahrung, Intuition, Umfragen; stark bei wenigen Produkten, nötig bei Neuprodukten ohne Daten), stochastisch (Vergangenheitswerte, Extrapolation mit Prognosemodellen; braucht viele Daten und regelmäßigen Verlauf).",
+      "typ": "begriff",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 28,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-017",
+      "frage": "Was unterscheidet Primär- und Sekundärbedarf?",
+      "antwort": "Primärbedarf: verkaufsfähige Produkte und Ersatzteile aus Absatzplan, Aufträgen und Prognosen. Sekundärbedarf: Rohteile, Zwischenprodukte, Baugruppen – durch Auflösung über Stücklisten und Arbeitspläne.",
+      "typ": "begriff",
+      "themen": [
+        "bedarfsermittlung",
+        "primaer-sekundaerbedarf"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 29,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-018",
+      "frage": "Welches Prognoseverfahren passt zu welchem Bedarfsverlauf?",
+      "antwort": "Konstant: Mittelwert (arithmetisch, gleitend, gewichtet), exponentielle Glättung 1. Ordnung. Trendförmig: exponentielle Glättung 2. Ordnung, lineare/multiple Regression. Saisonal: exponentielle Glättung 1. Ordnung mit Saisonindizes. Unregelmäßig: stochastische Prognose stößt an Grenzen.",
+      "typ": "konzept",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 30,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-019",
+      "frage": "Wie lautet die Formel der exponentiellen Glättung 1. Ordnung und welche Wirkung hat α?",
+      "antwort": "Pₙ₊₁ = Pₙ + α · (Bₙ − Pₙ) mit 0 < α < 1. Großes α reagiert schnell, kleines α glättet stark.",
+      "typ": "rechnung",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 31,
+      "formeln": [
+        "exponentielle-glaettung"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-020",
+      "frage": "Wo liegen die Grenzen der Prognose?",
+      "antwort": "Stochastische Verfahren brauchen eine gute Datenbasis; Verfahren mit bestem Verhältnis Genauigkeit/Aufwand wählen; bei starken Abweichungen Verfahren wechseln oder Parameter anpassen; mehrere Szenarien rechnen und aus den Extremwerten den Korridor bilden. Für die Halle: kaum Vergangenheitsdaten → Szenarien statt Prognose.",
+      "typ": "analyse",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-021",
+      "frage": "Was ist die ABC-Analyse?",
+      "antwort": "Klassifikation nach Absatz- bzw. Wertanteil: A ≈ 20 % der Artikel mit ≈ 80 % Anteil, B ≈ 30 % mit ≈ 15 %, C ≈ 50 % mit ≈ 5 %. Vorgehen: erfassen, ordnen, Summenkurve, Klassen bilden. Nutzen: Renner und Langsamdreher trennen.",
+      "typ": "begriff",
+      "themen": [
+        "abc-analyse"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-022",
+      "frage": "Was ist die XYZ-Analyse?",
+      "antwort": "Klassifikation nach Prognostizierbarkeit/Schwankung: X gut prognostizierbar, geringe Schwankung; Y mittel, Saison oder Trend; Z schlecht prognostizierbar, unregelmäßig. Maß: Variationskoeffizient v = σ / μ, z. B. X ≤ 0,25, Y bis 0,5, Z darüber (Grenzwerte als verbreitetes Beispiel ergänzt).",
+      "typ": "begriff",
+      "themen": [
+        "xyz-analyse"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 34,
+      "formeln": [
+        "variationskoeffizient"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-023",
+      "frage": "Was bedeutet die Kombination ABC/XYZ für die Strukturierung?",
+      "antwort": "Referenzteile: hoher Absatzanteil und gut prognostizierbar. A-X-Teile sind Kandidaten für effiziente Rennerfertigung, C-Z-Teile für flexible Exotenfertigung. Das Volumen einer Teilegruppe wird auf ihr Referenzteil hochgerechnet.",
+      "typ": "analyse",
+      "themen": [
+        "abc-analyse",
+        "xyz-analyse",
+        "referenzspektrum"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-024",
+      "frage": "Wie werden Teilegruppen gebildet?",
+      "antwort": "Technologisch ähnliche Teile zusammenfassen (Geometrie, technologische Daten; auch organisatorisch, z. B. Losgröße). Schritt 1: Ähnlichkeit messen (Aufwand steigt mit dem Quadrat der Merkmale → rechnergestützt). Schritt 2: Gruppen bilden – Clusteranalyse (disjunkt) bevorzugt, Faktorenanalyse (nicht disjunkt).",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 36,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-025",
+      "frage": "Wie entsteht ein Referenzspektrum?",
+      "antwort": "Teilespektrum (alle Artikel) → Teilegruppen (Clusteranalyse) → Referenzteil je Gruppe (meist A-X, real oder fiktiv) → Hochrechnung auf das Volumen der Gruppe → Referenzspektrum als Basis der Dimensionierung. Weniger Objekte bei gleicher Aussagekraft; für die Halle 3–5 Referenzversuche.",
+      "typ": "konzept",
+      "themen": [
+        "referenzspektrum",
+        "segmentierung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 37,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-026",
+      "frage": "Was besagt der Bilanzansatz der Kapazitätsplanung?",
+      "antwort": "Bestand und Bedarf werden gegenübergestellt: Unterdeckung (Bestand < Bedarf), ausgeglichen, Überdeckung (Bestand > Bedarf).",
+      "typ": "begriff",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 41,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-027",
+      "frage": "Was hilft bei Unter- bzw. Überdeckung?",
+      "antwort": "Unterdeckung: Ressourcen zukaufen, alternative Fertigungsmöglichkeiten, Aufträge fremd vergeben, Programm ändern. Überdeckung: Ressourcen veräußern/aussondern, über Programmänderungen anders einsetzen (Halle: Flächen an andere Gruppen, Lehre in die Halle holen).",
+      "typ": "konzept",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 42,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-028",
+      "frage": "Welche drei Arten von Kapazitätsbedarf gibt es und wie ermittelt man sie?",
+      "antwort": "Betriebsmittel: aus Programm und Arbeitsplänen, je Teilegruppe über Referenzprodukte (Analogieschluss oder Berechnung). Personal: Zeitaufwand aus dem Programm, Verhältniskennzahlen, Berechnung, Statistik (Kap. 6). Fläche: früh über Flächenkennzahlen, später aus dem Betriebsmittelbedarf (Kap. 8). Ergebnis: Kapazitätsbedarfsprofile als Korridor.",
+      "typ": "konzept",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 43,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-029",
+      "frage": "Was ist ein Analogieschluss und welche Voraussetzungen hat er?",
+      "antwort": "Erfahrungswerte aus ähnlichen Produktspektren oder Benchmarks werden übertragen. Voraussetzungen: ähnliche Rahmenbedingungen (Qualifikation, Material, Betriebszeiten) und ähnliches Spektrum (Arbeitsgänge, Zykluszeiten, Werkzeuge); Abweichungen über Korrekturfaktor. Oft kombiniert: Teile rechnen, Rest schätzen.",
+      "typ": "begriff",
+      "themen": [
+        "analogieschluss",
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 44,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-030",
+      "frage": "Was wird in Ausbaustufen geplant und was nicht?",
+      "antwort": "Betriebsmittel in kapazitiven Ausbaustufen (flexibel, jeweils neueste Technik). Nicht geeignet für Infrastruktur (Hauptverkehrswege, Hauptleitungen, Ver- und Entsorgung): langfristig dimensionieren, weil Mehrplanung gering, Nachrüsten teuer. Halle: Bodenplatte, Kranbahn, Medienachsen von Anfang an groß genug.",
+      "typ": "analyse",
+      "themen": [
+        "ausbaustufen",
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 45,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-031",
+      "frage": "Wie wird der Flächenbedarf über Kennzahlen ermittelt?",
+      "antwort": "Fläche = Bezugsgröße × Kennzahl × Korrekturfaktor. Bezugsgrößen: Volumen, Beschäftigte, Betriebsmittel; stark branchenabhängig; Korrekturfaktor bei anderem Betrieb oder Zeitraum. Beispiel: 6 Versuchsstände × 40 m² × 2,5 = 600 m² Versuchsfläche.",
+      "typ": "rechnung",
+      "themen": [
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 46,
+      "formeln": [
+        "flaechenkennzahl"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-032",
+      "frage": "In welchen drei Schritten wird der Kapazitätsbedarf berechnet?",
+      "antwort": "1 Kapazitätsbedarf: Szenarien festlegen, Vorgabezeiten ermitteln. 2 Kapazitätsdefizit: Bearbeitungs- und Maschinenprofil, Maschinenanzahl berechnen. 3 Handlungsbedarf: technische Investitionsplanung, Bewertung, Sensitivität. Voraussetzung: detailliertes Programm und Arbeitspläne – sonst nur Analogieschluss.",
+      "typ": "konzept",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 50,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-033",
+      "frage": "Wie kann man Zeitdauern ermitteln?",
+      "antwort": "Ist-Zeit erfassen (Videoaufzeichnung, Selbstaufschreibung/Befragung, REFA-Zeitaufnahme, Multimoment-Verfahren, automatisierte Zeitregistrierung), Planzeiten erstellen (Planzeit-Tabellen, -Nomogramme, Regressionsformeln, Prozesszeitformeln), Soll-Zeit bestimmen (REFA-Vorgabezeit, Systeme vorbestimmter Zeiten wie MTM, WF, MOST, unternehmensspezifische Tabellen, Vergleichen und Schätzen). Voraussetzung: Prozessablauf steht fest.",
+      "typ": "konzept",
+      "themen": [
+        "mtm"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 51,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-034",
+      "frage": "Was ist MTM in einem Satz?",
+      "antwort": "Manuelle Abläufe werden in Grundbewegungen mit Normzeitwerten gegliedert; die Summe ergibt die Tätigkeitszeit, plus Wartezeit = Grundzeit. Keine Beobachtung nötig, schon im Planungsstadium nutzbar, liefert Hinweise zur Ergonomie.",
+      "typ": "begriff",
+      "themen": [
+        "mtm"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 52,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-035",
+      "frage": "Wozu dienen Bearbeitungsprofil und Maschinenprofil?",
+      "antwort": "Bearbeitungsprofil (Werkstück): Bearbeitungsmerkmale und Häufigkeit, Werkstückgröße, Verfahren, Technologie, Geometrie, Genauigkeit. Maschinenprofil: Arbeitsraum, Verfahren, Steuerung, Genauigkeit, Leistung, Wirtschaftlichkeit, Umwelt. Beide werden verglichen: Anforderung gegen Fähigkeit.",
+      "typ": "konzept",
+      "themen": [
+        "profilabgleich"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 53,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-036",
+      "frage": "Wie lauten die Formeln zur Berechnung der Maschinenanzahl (Abb. 3.10)?",
+      "antwort": "T_K = z · (t_r / z_L + t_e) [notwendige Kapazität]; T_K* = T_K / (z_G · k_N) [korrigiert mit Zeitgrad z_G und Nutzungsgrad k_N]; T_V = T_S · z_S · z_da [verfügbare Kapazität je Maschine]; m = T_K* / T_V, aufrunden.",
+      "typ": "rechnung",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 54,
+      "formeln": [
+        "maschinenanzahl"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-037",
+      "frage": "Warum ist das Schichtmodell ein starker Hebel der Dimensionierung?",
+      "antwort": "Die verfügbare Kapazität T_V wächst linear mit der Schichtzahl: Im Folienbeispiel reicht bei zwei Schichten 1 Maschine (0,84), bei einer Schicht braucht man 2 (1,69).",
+      "typ": "analyse",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 55,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-038",
+      "frage": "Was umfasst die technische Investitionsplanung?",
+      "antwort": "Kapazitätsbedarf und -angebot abgleichen; bei nötiger Erweiterung Maschinenalternativen quantitativ (Investitionsrechnung) und qualitativ (nicht monetäre technische Größen) bewerten; Sensitivitätsanalyse: Wie robust ist die Entscheidung im Korridor?",
+      "typ": "konzept",
+      "themen": [
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 58,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-039",
+      "frage": "Was will die Segmentierung erreichen?",
+      "antwort": "Leistungsbeziehungen entflechten zu produktorientierten, autonomen Einheiten ('Fabrik in der Fabrik'): schneller Material- und Informationsfluss, weniger Bestände. Ziel: Kosten- und Produktivitätsvorteile der Fließfertigung mit der Flexibilität der Werkstattfertigung verbinden.",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 60,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-040",
+      "frage": "Unterscheide vertikale und horizontale Segmentierung.",
+      "antwort": "Vertikal: nach Produktgruppen über alle Stufen (Kriterien: Produktarten nach Bauart/Funktion/Ablauf, Produktionsvolumen/Wiederholgrad, Bedarfsprognosen). Horizontal: nach Stufen (Teilefertigung, Vormontage, Endmontage; Kriterien Produktionsprozess, Anlagen, Materialfluss).",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 61,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-041",
+      "frage": "Was unterscheidet Renner- und Exotensystem?",
+      "antwort": "Renner: Produkte mit konstant hoher Stückzahl, homogener konstanter Materialfluss, hohe Auslastung und Effizienz. Exoten: geringe, schwankende Stückzahl, auf Flexibilität ausgerichtet, läuft parallel zum Rennersystem.",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung",
+        "renner-exoten"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-042",
+      "frage": "Nenne die vier Merkmale von Segmenten.",
+      "antwort": "1 Markt- und Zielausrichtung (eigene Produkt-Markt-Produktions-Kombination, eigene Wettbewerbsstrategie), 2 Produktorientierung (Komplettbearbeitung im Segment, Durchlaufzeit vor Auslastung), 3 Kosten- und Ergebnisverantwortung (Cost- oder Profit-Center), 4 Übertragung indirekter Funktionen (Planung, Disposition ins Segment, weniger Schnittstellen).",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 63,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-043",
+      "frage": "Cost-Center oder Profit-Center?",
+      "antwort": "Cost-Center: Produkte nur intern verwendet, umfassende Kostenverantwortung, Voraussetzung klare Abgrenzung, Leistungs- und Zielvereinbarung. Profit-Center: Produkte gehen direkt an den Markt, Ergebnisverantwortung, Voraussetzung weitgehende Autarkie und Einfluss auf alle Kosten. Wirkung: weniger zeitintensive Abstimmungen, Kostenbeeinflussbarkeit und Verantwortung fallen zusammen.",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung",
+        "cost-profit-center"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 64,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-044",
+      "frage": "Nenne die sechs Gestaltungsprinzipien der Segmentierung.",
+      "antwort": "1 Flussoptimierung (zentral: kürzere Übergangszeiten, weniger Bestand), 2 räumliche Konzentration (ablauforientiert, variables Layout), 3 selbststeuernde Regelkreise (Pull, Holpflicht, Kanban), 4 Komplettbearbeitung (weniger Liegezeit), 5 Entkopplung Mensch–Maschine (Automatisierung schafft Kapazität für indirekte Aufgaben), 6 Teamorientierung (Gruppen mit ganzheitlicher Verantwortung).",
+      "typ": "konzept",
+      "themen": [
+        "segmentierung",
+        "gestaltungsprinzipien-segmente"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 65,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-045",
+      "frage": "Was bewirken selbststeuernde Regelkreise?",
+      "antwort": "Pull-Prinzip: die nachfolgende Einheit meldet Bedarf, die vorgelagerte liefert; Holpflicht; nur Gutteile in geforderter Menge weitergeben; Umsetzung über Kanban, Behälter, Signale, elektronisch. Wirkung: weniger Planungs- und Steuerungskosten, mehr Transparenz.",
+      "typ": "konzept",
+      "themen": [
+        "gestaltungsprinzipien-segmente",
+        "kanban"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 67,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-046",
+      "frage": "Was ist der Unterschied zwischen räumlicher und zeitlicher Organisation bei Fertigungs- und Montageformen?",
+      "antwort": "Räumlich: Anordnung der Betriebsmittel und Arbeitsplätze zum Materialfluss. Zeitlich: Art, Niveau und Verlauf des Durchlaufs der Aufträge. Andere Namen: Strukturtypen, Anordnungstypen, Layouttypen, Organisationstypen.",
+      "typ": "konzept",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 70,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-047",
+      "frage": "Nenne die fünf Fertigungsformen mit Anordnung und Einsatz.",
+      "antwort": "Punktfertigung (Erzeugnis ortsfest, Mittel/Personal kommen hin; Anlagen-, Schiffsbau), Werkstattfertigung (nach Verrichtung, sehr flexibel, viel Transport; Einzel- bis Mittelserie), Gruppenfertigung (verschiedene Maschinen für Teilefamilien, oft ringförmig; Mehrmaschinenbedienung), Reihenfertigung (nach dominierender Vorgangsfolge ohne Takt, Puffer erlaubt; Klein- bis Großserie), Fließfertigung (nach Vorgangsfolge im Kundentakt, kurze DLZ, störanfällig; Großserie, Masse).",
+      "typ": "konzept",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-048",
+      "frage": "Welche Strukturen flexibler Fertigungssysteme gibt es?",
+      "antwort": "Linie (Maschinen beidseits einer Transportlinie; wenig Platz, leicht erweiterbar; Wartung bei Störung schwer), Ring (umlaufend, zentrale Versorgung; ein Ein-/Ausgang; schlechter erweiterbar), Fläche (freie Anordnung, FTS/Portal; gut zugänglich und erweiterbar; mehr Fläche, längere Wege), Leiter (Maschinen von Fördersystem eingeschlossen; Puffer vor jeder Maschine; kaum zugänglich).",
+      "typ": "konzept",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 72,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-049",
+      "frage": "Nenne die fünf Montageformen mit Prinzip und Einsatz.",
+      "antwort": "Baustellenmontage (ortsgebundenes Objekt; Großmaschinen, Anlagen, Schiffe), Einzelplatzmontage (vollständig an einem Platz; kleine, wenig komplexe Erzeugnisse), Reihenmontage (Stationen linear nach Montagefolge; Klein-/Mittelserie), Fließmontage (linear, kontinuierlich oder stationär; Großserie), Taktstraßenmontage (starre Schritte, genaue Abtaktung, kaum Puffer; Großserie, störanfällig).",
+      "typ": "konzept",
+      "themen": [
+        "montageformen",
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 73,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-050",
+      "frage": "Wodurch unterscheiden sich Einzel-/Kleinserien- und Großserien-/Massenfertigung?",
+      "antwort": "Einzel/Klein: kleine Lose, geringe Jahresstückzahl, universelle Produktionsmittel mit häufiger Umstellung, geringe Kapazitäts-/Raumauslastung, geringer Haupt-, hoher Neben-/Rüstzeitanteil. Großserie/Masse: jeweils umgekehrt (spezialisierte Mittel, hohe Auslastung, hoher Hauptzeitanteil).",
+      "typ": "analyse",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 75,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-051",
+      "frage": "Welche Organisationsformen passen zu welcher Produktionsart?",
+      "antwort": "Mit steigender Stückzahl und Spezialisierung (Einzel → Serie → Masse): Fertigung Punkt → Werkstatt → Gruppe → Reihe → Fließ; Montage Baustelle → Einzelplatz → Reihe → Fließ → Taktstraße. Qualitativ – endgültig entscheidet die Rechnung mit genauen Programmdaten.",
+      "typ": "analyse",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 76,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-052",
+      "frage": "Wie lautet der Kooperationsgrad nach Schmigalla und wie interpretiert man ihn?",
+      "antwort": "κ = (Σ kᵢ) / m mit kᵢ = Zahl der Arbeitsplätze, mit denen Arbeitsplatz i unmittelbar verbunden ist, m = Zahl der Arbeitsplätze. Niedriges κ → Reihenstruktur, mittleres → Gruppenstruktur, hohes → Werkstattstruktur (Bereiche abhängig von m; Gruppe und Reihe nicht immer eindeutig trennbar).",
+      "typ": "rechnung",
+      "themen": [
+        "kooperationsgrad",
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 77,
+      "formeln": [
+        "kooperationsgrad"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-053",
+      "frage": "Was ist Matrix- bzw. fluide Produktion?",
+      "antwort": "Anlagen in ortsflexible Module zerlegen und bedarfsgerecht neu zusammenschließen; feste Linien auflösen, z. B. mit FTS. Freiheitsgrade: Operationssequenz, Arbeitsverteilung, Arbeitsinhalt, Layoutposition. Preis: komplexe Planungs- und Steuerungslogik, mehr Logistikaufwand. (Ergänzung nach Bauernhansl/Al Assadi 2025.)",
+      "typ": "konzept",
+      "themen": [
+        "wandlungsbefaehiger"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 79,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-054",
+      "frage": "Welche drei Typen von Prozessmodulen gibt es (fluide Produktion)?",
+      "antwort": "Dediziertes Prozessmodul (DPM): genau eine Prozessaufgabe, Änderung aufwendig und langwierig. Dediziertes Technologiemodul (DTM): breites Spektrum eingebauter Funktionen, Basis flexibler Systeme, hoher Entwicklungsaufwand. Rekonfigurierbares Technologiemodul (RTM): enger Funktionsumfang, modulare elektrische/mechanische Schnittstellen, deutlich geringerer Änderungsaufwand.",
+      "typ": "begriff",
+      "themen": [
+        "wandlungsbefaehiger"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 80,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-055",
+      "frage": "Nach welchen Kriterien werden Strukturvarianten bewertet?",
+      "antwort": "Wirtschaftlichkeit (Invest, Betriebskosten; Trade-offs), Logistik/Materialbereitstellung (Lager, Bestände, Wege, Transparenz), Flexibilität (Stückzahl, Variante, Mitarbeiter), Wandlungsfähigkeit (über den Korridor hinaus), Mitarbeiterorientierung (Gruppenarbeit, Selbstständigkeit, Fähigkeitsförderung). Häufig per Nutzwertanalyse.",
+      "typ": "konzept",
+      "themen": [
+        "strukturierung",
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 83,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-056",
+      "frage": "Was gilt für die Wandlungsfähigkeit bei der Strukturbewertung?",
+      "antwort": "Wandlungsfähigkeit kostet Invest – sie muss bewusst gekauft werden. Befähiger: Universalität, Mobilität, Skalierbarkeit, Modularität, Kompatibilität (Halle: ebene Fläche ohne feste Fundamente, Versuchsstände auf Rollen, Erweiterungsfläche am Giebel, gleiches Raster, Medienpunkte mit Standardanschlüssen).",
+      "typ": "analyse",
+      "themen": [
+        "wandlungsbefaehiger",
+        "strukturierung"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 84,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k3-057",
+      "frage": "Wie prüft man die Mitarbeiterorientierung einer Struktur?",
+      "antwort": "Sind Gruppenarbeit und Ergebnisverantwortung abgebildet? Wie selbstständig dürfen Mitarbeitende handeln? Fördern die Strukturen Fähigkeiten (Job-Rotation, -Enrichment, -Enlargement)?",
+      "typ": "konzept",
+      "themen": [
+        "strukturierung"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 85,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a3-01",
+      "typ": "rechnung",
+      "titel": "Exponentielle Glättung (Folienbeispiel)",
+      "aufgabe": "Bedarfe der Perioden 1–4: 104 · 96 · 110 · 102. Startprognose P₁ = 100, α = 0,3. Berechne die Prognosen P₂ bis P₅ und zum Vergleich den gleitenden Mittelwert der letzten drei Perioden.",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 31,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "exponentielle-glaettung"
+      ],
+      "loesungsweg": [
+        "P₂ = 100 + 0,3 · (104 − 100) = 101,2",
+        "P₃ = 101,2 + 0,3 · (96 − 101,2) = 99,6",
+        "P₄ = 99,6 + 0,3 · (110 − 99,6) = 102,7",
+        "P₅ = 102,7 + 0,3 · (102 − 102,7) = 102,5",
+        "Gleitender Mittelwert (Perioden 2–4): (96 + 110 + 102) / 3 = 102,7"
+      ],
+      "ergebnis": "Prognose für Periode 5 ≈ 102,5; gleitender Mittelwert 102,7",
+      "antworten": [
+        {
+          "label": "P₂",
+          "wert": 101.2,
+          "einheit": "",
+          "toleranz": 0.05
+        },
+        {
+          "label": "P₃",
+          "wert": 99.6,
+          "einheit": "",
+          "toleranz": 0.1
+        },
+        {
+          "label": "P₄",
+          "wert": 102.7,
+          "einheit": "",
+          "toleranz": 0.1
+        },
+        {
+          "label": "P₅",
+          "wert": 102.5,
+          "einheit": "",
+          "toleranz": 0.1
+        }
+      ]
+    },
+    {
+      "id": "a3-02",
+      "typ": "rechnung",
+      "titel": "Exponentielle Glättung (Variante)",
+      "aufgabe": "Versuchstage pro Quartal: 60 · 44 · 58. Startprognose 50, α = 0,5. Berechne die Prognose für das vierte Quartal. Wie würde ein kleineres α das Ergebnis verändern?",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 31,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Zahlen frei gewählt nach dem Schema von Folie 31.",
+      "formeln": [
+        "exponentielle-glaettung"
+      ],
+      "loesungsweg": [
+        "P₂ = 50 + 0,5 · (60 − 50) = 55,0",
+        "P₃ = 55,0 + 0,5 · (44 − 55,0) = 49,5",
+        "P₄ = 49,5 + 0,5 · (58 − 49,5) = 53,75",
+        "Kleineres α glättet stärker, die Prognose reagiert langsamer auf die Schwankungen."
+      ],
+      "ergebnis": "P₄ ≈ 53,8 Versuchstage",
+      "antworten": [
+        {
+          "label": "P₄",
+          "wert": 53.75,
+          "einheit": "Tage",
+          "toleranz": 0.1
+        }
+      ]
+    },
+    {
+      "id": "a3-03",
+      "typ": "rechnung",
+      "titel": "Übung: ABC für Versuchsarten",
+      "aufgabe": "Versuchstage pro Jahr: V1 80 · V2 50 · V3 20 · V4 15 · V5 12 · V6 10 · V7 8 · V8 5 (Summe 200). Bilde Anteile und kumulierte Anteile und ordne die Klassen A, B, C zu. Welche Versuchsart wäre der Referenzversuch?",
+      "themen": [
+        "abc-analyse",
+        "referenzspektrum"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 39,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "formeln": [],
+      "loesungsweg": [
+        "V1: 80/200 = 40,0 %, kumuliert 40,0 % → A",
+        "V2: 25,0 %, kumuliert 65,0 % → A",
+        "V3 · V4 · V5: 10 + 7,5 + 6 = 23,5 %, kumuliert 88,5 % → B",
+        "V6 · V7 · V8: 5 + 4 + 2,5 = 11,5 %, kumuliert 100 % → C",
+        "Referenzversuch: der größte Anteil (V1) – aber nur, wenn er auch gut planbar ist (A-X)."
+      ],
+      "ergebnis": "A: V1, V2 · B: V3, V4, V5 · C: V6, V7, V8 · Referenz V1, sofern X",
+      "antworten": [
+        {
+          "label": "Anteil kumuliert A",
+          "wert": 65.0,
+          "einheit": "%",
+          "toleranz": 0.1
+        },
+        {
+          "label": "Anteil kumuliert bis B",
+          "wert": 88.5,
+          "einheit": "%",
+          "toleranz": 0.1
+        }
+      ]
+    },
+    {
+      "id": "a3-04",
+      "typ": "zuordnung",
+      "titel": "ABC-Klassen der Versuchsarten",
+      "aufgabe": "Ordne jede Versuchsart ihrer Klasse zu (Lösung der Folienübung).",
+      "themen": [
+        "abc-analyse"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 39,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "V1 (80 Tage)",
+          "rechts": "A"
+        },
+        {
+          "links": "V2 (50 Tage)",
+          "rechts": "A"
+        },
+        {
+          "links": "V3 (20 Tage)",
+          "rechts": "B"
+        },
+        {
+          "links": "V4 (15 Tage)",
+          "rechts": "B"
+        },
+        {
+          "links": "V5 (12 Tage)",
+          "rechts": "B"
+        },
+        {
+          "links": "V6 (10 Tage)",
+          "rechts": "C"
+        },
+        {
+          "links": "V7 (8 Tage)",
+          "rechts": "C"
+        },
+        {
+          "links": "V8 (5 Tage)",
+          "rechts": "C"
+        }
+      ]
+    },
+    {
+      "id": "a3-05",
+      "typ": "rechnung",
+      "titel": "Maschinenanzahl (Folienbeispiel)",
+      "aufgabe": "Stückzahl z = 12.000/Jahr, minimale Losgröße z_L = 200, Rüstzeit t_r = 90 min je Los, Stückzeit t_e = 12 min. Zeitgrad 1,05, Nutzungsgrad 0,75. Zwei Schichten à 7,5 h, 250 Tage. Wie viele Maschinen werden gebraucht – und wie viele bei einer Schicht?",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 55,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "maschinenanzahl"
+      ],
+      "loesungsweg": [
+        "T_K = 12.000 · (90/200 + 12) min = 149.400 min = 2.490 h/a",
+        "T_K* = 2.490 / (1,05 · 0,75) ≈ 3.162 h/a",
+        "T_V = 7,5 · 2 · 250 = 3.750 h/a",
+        "m = 3.162 / 3.750 = 0,84 → 1 Maschine",
+        "Eine Schicht: T_V = 1.875 h/a → 3.162 / 1.875 = 1,69 → 2 Maschinen"
+      ],
+      "ergebnis": "Zwei Schichten: 1 Maschine; eine Schicht: 2 Maschinen",
+      "antworten": [
+        {
+          "label": "T_K",
+          "wert": 2490.0,
+          "einheit": "h/a",
+          "toleranz": 5
+        },
+        {
+          "label": "T_K*",
+          "wert": 3161.9047619047615,
+          "einheit": "h/a",
+          "toleranz": 5
+        },
+        {
+          "label": "T_V",
+          "wert": 3750.0,
+          "einheit": "h/a",
+          "toleranz": 1
+        },
+        {
+          "label": "Maschinen (2 Schichten)",
+          "wert": 1,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Maschinen (1 Schicht)",
+          "wert": 2,
+          "einheit": "",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a3-06",
+      "typ": "rechnung",
+      "titel": "Übung: Versuchsstände für die Halle",
+      "aufgabe": "Versuchsart V1: 120 Versuche pro Jahr, je 10 h Versuchsdauer. Kampagnen mit je 6 Versuchen, Umbau 16 h je Kampagne. Zeitgrad 1,0, Nutzungsgrad 0,7, eine Schicht à 7,5 h, 220 Tage. Wie viele Versuchsstände braucht V1? Und wenn eine Kampagne 12 Versuche umfasst?",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 57,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "formeln": [
+        "maschinenanzahl"
+      ],
+      "loesungsweg": [
+        "T_K = 120 · (16/6 + 10) h = 1.520 h/a",
+        "T_K* = 1.520 / (1,0 · 0,7) ≈ 2.171 h/a",
+        "T_V = 7,5 · 1 · 220 = 1.650 h/a",
+        "Anzahl = 2.171 / 1.650 = 1,32 → 2 Versuchsstände",
+        "Kampagnen mit 12 Versuchen: 120 · (16/12 + 10) / 0,7 / 1.650 = 1,18 → 2 Versuchsstände",
+        "Der zweite Stand ist nur zu etwa einem Drittel belegt – mit einer anderen Versuchsart teilen?"
+      ],
+      "ergebnis": "2 Versuchsstände (1,32); bei 12er-Kampagnen ebenfalls 2 (1,18)",
+      "antworten": [
+        {
+          "label": "T_K",
+          "wert": 1520.0,
+          "einheit": "h/a",
+          "toleranz": 2
+        },
+        {
+          "label": "T_K*",
+          "wert": 2171,
+          "einheit": "h/a",
+          "toleranz": 3
+        },
+        {
+          "label": "Anzahl rechnerisch",
+          "wert": 1.32,
+          "einheit": "",
+          "toleranz": 0.02
+        },
+        {
+          "label": "Anzahl (12er-Kampagne) rechnerisch",
+          "wert": 1.18,
+          "einheit": "",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a3-07",
+      "typ": "rechnung",
+      "titel": "Praxisphase: Versuchsstände für V2 Fertigungszelle",
+      "aufgabe": "Datenblatt: V2 Fertigungszelle mit 120–200 Versuchstagen pro Jahr. Für A2 gilt: Versuch 8 h, Kampagne 5 Versuche, Umbau 12 h, k_N = 0,7, eine Schicht à 7,5 h, 220 Tage. Annahme: ein Versuchstag entspricht einem Versuch, Zeitgrad 1,0. Berechne die Zahl der Versuchsstände für Minimal- und Maximalszenario.",
+      "themen": [
+        "kapazitaetsbedarf",
+        "stueckzahlkorridor"
+      ],
+      "lernziel": "lz3-4",
+      "folie": 91,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Auf der Folie gibt es keine Musterlösung; Rechnung selbst erstellt. Annahmen (1 Versuchstag = 1 Versuch, Zeitgrad 1,0) sind nicht auf der Folie angegeben.",
+      "formeln": [
+        "maschinenanzahl"
+      ],
+      "loesungsweg": [
+        "Min: T_K = 120 · (12/5 + 8) = 1.248 h/a; T_K* = 1.248 / 0,7 ≈ 1.783 h/a",
+        "Max: T_K = 200 · (12/5 + 8) = 2.080 h/a; T_K* ≈ 2.971 h/a",
+        "T_V = 7,5 · 220 = 1.650 h/a",
+        "Min: 1,08 → 2 Stände; Max: 1,80 → 2 Stände"
+      ],
+      "ergebnis": "Korridor: in beiden Szenarien 2 Versuchsstände (1,08 bzw. 1,80)",
+      "antworten": [
+        {
+          "label": "Anzahl min rechnerisch",
+          "wert": 1.08,
+          "einheit": "",
+          "toleranz": 0.02
+        },
+        {
+          "label": "Anzahl max rechnerisch",
+          "wert": 1.8,
+          "einheit": "",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a3-08",
+      "typ": "rechnung",
+      "titel": "Flächenkennzahl (Folienbeispiel)",
+      "aufgabe": "Für die Halle sind 6 Versuchsstände mit je 40 m² Grundfläche geplant. Für Bedien-, Wartungs- und Verkehrsflächen wird ein Faktor von 2,5 angesetzt. Wie groß ist die Versuchsfläche? Wie groß wäre sie mit 8 Ständen?",
+      "themen": [
+        "dimensionierung"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 46,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": true,
+      "hinweis": "Die Variante mit 8 Ständen ist ergänzt.",
+      "formeln": [
+        "flaechenkennzahl"
+      ],
+      "loesungsweg": [
+        "6 · 40 m² · 2,5 = 600 m²",
+        "8 · 40 m² · 2,5 = 800 m²",
+        "Plus Werkstatt, Lager, Messraum, Leitstand"
+      ],
+      "ergebnis": "600 m² (bei 8 Ständen 800 m²)",
+      "antworten": [
+        {
+          "label": "6 Stände",
+          "wert": 600,
+          "einheit": "m²",
+          "toleranz": 1
+        },
+        {
+          "label": "8 Stände",
+          "wert": 800,
+          "einheit": "m²",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a3-09",
+      "typ": "rechnung",
+      "titel": "Kooperationsgrad (Folienbeispiel)",
+      "aufgabe": "Fünf Arbeitsplätze A–E. Reihe: A–B–C–D–E (jeder nur mit Nachbarn verbunden). Vernetzt: A, B, D, E sind mit je 3 Plätzen verbunden, C mit 4. Berechne κ für beide Strukturen.",
+      "themen": [
+        "kooperationsgrad"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 78,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kooperationsgrad"
+      ],
+      "loesungsweg": [
+        "Reihe: Σk = 1 + 2 + 2 + 2 + 1 = 8 → κ = 8 / 5 = 1,6",
+        "Vernetzt: Σk = 3 + 3 + 4 + 3 + 3 = 16 → κ = 16 / 5 = 3,2",
+        "Höheres κ → Richtung Gruppen- bzw. Werkstattstruktur"
+      ],
+      "ergebnis": "Reihe κ = 1,6; vernetzt κ = 3,2",
+      "antworten": [
+        {
+          "label": "κ Reihe",
+          "wert": 1.6,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "κ vernetzt",
+          "wert": 3.2,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a3-10",
+      "typ": "rechnung",
+      "titel": "Kooperationsgrad (Variante)",
+      "aufgabe": "Sechs Arbeitsplätze sind ringförmig angeordnet; jeder ist mit seinen beiden Nachbarn verbunden. Zusätzlich ist ein zentraler Messplatz M mit allen sechs verbunden (m = 7). Berechne κ.",
+      "themen": [
+        "kooperationsgrad"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 77,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Zahlen frei gewählt nach dem Schema von Folie 77.",
+      "formeln": [
+        "kooperationsgrad"
+      ],
+      "loesungsweg": [
+        "Ringplätze: je 2 Nachbarn + M = 3 → 6 · 3 = 18",
+        "M: 6",
+        "Σk = 24, m = 7 → κ = 24/7 ≈ 3,43"
+      ],
+      "ergebnis": "κ ≈ 3,43",
+      "antworten": [
+        {
+          "label": "κ",
+          "wert": 3.43,
+          "einheit": "",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a3-11",
+      "typ": "zuordnung",
+      "titel": "Fertigungsformen",
+      "aufgabe": "Ordne jeder Fertigungsform Anordnung bzw. typischen Einsatz zu.",
+      "themen": [
+        "fertigungsformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 71,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Punktfertigung",
+          "rechts": "Erzeugnis ortsfest, Mittel und Personal kommen hin – Anlagen-, Schiffsbau"
+        },
+        {
+          "links": "Werkstattfertigung",
+          "rechts": "Anordnung nach Verrichtung (Dreherei, Fräserei) – sehr flexibel, viel Transport"
+        },
+        {
+          "links": "Gruppenfertigung",
+          "rechts": "Verschiedene Maschinen für verwandte Teile, oft ringförmig"
+        },
+        {
+          "links": "Reihenfertigung",
+          "rechts": "Nach dominierender Vorgangsfolge ohne Takt, Puffer erlaubt"
+        },
+        {
+          "links": "Fließfertigung",
+          "rechts": "Nach Vorgangsfolge im Kundentakt – kurze Durchlaufzeit, störanfällig"
+        }
+      ]
+    },
+    {
+      "id": "a3-12",
+      "typ": "zuordnung",
+      "titel": "Montageformen",
+      "aufgabe": "Ordne jeder Montageform ihr Prinzip bzw. ihren Einsatz zu.",
+      "themen": [
+        "montageformen"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 73,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Baustellenmontage",
+          "rechts": "Ortsgebundenes Objekt – Großmaschinen, Anlagen, Schiffe"
+        },
+        {
+          "links": "Einzelplatzmontage",
+          "rechts": "Vollständig an einem ortsfesten Arbeitsplatz – kleine Erzeugnisse"
+        },
+        {
+          "links": "Reihenmontage",
+          "rechts": "Stationen linear nach Montagefolge – Klein- und Mittelserie"
+        },
+        {
+          "links": "Fließmontage",
+          "rechts": "Linear, kontinuierlich oder stationär – Großserie, Masse"
+        },
+        {
+          "links": "Taktstraßenmontage",
+          "rechts": "Starre Schritte, genaue Abtaktung, kaum Puffer"
+        }
+      ]
+    },
+    {
+      "id": "a3-13",
+      "typ": "zuordnung",
+      "titel": "Prognoseverfahren nach Bedarfsverlauf",
+      "aufgabe": "Ordne jedem Bedarfsverlauf ein geeignetes Verfahren zu.",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 30,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Konstant",
+          "rechts": "Gleitender Mittelwert, exponentielle Glättung 1. Ordnung"
+        },
+        {
+          "links": "Trendförmig",
+          "rechts": "Exponentielle Glättung 2. Ordnung, Regression"
+        },
+        {
+          "links": "Saisonal",
+          "rechts": "Exponentielle Glättung 1. Ordnung mit Saisonindizes"
+        },
+        {
+          "links": "Unregelmäßig",
+          "rechts": "Stochastische Prognose stößt an Grenzen – Szenarien"
+        }
+      ]
+    },
+    {
+      "id": "a3-14",
+      "typ": "zuordnung",
+      "titel": "Programmplanungsebenen",
+      "aufgabe": "Ordne jeder Ebene Horizont und Inhalt zu.",
+      "themen": [
+        "produktionsprogramm"
+      ],
+      "lernziel": "lz3-2",
+      "folie": 26,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Strategisch",
+          "rechts": "5–10 Jahre: Produktfelder, Größenordnungen; Standort, Gebäude, Anlagen"
+        },
+        {
+          "links": "Taktisch",
+          "rechts": "2–5 Jahre: Produktarten, Mengenszenarien; Dimensionierung der Bereiche"
+        },
+        {
+          "links": "Operativ",
+          "rechts": "1 Jahr oder kürzer: Produkttypen und Mengen im Detail; Abläufe, Termine"
+        }
+      ]
+    },
+    {
+      "id": "a3-15",
+      "typ": "zuordnung",
+      "titel": "Gestaltungsprinzipien der Segmentierung",
+      "aufgabe": "Ordne jedem Prinzip seinen Kern zu.",
+      "themen": [
+        "gestaltungsprinzipien-segmente",
+        "segmentierung"
+      ],
+      "lernziel": "lz3-5",
+      "folie": 65,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Flussoptimierung",
+          "rechts": "Kürzere Übergangszeiten, weniger Bestand und Koordination"
+        },
+        {
+          "links": "Räumliche Konzentration",
+          "rechts": "Betriebsmittel ablauforientiert zusammenrücken, variables Layout"
+        },
+        {
+          "links": "Selbststeuernde Regelkreise",
+          "rechts": "Pull statt Push, Holpflicht, Kanban"
+        },
+        {
+          "links": "Komplettbearbeitung",
+          "rechts": "Teile im Segment fertigstellen, weniger Liegezeit"
+        },
+        {
+          "links": "Entkopplung Mensch–Maschine",
+          "rechts": "Automatisierung macht Kapazität für indirekte Aufgaben frei"
+        },
+        {
+          "links": "Teamorientierung",
+          "rechts": "Gruppen mit ganzheitlicher Produkt- und Prozessverantwortung"
+        }
+      ]
+    },
+    {
+      "id": "a3-16",
+      "typ": "zuordnung",
+      "titel": "Räumliche Grundformen",
+      "aufgabe": "Ordne jeder Grundform ihre Stärke und Grenze zu.",
+      "themen": [
+        "raeumliche-grundformen"
+      ],
+      "lernziel": "lz3-7",
+      "folie": 18,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Spine",
+          "rechts": "Gut erweiterbar entlang der Achse – lange Wege an den Enden"
+        },
+        {
+          "links": "U-Form",
+          "rechts": "Kurze Wege für Anlieferung und Versand – Erweiterung nur in die Länge"
+        },
+        {
+          "links": "Ring-Form",
+          "rechts": "Ein zentraler Ein- und Ausgang, kurze Rückwege – schwer erweiterbar"
+        }
+      ]
+    },
+    {
+      "id": "a3-17",
+      "typ": "zuordnung",
+      "titel": "Prozessmodule der fluiden Produktion",
+      "aufgabe": "Ordne jedem Modultyp Merkmal und Änderungsaufwand zu.",
+      "themen": [
+        "wandlungsbefaehiger"
+      ],
+      "lernziel": "lz3-6",
+      "folie": 80,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "DPM",
+          "rechts": "Genau eine Prozessaufgabe – Änderung hoch, dauert lange"
+        },
+        {
+          "links": "DTM",
+          "rechts": "Breites Spektrum eingebauter Funktionen – hoher Entwicklungsaufwand"
+        },
+        {
+          "links": "RTM",
+          "rechts": "Enger Funktionsumfang, modulare Schnittstellen – deutlich geringerer Aufwand"
+        }
+      ]
+    },
+    {
+      "id": "a3-18",
+      "typ": "reihenfolge",
+      "titel": "Vom Programm zur Struktur",
+      "aufgabe": "Bringe die Planungsschritte in die richtige Reihenfolge.",
+      "themen": [
+        "dimensionierung",
+        "strukturierung"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 14,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Produktprogramm",
+        "Produktionsprogramm",
+        "Kapazitätsbedarf",
+        "Flächenbedarf",
+        "Segmentierung",
+        "Organisationsform"
+      ]
+    },
+    {
+      "id": "a3-19",
+      "typ": "wahr-falsch",
+      "titel": "Kurz geprüft (Folie 47)",
+      "aufgabe": "Entscheide, ob die Aussage zutrifft.",
+      "themen": [
+        "dimensionierung",
+        "abc-analyse",
+        "ausbaustufen"
+      ],
+      "lernziel": "lz3-1",
+      "folie": 47,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt nur die Fragen; Aussagen und Begründungen sind aus den Folien abgeleitet.",
+      "aussagen": [
+        {
+          "aussage": "Die Dimensionierung liefert einen Punktwert.",
+          "korrekt": false,
+          "begruendung": "Sie liefert einen Korridor, passend zum Stückzahlkorridor."
+        },
+        {
+          "aussage": "Für grobe Auslegung oder Investitionsabschätzung reicht oft eine statische Dimensionierung.",
+          "korrekt": true,
+          "begruendung": "Folie 16."
+        },
+        {
+          "aussage": "Ein A-X-Teil hat hohen Absatzanteil und ist gut prognostizierbar – ein Kandidat für Referenzteil und Rennerfertigung.",
+          "korrekt": true,
+          "begruendung": "Folie 35."
+        },
+        {
+          "aussage": "Hauptverkehrswege und Hauptleitungen baut man am besten in Ausbaustufen.",
+          "korrekt": false,
+          "begruendung": "Infrastruktur langfristig dimensionieren; Betriebsmittel in Ausbaustufen."
+        }
+      ]
+    },
+    {
+      "id": "a3-20",
+      "typ": "multiple-choice",
+      "titel": "Bedarfsermittlung für die Halle",
+      "aufgabe": "Welche Verfahren der Bedarfsermittlung empfiehlt die Folie für die Halle?",
+      "themen": [
+        "bedarfsermittlung"
+      ],
+      "lernziel": "lz3-3",
+      "folie": 28,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "optionen": [
+        "Bewilligte Projekte deterministisch",
+        "Anträge heuristisch",
+        "Alle Versuche stochastisch aus Vergangenheitsdaten",
+        "Nur Analogieschluss"
+      ],
+      "korrekt": [
+        0,
+        1
+      ],
+      "erklaerung": "Für Stochastik fehlen der Halle die Daten."
+    }
+  ]
+}

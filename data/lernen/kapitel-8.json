@@ -1,0 +1,947 @@
+{
+  "kapitel": 8,
+  "titel": "Layoutplanung",
+  "quelle": "Burggräf/Schuh (Hrsg.): Fabrikplanung, 2. Aufl., Springer Vieweg 2021, Kap. 8 (Folien zu Termin 9 folgen)",
+  "quellentyp": "lehrbuch",
+  "stand": "2026-12-14",
+  "hinweis": "Folien liegen noch nicht vor. Inhalte aus dem Lehrbuch Burggräf/Schuh; Lernziele aus der Buchgliederung abgeleitet. Wird nach Eingang der Folien abgeglichen.",
+  "lernziele": [
+    {
+      "id": "lz8-1",
+      "text": "Die sieben Prinzipien der Layoutplanung erklären"
+    },
+    {
+      "id": "lz8-2",
+      "text": "Materialfluss mit Funktionsschema, Sankey-Diagramm, Materialfluss- und Affinitätsmatrix analysieren und Anordnungsverfahren unterscheiden"
+    },
+    {
+      "id": "lz8-3",
+      "text": "Den Flächenbedarf systematisch ermitteln und Flächenarten gliedern"
+    },
+    {
+      "id": "lz8-4",
+      "text": "Werksstruktur, Grundrissformen sowie Ideal- und Reallayout gestalten"
+    },
+    {
+      "id": "lz8-5",
+      "text": "Arbeitsumgebung (Klima, Licht, Lärm) und Arbeitsplatz ergonomisch gestalten"
+    },
+    {
+      "id": "lz8-6",
+      "text": "Layoutalternativen mit Bewertungskriterien beurteilen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k8-001",
+      "frage": "Was ist das Ziel der Layoutplanung und in welche Teilbereiche gliedert sie sich?",
+      "antwort": "Ziel: das zukünftige Fabriklayout nach Gestaltungskriterien erarbeiten, das eine verschwendungsfreie Produktion gewährleistet – aus Prozess, Kapazitäten, Segmentierung und Restriktionen. Teilbereiche: Materialflussplanung und Betriebsmittelanordnung, Flächenbedarfsplanung, Groblayoutplanung, Feinlayoutplanung; danach Bewertung der Alternativen. In der Praxis parallel und iterativ.",
+      "typ": "begriff",
+      "themen": [
+        "layoutplanung"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8 (Einleitung)"
+    },
+    {
+      "id": "k8-002",
+      "frage": "Nenne die sieben Prinzipien der Layoutplanung.",
+      "antwort": "1 Prozessfokussierung (Anordnung folgt dem Materialfluss entlang des Wertstroms), 2 Transport & Handling (klar gekennzeichnete Bereitstellflächen, direkt und nicht direkt wertschöpfende Flächen trennen), 3 Anlagenanordnung (kompakt, Mehrfachbedienung, Instandhaltung möglich), 4 Layoutrestriktionen (Flächen können 'atmen', Erweiterung einplanen), 5 Standardisierung, 6 Kommunikation (kommunikationsintensive Bereiche zentral), 7 Transparenz (Wertzuwachs geradlinig abbilden).",
+      "typ": "begriff",
+      "themen": [
+        "layoutplanung",
+        "layout-gestaltungsprinzipien"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.1"
+    },
+    {
+      "id": "k8-003",
+      "frage": "Welche Prinzipien der Layoutplanung ergänzen sich, welche konkurrieren?",
+      "antwort": "Komplementär: z. B. Prozessfokussierung und transparentes Layout. Konkurrierend: z. B. kompakte Anlagenanordnung gegen dynamische Flächen für Layoutrestriktionen (Erweiterbarkeit). In Summe ergeben die Prinzipien ein 'Lean Layout'.",
+      "typ": "analyse",
+      "themen": [
+        "layoutplanung",
+        "layout-gestaltungsprinzipien"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.1"
+    },
+    {
+      "id": "k8-004",
+      "frage": "Was bedeutet Effizienz eines Layouts bei einer Umplanung?",
+      "antwort": "Ein kompaktes Layout mit optimalen Kosten, maximaler Nutzbarkeit, maximaler Flexibilität und aufwandsarmer zukünftiger Wandelbarkeit innerhalb der vorhandenen baulichen Strukturen. Umplanung ist der häufigste Fall der Layoutplanung.",
+      "typ": "konzept",
+      "themen": [
+        "layoutplanung",
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.1"
+    },
+    {
+      "id": "k8-005",
+      "frage": "Welche zwei Kernziele hat die Materialflussplanung?",
+      "antwort": "1 Einheitlicher, richtungsorientierter Materialfluss (Vorwärtslauf und Wertzuwachs). 2 Distanzminimale Anordnung aller Funktionseinheiten mit niedrigem Transportaufwand.",
+      "typ": "begriff",
+      "themen": [
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.1"
+    },
+    {
+      "id": "k8-006",
+      "frage": "Welche Prozesse verkettet der Materialfluss und welche davon sind wertschöpfend?",
+      "antwort": "Bearbeitungsprozesse (Fertigen, Montieren, Prüfen) – nur diese sind wertschöpfend. Bewegungsprozesse (Transport, Umschlag, Handhabung) und Lagerungsprozesse (organisatorisch 'ungewollt' oder technisch bedingt) sind Unterstützungsprozesse. Alles Nicht-Notwendige ist Verschwendung.",
+      "typ": "konzept",
+      "themen": [
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.1"
+    },
+    {
+      "id": "k8-007",
+      "frage": "Welche Verfahren zur Anordnung von Betriebseinheiten gibt es?",
+      "antwort": "Mathematische Verfahren: analytisch (z. B. lineare Programmierung) und heuristisch – Vertauschungsverfahren (z. B. CRAFT), kombinierte Verfahren, Aufbauverfahren (z. B. Dreiecksverfahren). Graphische Verfahren (z. B. Kreisverfahren, Probieren). In der Praxis bewährt: heuristische und grafische Verfahren – einfach, schnell, hinreichend genau.",
+      "typ": "konzept",
+      "themen": [
+        "materialflussplanung",
+        "anordnungsverfahren"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-008",
+      "frage": "Was ist ein Funktionsschema?",
+      "antwort": "Eine abstrakte Darstellung der Zusammenhänge der Funktionseinheiten und des groben Materialflusses – erstellt aus den Arbeitsplänen oder durch Abstraktion des Ist-Layouts. Das ideale Funktionsschema ist unmaßstäblich und ohne Restriktionen; erster Schritt, um ein Gefühl für die Anordnung zu bekommen.",
+      "typ": "begriff",
+      "themen": [
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-009",
+      "frage": "Was zeigt ein Sankey-Diagramm und wo liegen seine Grenzen?",
+      "antwort": "Transportintensitäten bzw. Mengenflüsse zwischen Bereichen; die Pfeildicke ist mengenproportional. Braucht Wertstrom, Produktionsprogramm und Segmentierung. Grenzen: zeigt keine räumliche Anordnung oder Entfernungen und wird bei vielen Beziehungen schnell unübersichtlich. Dynamische Variante: Fahrten der Logistikzüge über dem Layout, Linien umso dicker, je öfter gefahren.",
+      "typ": "konzept",
+      "themen": [
+        "materialflussplanung",
+        "sankey-diagramm"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-010",
+      "frage": "Wie ist eine Materialflussmatrix aufgebaut?",
+      "antwort": "Tabellarische 'von-nach'-Matrix: Spalten = Sendestellen, Zeilen = Empfangsstellen. Hin- und Rückflüsse erscheinen oberhalb bzw. unterhalb der Diagonalen; Zeilen- und Spaltensummen ergeben die Gesamtmengen. Vorteil bei vielen Funktionseinheiten, verschiedene Kennzahlen möglich (Gewicht, Anzahl, Volumen); Nachteil: aufwendige Datenbeschaffung.",
+      "typ": "konzept",
+      "themen": [
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-011",
+      "frage": "Was hält eine Affinitätsmatrix fest?",
+      "antwort": "Wie sich Bereiche gegenseitig beeinflussen: + Nähe vorteilhaft, o kein Einfluss, − Bereiche stören sich (z. B. Lackierung neben Fertigung, spanende Fertigung neben Montage). Mehr Zeichen = stärkere Beziehung. So werden qualitative Randbedingungen für den Materialfluss systematisch aufgenommen.",
+      "typ": "begriff",
+      "themen": [
+        "materialflussplanung",
+        "anordnungsverfahren",
+        "affinitaetsmatrix"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-012",
+      "frage": "Kreisverfahren, Dreiecksverfahren, CRAFT – wie arbeiten sie?",
+      "antwort": "Kreisverfahren (Schwerdtfeger, grafisch): Betriebsmittel auf einem Kreis, Plätze tauschen, bis intensive Beziehungen benachbart und das Kreisinnere möglichst leer ist; Vorstufe für mathematische Verfahren. Dreiecksverfahren (Bloch/Schmigalla, Aufbauverfahren): das transportintensivste Betriebsmittel zuerst im Dreiecksraster platzieren, dann jeweils das mit der größten Intensität zu den platzierten auf den günstigsten Nachbarplatz. CRAFT (Vertauschungsverfahren): Ausgangsanordnung durch Tauschen verbessern, berücksichtigt Flächengröße, Umriss und Fixpunkte; Ergebnis hängt von der Ausgangslösung ab.",
+      "typ": "analyse",
+      "themen": [
+        "anordnungsverfahren"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.2.2"
+    },
+    {
+      "id": "k8-013",
+      "frage": "Was ist das Ziel der Flächenbedarfsplanung und was ist der Flächennutzungsgrad?",
+      "antwort": "Den benötigten Flächenbedarf bestimmen – damit lassen sich über einen Kostensatz je m² erstmals die Investitionen abschätzen. Flächennutzungsgrad = genutzte Fläche / insgesamt verfügbare Fläche · 100 %; ein möglichst hoher Wert ist anzustreben.",
+      "typ": "rechnung",
+      "themen": [
+        "flaechenarten"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [
+        "flaechennutzungsgrad"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.1"
+    },
+    {
+      "id": "k8-014",
+      "frage": "Was zeigt das Wirknetz der Flächennutzung?",
+      "antwort": "Steigt der Flächenbedarf, wachsen Transportdistanzen, Steuerungs- und Handlungsaufwand und Flächenkosten; Flächenreserve und flächenbezogene Flexibilität sinken, der Flächennutzungsgrad steigt.",
+      "typ": "analyse",
+      "themen": [
+        "flaechenarten"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.1"
+    },
+    {
+      "id": "k8-015",
+      "frage": "Wie gliedern sich die Betriebsflächen über die vier Ebenen?",
+      "antwort": "Grundstücksfläche: unbebaute Flächen (Grün-, Reserve-, Verkehrs-, Versorgungs-, Parkplatzflächen) und Bruttogrundrissfläche. Makroebene (Gebäude): Konstruktionsfläche und Nettogrundrissfläche = Verkehrs-, technische Funktions- und Nutzflächen. Mesoebene (Bereich): Haupt- und Nebennutzflächen. Mikroebene (Werkstatt): z. B. Produktions-, Lager-, Sonder-, Büro-, Sozial-, Sanitärflächen, Maschinenarbeitsplatzflächen.",
+      "typ": "begriff",
+      "themen": [
+        "flaechenarten"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.1"
+    },
+    {
+      "id": "k8-016",
+      "frage": "Wie ermittelt man den Flächenbedarf in der Praxis?",
+      "antwort": "Gemeinsam mit den Produktionsverantwortlichen auf Basis heuristischer Erfahrungswerte (Analogieschluss bei Neuplanung), ergänzt um Rechnungen, z. B. für Lager. Mikroebene: Maschinenkatalog, Maschinenzahl, Abmessungen, Bodenlast, Lagerflächen; Maschinenarbeitsplatzflächen + Lager-, Verkehrs-, indirekte und sonstige Flächen = Bereichsfläche; aufsummieren bis zur Nettogrundrissfläche, Erweiterungen früh einplanen.",
+      "typ": "konzept",
+      "themen": [
+        "flaechenarten",
+        "analogieschluss"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.2"
+    },
+    {
+      "id": "k8-017",
+      "frage": "Welche Richtwerte gelten für Verkehrswege in der Halle?",
+      "antwort": "Hauptwege 3–4 m breit, Nebenwege nicht deutlich unter 2 m. Wege sollen die Halle möglichst geradlinig teilen. Bei Staplerverkehr Fußwege abtrennen und Türen oder innenliegende Büros an Wegen sichern (z. B. Geländer).",
+      "typ": "begriff",
+      "themen": [
+        "flaechenarten"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.2"
+    },
+    {
+      "id": "k8-018",
+      "frage": "Flächenfaktoren, Kennzahlen, Zuschlagsfaktoren – was unterscheidet die Methoden?",
+      "antwort": "Flächenfaktoren: Maschinengrundfläche × Flächenfaktor = Maschinenarbeitsplatzfläche. Kennzahlen/Richtwerte: aus Kapazität oder Mitarbeiterzahl auf Bereichsflächen schließen – nur sehr allgemein. Zuschlagsfaktoren: Ausrüstungsfläche (maßstäblich inkl. Werkzeuge) × organisationsabhängige Zuschläge für Bedienung, Transport, Wartung, Zwischenlager, Bereitstellung – detaillierter, abhängig von der Fertigungsform. VDI 3644 gibt nur Anhaltspunkte.",
+      "typ": "analyse",
+      "themen": [
+        "flaechenarten"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.3.2"
+    },
+    {
+      "id": "k8-019",
+      "frage": "Woraus besteht der Werksstrukturplan?",
+      "antwort": "Werksstrukturlayout (gröbste Abbildung: Grundstücksgrenzen, Wege, Leitungen, Gebäude, Verkehrsanbindung), Generalbebauungsplan (langfristige, visionäre Nutzung von Grundstück und Werksanlagen, flexibel) und Organisationskonzept (Grundregeln der Ablauf- und Aufbauorganisation). Zentrale Optimierungsgröße: effizienter Materialfluss intern und extern.",
+      "typ": "begriff",
+      "themen": [
+        "werksstrukturplan"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.1"
+    },
+    {
+      "id": "k8-020",
+      "frage": "Welche drei Optimierungsgrößen hat das Werksstrukturlayout?",
+      "antwort": "Flächen so groß wie nötig, so klein wie möglich; kurze, kreuzungsfreie Wege (benachbarte Prozesse nebeneinander, Ein- und Ausgänge zueinander); Erweiterbarkeit/Flexibilität – die sich oft negativ auf die beiden anderen auswirkt.",
+      "typ": "konzept",
+      "themen": [
+        "werksstrukturplan"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.1"
+    },
+    {
+      "id": "k8-021",
+      "frage": "Welche Restriktionen sind bei der Werksstruktur zu beachten?",
+      "antwort": "Maximal bebaubare Fläche, Bodentragfähigkeit, zulässige Lärmemissionen je Nachbarschaft, Lage von Versorgungsleitungen, Nutzungsszenarien (keine Festinstallationen an Erweiterungsachsen, Verkleinerung ermöglichen), ausreichende Wege- und Transportflächen, Pausen- und Umkleideräume, Brandabschnitte und Fluchtweglängen. Logistik: getrennte Zuwegung für Personal und Güter, Zahl der Laderampen, Lkw umfahren statt wenden lassen, Fußgänger trennen.",
+      "typ": "konzept",
+      "themen": [
+        "werksstrukturplan"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.1"
+    },
+    {
+      "id": "k8-022",
+      "frage": "Welche Grundrissformen gibt es und wofür steht die U-Form?",
+      "antwort": "I-Anordnung (strenger Linienfluss ohne Rücklauf) sowie Ableitungen U, L, S, M; für modulare Montage Ring-/Sternanordnung und Kamm-/Fingeranordnung (Spine) mit Hauptlinie und Vormontagen; Freiflächen erlauben Mikro- (Kammzinken) und Makroerweiterung (Hauptlinie). U-Form: gemeinsame Bereiche in der Mitte, kurze Wege, Kapazität flexibel verlagern, Wareneingang und -ausgang auf einer Gebäudeseite.",
+      "typ": "konzept",
+      "themen": [
+        "grundrissformen",
+        "raeumliche-grundformen"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.2"
+    },
+    {
+      "id": "k8-023",
+      "frage": "Ideallayout vs. Reallayout?",
+      "antwort": "Ideallayout: materialflussoptimale, distanzminimale Anordnung der Funktionseinheiten ohne Restriktionen als Blocklayout (Rechtecke/Blöcke); Grundlage sind Vernetzung und Flächenbedarf; Affinitäten beachten. Reallayout: Ideallayout an reale Flächen- und Raumstrukturen anpassen (Stützen, Fundamente, Versorgung, Puffer) – Schritte: Varianten entwerfen, Schnittstellen aufstellen, Variante auswählen.",
+      "typ": "konzept",
+      "themen": [
+        "ideallayout-reallayout",
+        "layoutplanung"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.3"
+    },
+    {
+      "id": "k8-024",
+      "frage": "Welche Anpassungsfaktoren gelten beim Übergang zum Reallayout?",
+      "antwort": "Fixpunkte in der Gebäudestruktur und Gebäudeparameter (Tore, Türen, Durchfahrten), funktionell bedingte räumliche Trennung, Anordnung und Dimensionierung von Ausrüstung, Transport- und Lagermitteln, Zuordnungs- und Standortpräferenzen. Einflussfaktoren gebündelt: Produktionsfluss, Produktionsgestaltung, Flächen- und Raumstrukturen.",
+      "typ": "konzept",
+      "themen": [
+        "ideallayout-reallayout"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.3"
+    },
+    {
+      "id": "k8-025",
+      "frage": "Welche neueren Ansätze erhöhen die Änderungsflexibilität der Layoutplanung?",
+      "antwort": "Modulare Layoutplanung: Fläche nach Stützenraster in Module mit festen Funktionen teilen (z. B. starkes Fundament für Pressen, einfache Module für Lager) – Module austauschbar, nur begrenzte Neuplanung. Automatisierte, generative Layoutplanung: im parametrischen 3D-Modell mit evolutionären Algorithmen viele Alternativen erzeugen und automatisch bewerten.",
+      "typ": "konzept",
+      "themen": [
+        "layoutplanung",
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.4.3"
+    },
+    {
+      "id": "k8-026",
+      "frage": "Was umfasst das Klima am Arbeitsplatz und wie wird es beurteilt?",
+      "antwort": "Lufttemperatur, -feuchtigkeit, -bewegung und Wärmestrahlung (DIN 33403) → Klimasummenmaß (korrigierte Normal-Effektivtemperatur). Subjektiv: 9-stufige Skala nach DIN EN ISO 10551. Rechnerisch: DIN EN ISO 7730 mit PMV (−3 bis +3, Ziel −0,5 bis +0,5) und PPD (≤ 10 % Unzufriedene akzeptabel). Maßnahmen: technisch → organisatorisch → persönlich.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.1.1"
+    },
+    {
+      "id": "k8-027",
+      "frage": "Welche lichttechnischen Größen und Richtwerte sind wichtig?",
+      "antwort": "Lichtstrom Φ [lm], Lichtstärke I [cd], Beleuchtungsstärke E = Φ/A [lx], Leuchtdichte L = I/A [cd/m²], Reflexionsgrad. Richtwerte: Verkehrswege, Sanitär 50–100 lx; Büro-, Maschinen-, Montageplätze ca. 250–500 lx; Großraumbüro, Mess- und Prüfplätze 750–1.000 lx. Gute Beleuchtung senkt Bearbeitungsfehler um 30–60 %.",
+      "typ": "rechnung",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [
+        "beleuchtungsstaerke"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.1.2"
+    },
+    {
+      "id": "k8-028",
+      "frage": "Wie gestaltet man die Beleuchtung am Arbeitsplatz?",
+      "antwort": "Blendung und starke Schatten vermeiden, Tageslicht nutzen (große, hohe Fenster, Oberlichter, Sonnenschutz), Plätze mit hohem Lichtbedarf in Fensternähe, großflächige oder indirekte Allgemeinbeleuchtung mit hellen Flächen, verstellbare Einzelplatzleuchten (mind. 60 × 60 cm); Allgemeinbeleuchtung nie heller als die Platzbeleuchtung; flimmerfrei (mind. 75 Hz), regelmäßig reinigen.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.1.2"
+    },
+    {
+      "id": "k8-029",
+      "frage": "Wie wird Lärm am Arbeitsplatz bewertet und welche Grenzwerte gelten?",
+      "antwort": "Schalldruckpegel in dB(A) (A-bewertet, Isophonen). Tagesexpositionspegel LEX,8h = LAeq,T + 10 · lg(T / 8 h). Obere Auslöseschwelle nach LärmVibrationsArbSchV: 85 dB(A) – Gehörschutz, Vorsorge, Lärmminderungsprogramm. Empfehlungen: 35–40 dB(A) hohe Konzentration, 40–45 Kommunikation, bis 55 geistige Tätigkeit, 45–55 Leitstand, ca. 75–80 an Werkzeugmaschinen.",
+      "typ": "rechnung",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [
+        "tagesexpositionspegel"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.1.3"
+    },
+    {
+      "id": "k8-030",
+      "frage": "In welcher Rangfolge werden Lärmschutzmaßnahmen ergriffen?",
+      "antwort": "1 Schallentstehung vermeiden (lärmarme Prinzipien, Verfahren wie Schneiden statt Stanzen, Werkzeuge, Dämpfung). 2 Schallausbreitung verhindern (Kapselung, Schallschutzschirme, Dämmung und Dämpfung im Raum). 3 Organisatorisch (zeitliche/räumliche Trennung, Lärmpausen, Personalwechsel). 4 Persönlicher Gehörschutz (Watte bis 30, Kapseln bis 35, Helm bis 45 dB(A)).",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.1.3"
+    },
+    {
+      "id": "k8-031",
+      "frage": "Was ist das Golden-Zone-Prinzip und was brachte es im WZL-Beispiel?",
+      "antwort": "Arbeitsplatz so gestalten, dass alles Benötigte unmittelbar erreichbar ist – keine vermeidbaren Wege, keine Transportaufgaben, kein Warten auf Betriebsmittel. Analyse per Spaghetti-Diagramm und Zeitanalyse (MTM, Video). Beispiel Montage: 17 % der Zeit für Suchen, Transport, Warten auf den Kran; mit mobiler Bereitstellung, Kran je Platz und Kanbanregalen wurden 17 % der Montagezeit eingespart. Nachteil: weniger Kommunikation 'zwischendurch'.",
+      "typ": "analyse",
+      "themen": [
+        "arbeitsumgebung",
+        "golden-zone"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.2.1"
+    },
+    {
+      "id": "k8-032",
+      "frage": "Welche Grundsätze der Anthropometrie gelten bei der Arbeitsplatzgestaltung?",
+      "antwort": "Körpermaße nach DIN 33402 als Perzentile; sicherheitskritisch 1.–99. Perzentil, sonst 5.–95. Perzentil. Kräfte nach DIN 33411. Greifraum, Sehentfernung und Sichtwinkel beachten. Beste Variante: Sitz-Steh-Kombination (Stehdauer max. 20 min), Arbeitsfläche auf Ellenbogenhöhe, Tisch mind. 1.600 × 800 mm.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.2.2"
+    },
+    {
+      "id": "k8-033",
+      "frage": "Welche Arbeitsformen unterscheidet man und was folgt für die Gestaltung?",
+      "antwort": "Energetisch bis informatorisch: mechanisch (Kräfte abgeben, z. B. Tragen – NIOSH, OWAS, Leitmerkmalsmethode), motorisch (genaue Bewegungen, z. B. Montieren – MTM, Bewegungsstudien), reaktiv (Informationen aufnehmen und reagieren, z. B. Anlagensteuerung – Stellteile, Bewegungskompatibilität), kombinativ (Informationen mit Gedächtnis verknüpfen, z. B. Konstruieren – Gedächtnis entlasten), kreativ (neue Informationen erzeugen – kognitiv-ergonomische Unterstützung).",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.2.3"
+    },
+    {
+      "id": "k8-034",
+      "frage": "Welche Hilfsmittel und Sicherheitsmaßnahmen gibt es für die Arbeitsplatzgestaltung?",
+      "antwort": "Somatographie mit Körperschablonen (Kieler Puppe, DIN 33408), CAD und digitale Menschmodelle (RAMSIS, Jack). Sicherheit: unmittelbare Sicherheitstechnik bevorzugt; mittelbar aktive und passive Systeme; trennende, ortsbindende (Zweihandschaltung), annähernde (Lichtschranke, Schaltmatte) und fangende Schutzeinrichtungen. § 5 ArbSchG: Gefährdungsbeurteilung.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.5.2.4"
+    },
+    {
+      "id": "k8-035",
+      "frage": "Wie werden Layoutalternativen bewertet?",
+      "antwort": "Kriterien definieren (einheitlich benennen), quantitativ wo möglich (z. B. Wegstrecke), sonst qualitativ (z. B. Akzeptanz). Gewichtung per paarweisem Vergleich, Bewertung per Nutzwertanalyse; Risiken analog zur FMEA einbeziehen.",
+      "typ": "konzept",
+      "themen": [
+        "layout-bewertungskriterien",
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz8-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.6"
+    },
+    {
+      "id": "k8-036",
+      "frage": "Welche Kriterien bewerten das Werkslayout?",
+      "antwort": "Optimaler Materialfluss (intern und extern), Flexibilität und Erweiterbarkeit (äußere Flexibilität, Freiflächen), Flächenverbrauch (Flächennutzungsgrad – ungenutzte Fläche wird zur Abstellfläche) und Transparenz.",
+      "typ": "konzept",
+      "themen": [
+        "layout-bewertungskriterien"
+      ],
+      "lernziel": "lz8-6",
+      "folie": null,
+      "formeln": [
+        "flaechennutzungsgrad"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "8.6.1"
+    },
+    {
+      "id": "k8-037",
+      "frage": "Wie bewertet man den Transportaufwand eines Layouts quantitativ?",
+      "antwort": "Über Transportspielzeit und Transportintensität (Schenk/Wirth) oder als 'Total traffic' = Σ dᵢⱼ · vᵢⱼ (Abstand × Transportvolumen über alle Maschinenpaare, Afentakis). Dazu qualitativ: Nähe von Segmenten mit gleichem Material, Personal, Werkzeug; Trennung aus Sicherheits-, Lärm-, Reinheitsgründen.",
+      "typ": "rechnung",
+      "themen": [
+        "layout-bewertungskriterien",
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-6",
+      "folie": null,
+      "formeln": [
+        "total-traffic"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "8.6.2"
+    },
+    {
+      "id": "k8-038",
+      "frage": "Welche Kriterien gelten für Groblayout und Arbeitsbereich zusätzlich?",
+      "antwort": "Groblayout: Energie-, Personal- und Informationsfluss, Umsetzungsaufwand (Bau, Technik, Umrüsten, Einarbeitung, Produktionsunterbrechung) gegen Kostenrahmen, stufenweise Realisierbarkeit, Sicherheit/Recht, Halleninstallationen, Nachbarschaftseinflüsse, Kompetenzverteilung. Arbeitsbereich: Materialfluss, Griffbereitschaft, Übersichtlichkeit, Störanfälligkeit (Pufferflächen), Arbeitsbedingungen, Akzeptanz, WIP und Bestände.",
+      "typ": "konzept",
+      "themen": [
+        "layout-bewertungskriterien"
+      ],
+      "lernziel": "lz8-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "8.6.2–8.6.3"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a8-01",
+      "typ": "reihenfolge",
+      "titel": "Vorgehen der Layoutplanung",
+      "aufgabe": "Bringe die Teilbereiche der Layoutplanung in die übliche Reihenfolge.",
+      "themen": [
+        "layoutplanung"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Reihenfolge nach Burggräf/Schuh Kap. 8; in der Praxis laufen die Schritte teils parallel und iterativ.",
+      "buchabschnitt": "8",
+      "elemente": [
+        "Materialflussplanung und Betriebsmittelanordnung",
+        "Flächenbedarfsplanung",
+        "Groblayoutplanung (Werksstruktur, Ideal- und Reallayout)",
+        "Feinlayoutplanung (Arbeitsumgebung, Arbeitsplatz)",
+        "Bewertung der Layoutalternativen"
+      ]
+    },
+    {
+      "id": "a8-02",
+      "typ": "zuordnung",
+      "titel": "Prinzipien der Layoutplanung",
+      "aufgabe": "Ordne die Maßnahme dem Layoutprinzip zu.",
+      "themen": [
+        "layoutplanung",
+        "layout-gestaltungsprinzipien"
+      ],
+      "lernziel": "lz8-1",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Maßnahmen beispielhaft formuliert nach Burggräf/Schuh Abschn. 8.1.",
+      "buchabschnitt": "8.1",
+      "paare": [
+        {
+          "links": "Anordnung folgt dem Wertstrom der Kernprodukte",
+          "rechts": "Prozessfokussierung"
+        },
+        {
+          "links": "Farbig markierte Bereitstellflächen",
+          "rechts": "Transport & Handling"
+        },
+        {
+          "links": "Maschinen so ausrichten, dass Mehrfachbedienung möglich ist",
+          "rechts": "Anlagenanordnung"
+        },
+        {
+          "links": "Flächen können bei Erweiterung 'atmen'",
+          "rechts": "Layoutrestriktionen"
+        },
+        {
+          "links": "Gleich aufgebaute Arbeitsplätze in allen Bereichen",
+          "rechts": "Standardisierung"
+        },
+        {
+          "links": "Shopfloor-Board zentral, für alle gut erreichbar",
+          "rechts": "Kommunikation"
+        },
+        {
+          "links": "Wertzuwachs verläuft geradlinig entlang des Materialflusses",
+          "rechts": "Transparenz"
+        }
+      ]
+    },
+    {
+      "id": "a8-03",
+      "typ": "zuordnung",
+      "titel": "Werkzeuge der Materialflussanalyse",
+      "aufgabe": "Ordne dem Werkzeug seine Aussage zu.",
+      "themen": [
+        "materialflussplanung",
+        "anordnungsverfahren"
+      ],
+      "lernziel": "lz8-2",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 8.2.2 zusammengestellt.",
+      "buchabschnitt": "8.2.2",
+      "paare": [
+        {
+          "links": "Funktionsschema",
+          "rechts": "abstrakte Zusammenhänge der Funktionseinheiten und grober Materialfluss"
+        },
+        {
+          "links": "Sankey-Diagramm",
+          "rechts": "Mengenflüsse als mengenproportional dicke Pfeile"
+        },
+        {
+          "links": "Materialflussmatrix",
+          "rechts": "von-nach-Beziehungen, Hin- und Rückflüsse über/unter der Diagonalen"
+        },
+        {
+          "links": "Affinitätsmatrix",
+          "rechts": "gegenseitige Beeinflussung der Bereiche (+, o, −)"
+        },
+        {
+          "links": "CRAFT-Verfahren",
+          "rechts": "Vertauschungsverfahren ausgehend von einer Startanordnung"
+        },
+        {
+          "links": "Dreiecksverfahren",
+          "rechts": "Aufbauverfahren, platziert nach größter Transportintensität im Raster"
+        }
+      ]
+    },
+    {
+      "id": "a8-04",
+      "typ": "zuordnung",
+      "titel": "Lärmschutz in der richtigen Stufe",
+      "aufgabe": "Ordne die Maßnahme der Stufe des Lärmschutzes zu.",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 8.5.1.3 zusammengestellt.",
+      "buchabschnitt": "8.5.1.3",
+      "paare": [
+        {
+          "links": "Schneiden statt Stanzen",
+          "rechts": "1 Schallentstehung vermeiden"
+        },
+        {
+          "links": "Kapselung der Presse",
+          "rechts": "2 Schallausbreitung verhindern"
+        },
+        {
+          "links": "Lärmpausen und Wechsel des Bedienpersonals",
+          "rechts": "3 organisatorische Maßnahme"
+        },
+        {
+          "links": "Gehörschutzkapseln",
+          "rechts": "4 persönliche Schutzausrüstung"
+        }
+      ]
+    },
+    {
+      "id": "a8-05",
+      "typ": "rechnung",
+      "titel": "Transportaufwand zweier Anordnungen",
+      "aufgabe": "Drei Bereiche A, B, C. Transportvolumen je Woche: A–B 40, A–C 10, B–C 30. Anordnung 1: Abstände A–B 10 m, A–C 25 m, B–C 15 m. Anordnung 2: A–B 10 m, A–C 15 m, B–C 25 m. Berechne den Transportaufwand Σ d · v und wähle.",
+      "themen": [
+        "layout-bewertungskriterien",
+        "materialflussplanung"
+      ],
+      "lernziel": "lz8-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Bewertungsgröße 'Total traffic' nach Burggräf/Schuh Formel 8.3.",
+      "buchabschnitt": "8.6.2",
+      "formeln": [
+        "total-traffic"
+      ],
+      "loesungsweg": [
+        "Anordnung 1: 10·40 + 25·10 + 15·30 = 1100",
+        "Anordnung 2: 10·40 + 15·10 + 25·30 = 1300",
+        "Kleinerer Transportaufwand → Anordnung 1 (die intensive Beziehung B–C liegt nah beieinander)"
+      ],
+      "ergebnis": "Anordnung 1: 1100 m·Transporte, Anordnung 2: 1300 → Anordnung 1.",
+      "antworten": [
+        {
+          "label": "Transportaufwand Anordnung 1",
+          "wert": 1100,
+          "einheit": "m",
+          "toleranz": 0
+        },
+        {
+          "label": "Transportaufwand Anordnung 2",
+          "wert": 1300,
+          "einheit": "m",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a8-06",
+      "typ": "rechnung",
+      "titel": "Flächennutzungsgrad",
+      "aufgabe": "Eine Halle hat 6.400 m² Gesamtfläche; genutzt werden 4.480 m². Berechne den Flächennutzungsgrad. Was passiert erfahrungsgemäß mit der ungenutzten Fläche?",
+      "themen": [
+        "flaechenarten",
+        "layout-bewertungskriterien"
+      ],
+      "lernziel": "lz8-3",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Formel 8.2 aus Burggräf/Schuh.",
+      "buchabschnitt": "8.6.1",
+      "formeln": [
+        "flaechennutzungsgrad"
+      ],
+      "loesungsweg": [
+        "4.480 / 6.400 · 100 = 70 %",
+        "Ungenutzte 1.920 m² werden oft zur Abstellfläche: Kosten, Bestände, weniger Transparenz"
+      ],
+      "ergebnis": "Flächennutzungsgrad 70 %.",
+      "antworten": [
+        {
+          "label": "Flächennutzungsgrad",
+          "wert": 70,
+          "einheit": "%",
+          "toleranz": 0.5
+        }
+      ]
+    },
+    {
+      "id": "a8-07",
+      "typ": "rechnung",
+      "titel": "Tagesexpositionspegel",
+      "aufgabe": "Ein Mitarbeiter arbeitet (a) 4 h bei LAeq = 88 dB(A), (b) 6 h bei LAeq = 86 dB(A) – sonst ohne Lärm. Berechne jeweils LEX,8h und vergleiche mit der oberen Auslöseschwelle.",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Formel 8.1 aus Burggräf/Schuh (LEX,8h = LAeq,T + 10 · lg(T/8 h)).",
+      "buchabschnitt": "8.5.1.3",
+      "formeln": [
+        "tagesexpositionspegel"
+      ],
+      "loesungsweg": [
+        "(a) 88 + 10 · lg(4/8) = 88 − 3,0 = 85,0 dB(A) → unter 85",
+        "(b) 86 + 10 · lg(6/8) = 86 − 1,25 = 84,8 dB(A) → unter 85, aber knapp",
+        "Halbierung der Expositionszeit senkt den Pegel um 3 dB(A)"
+      ],
+      "ergebnis": "(a) 85,0 dB(A), (b) 84,8 dB(A); beide unter der oberen Auslöseschwelle von 85 dB(A).",
+      "antworten": [
+        {
+          "label": "LEX,8h (a)",
+          "wert": 85.0,
+          "einheit": "dB(A)",
+          "toleranz": 0.2
+        },
+        {
+          "label": "LEX,8h (b)",
+          "wert": 84.8,
+          "einheit": "dB(A)",
+          "toleranz": 0.2
+        }
+      ]
+    },
+    {
+      "id": "a8-08",
+      "typ": "rechnung",
+      "titel": "Beleuchtungsstärke",
+      "aufgabe": "Sechs Leuchten mit je 4.000 lm beleuchten gleichmäßig eine Montagefläche von 12 m² (Verluste vernachlässigt). Wie hoch ist die Beleuchtungsstärke und reicht sie für einen Montagearbeitsplatz?",
+      "themen": [
+        "arbeitsumgebung"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt, stark vereinfacht; E = Φ/A und Richtwerte aus Burggräf/Schuh Abschn. 8.5.1.2.",
+      "buchabschnitt": "8.5.1.2",
+      "formeln": [
+        "beleuchtungsstaerke"
+      ],
+      "loesungsweg": [
+        "Φ = 6 · 4.000 lm = 24.000 lm",
+        "E = 24.000 / 12 = 2.000 lx",
+        "Richtwert Montage ca. 250–500 lx → ausreichend; für Prüfplätze (750–1.000 lx) nicht"
+      ],
+      "ergebnis": "E = 2.000 lx – rechnerisch ausreichend.",
+      "antworten": [
+        {
+          "label": "Beleuchtungsstärke",
+          "wert": 2000.0,
+          "einheit": "lx",
+          "toleranz": 10
+        }
+      ]
+    },
+    {
+      "id": "a8-09",
+      "typ": "wahr-falsch",
+      "titel": "Flächen und Grundrisse",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "flaechenarten",
+        "grundrissformen"
+      ],
+      "lernziel": "lz8-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aussagen aus Burggräf/Schuh Abschn. 8.3–8.4 zusammengestellt.",
+      "buchabschnitt": "8.3–8.4",
+      "aussagen": [
+        {
+          "aussage": "Hauptverkehrswege in der Halle sollten 3–4 m breit sein.",
+          "korrekt": true,
+          "begruendung": "Nebenwege sollten 2 m nicht deutlich unterschreiten."
+        },
+        {
+          "aussage": "Das Ideallayout berücksichtigt bereits alle Gebäudestützen und Fundamente.",
+          "korrekt": false,
+          "begruendung": "Erst das Reallayout bezieht die örtlichen Restriktionen ein."
+        },
+        {
+          "aussage": "Bei der U-Anordnung liegen Wareneingang und -ausgang auf derselben Gebäudeseite.",
+          "korrekt": true,
+          "begruendung": "Vorteil für die Verkehrsanbindung; gemeinsame Bereiche liegen in der Mitte."
+        },
+        {
+          "aussage": "Die Nettogrundrissfläche besteht aus Verkehrs-, technischen Funktions- und Nutzflächen.",
+          "korrekt": true,
+          "begruendung": "Zusammen mit der Konstruktionsfläche ergibt sie die Bruttogrundrissfläche."
+        },
+        {
+          "aussage": "Eine Kammanordnung erlaubt nur Erweiterungen der Hauptlinie.",
+          "korrekt": false,
+          "begruendung": "Kammzinken (Mikro-) und Hauptlinie (Makroerweiterung) lassen sich verlängern."
+        }
+      ]
+    },
+    {
+      "id": "a8-10",
+      "typ": "multiple-choice",
+      "titel": "Golden Zone",
+      "aufgabe": "Welche Wirkung hat das Golden-Zone-Prinzip im WZL-Montagebeispiel?",
+      "themen": [
+        "arbeitsumgebung",
+        "golden-zone"
+      ],
+      "lernziel": "lz8-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Frage aus Burggräf/Schuh Abschn. 8.5.2.1.",
+      "buchabschnitt": "8.5.2.1",
+      "optionen": [
+        "Es verkürzt die Taktzeit durch Automatisierung",
+        "Es spart rund 17 % der Montagezeit, weil Suchen, Transport und Warten entfallen",
+        "Es verbessert vor allem die Kommunikation zwischen den Werkern",
+        "Es senkt den Lärmpegel am Arbeitsplatz"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Alles Benötigte ist unmittelbar erreichbar; ein Nachteil kann weniger Kommunikation 'zwischendurch' sein."
+    }
+  ]
+}

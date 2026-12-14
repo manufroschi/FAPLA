@@ -1,0 +1,1477 @@
+{
+  "kapitel": 2,
+  "titel": "Standortplanung",
+  "quelle": "FAPLAN_T3_Kapitel2.pdf (Blug, WS 2026/27, Termin 3)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz2-1",
+      "text": "Standortwahl und Standortstrukturplanung unterscheiden"
+    },
+    {
+      "id": "lz2-2",
+      "text": "Motive für Standortentscheidungen und Formen der Wertschöpfungsverteilung kennen"
+    },
+    {
+      "id": "lz2-3",
+      "text": "Eine Make-or-Buy-Entscheidung strukturieren"
+    },
+    {
+      "id": "lz2-4",
+      "text": "Aus einer Anforderungsliste ein Standortanforderungsprofil ableiten"
+    },
+    {
+      "id": "lz2-5",
+      "text": "Globale, regionale und lokale Standortfaktoren kennen"
+    },
+    {
+      "id": "lz2-6",
+      "text": "Standorte über Vor-, Grob- und Feinauswahl bewerten, z. B. mit einer Nutzwertanalyse"
+    },
+    {
+      "id": "lz2-7",
+      "text": "Einen Standort für die Halle begründet auswählen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k2-001",
+      "frage": "Was umfasst Standortplanung?",
+      "antwort": "Die Vorwegnahme einer Entscheidung über Standorte, ihre Verteilung und Struktur. Sie gliedert sich in Standortwahl (Auswahl eines geografischen Standorts für eine Betriebsstätte) und Standortstrukturplanung (Standortverteilung optimieren, Strukturformen bestimmen, Stoßrichtungen für Veränderungen wählen).",
+      "typ": "begriff",
+      "themen": [
+        "standortplanung",
+        "standortwahl",
+        "standortstrukturplanung"
+      ],
+      "lernziel": "lz2-1",
+      "folie": 7,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-002",
+      "frage": "Warum muss sich ein Fabrikplaner mit der Standortentscheidung befassen, obwohl sie bei der Unternehmensführung liegt?",
+      "antwort": "Ihre Grundannahmen prägen die spätere Fabrik stark. Planer müssen einschätzen, wie sicher diese Annahmen sind – vor allem, wie sicher das künftige Produktspektrum ist.",
+      "typ": "konzept",
+      "themen": [
+        "standortplanung"
+      ],
+      "lernziel": "lz2-1",
+      "folie": 8,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-003",
+      "frage": "Was legt die Standortstrukturplanung fest?",
+      "antwort": "Strategische Ausrichtung des Wertschöpfungsnetzwerks, Rolle der einzelnen Standorte, Verteilung der Wertschöpfung auf Standorte und Partner, nötige Änderungen der Standortstruktur – eng abgestimmt mit der Suche nach neuen Standorten.",
+      "typ": "konzept",
+      "themen": [
+        "standortstrukturplanung"
+      ],
+      "lernziel": "lz2-1",
+      "folie": 29,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-004",
+      "frage": "Nenne Motive für einen Standort im Ausland.",
+      "antwort": "Kostenreduktion, Markterschließung, Technologieerschließung/Wissensgewinn, Umgehung von Wechselkursrisiken, Vergünstigungen/Subventionen, Marktnähe und Lieferzeiten, Nähe zu Wettbewerbern, Sicherung der Vorleistungsbasis, Kapazitätserweiterung.",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 12,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-005",
+      "frage": "In welche vier Gruppen lassen sich Standortmotive einteilen?",
+      "antwort": "Absatzmotive (Markt-/Kundennähe, Käuferakzeptanz, Zölle und Local-Content umgehen), Kosten- und Erfolgsmotive (Personal-, Material-, Transport-, Logistikkosten, Steuern, Subventionen), Beschaffungsmotive (Nähe zu Rohstoffen und immobilen Faktoren wie qualifiziertem Personal), Sonstige Motive (Lieferkettenrisiken senken, Natural Hedging, Technologieerschließung).",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 13,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-006",
+      "frage": "Was bedeutet 'Natural Hedging'?",
+      "antwort": "Vermeidung von Wechselkursrisiken, indem Kosten in derselben Währung anfallen wie die Erlöse (z. B. Produktion im Absatzland). Zählt zu den sonstigen Standortmotiven.",
+      "typ": "begriff",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-007",
+      "frage": "Warum ist Resilienz als Standortmotiv wichtiger geworden und welche Antworten gibt es?",
+      "antwort": "Seit Pandemie und Lieferengpässen ab 2020. Antworten: zweite Bezugsquelle, Nähe statt Ferne, Puffer, redundante Standorte – wieder Redundanz (kostet) vs. Komplementarität (verletzlich). (Ergänzung des Dozenten zum Buchmotiv 'Risiken in der Lieferkette senken'.)",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 16,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-008",
+      "frage": "Was unterscheidet die klassische Weltfabrik vom Produktionsnetzwerk?",
+      "antwort": "Weltfabrik: ein zentraler Standort mit allen Produktions- und Planungsfunktionen (heute noch oft im Mittelstand). Produktionsnetzwerk: dezentrale, abgestimmte Standorte, spezialisierte Komponenten- und Endfertigungen, länderübergreifende Verbundproduktion, viele wechselseitige Abhängigkeiten.",
+      "typ": "konzept",
+      "themen": [
+        "standortstrukturplanung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 18,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-009",
+      "frage": "Grenze Direkt- und Portfolioinvestition ab.",
+      "antwort": "Direktinvestition: grenzüberschreitend mit Kontrolle/Einfluss, langfristiges Interesse, ab 10 % der Anteile oder Stimmrechte, überträgt Kapital und Management. Portfolioinvestition: kurz- bis mittelfristig, Ziel Rendite und Risikostreuung, überträgt nur finanzielle Ressourcen.",
+      "typ": "begriff",
+      "themen": [
+        "direktinvestition"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 19,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-010",
+      "frage": "Was unterscheidet vertikale und horizontale Direktinvestitionen?",
+      "antwort": "Vertikal: Teile des Prozesses werden verlagert (Grund: unterschiedliche Faktorpreise/-ausstattung); sinnvoll bei teuren Zwischenbeständen oder hohem Abstimmungsaufwand. Horizontal: der ganze Prozess wird zusätzlich im Ausland aufgebaut (Grund: Markterschließung); sinnvoll bei Kundennähe, hohen Transportkosten, Zöllen, Handelsschranken.",
+      "typ": "konzept",
+      "themen": [
+        "direktinvestition"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-011",
+      "frage": "Was besagt die Theorie des monopolistischen Vorteils?",
+      "antwort": "Ausländische Unternehmen haben Nachteile (fehlendes Markt-/Kulturwissen, staatliche Eingriffe, Wechselkursrisiken, Entfernung/Sprache). Sie investieren dennoch, wenn sie das durch Vorteile ausgleichen: auf Gütermärkten (Marke, Qualität, Differenzierung), Faktormärkten (Patente, Verfahren, Kapitalzugang), Größenvorteile durch Integration, staatliche Interventionen.",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 21,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-012",
+      "frage": "Unterscheide horizontale und vertikale Integration.",
+      "antwort": "Horizontal: gleiche Stufe, größere Menge → Skaleneffekte, Marktmacht bis zur Preissetzung. Vertikal: vor- oder nachgelagerte Stufen übernehmen → vorteilhaft bei teuren Zwischenbeständen und aufwendiger Koordination zwischen Stufen.",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-013",
+      "frage": "Was ist oligopolistisches Parallelverhalten?",
+      "antwort": "Follow the Leader (Knickerbocker): Ein Unternehmen geht zuerst ins Ausland, gewinnt Umsatz, Skaleneffekte, Erfahrung – die Konkurrenz zieht nach. Cross Investment (Graham): Ein ausländischer Anbieter stört den Heimatmarkt, die heimischen Wettbewerber investieren im Heimatland des Eindringlings.",
+      "typ": "konzept",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 23,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-014",
+      "frage": "Was versteht man unter Offshoring, Offshore Outsourcing und Offshore Insourcing?",
+      "antwort": "Offshoring: Verlagerung von Tätigkeiten in ein anderes Land. Offshore Outsourcing: Beschaffung bei ausländischen Lieferanten. Offshore Insourcing: Verlagerung an einen eigenen Standort im Ausland. Erklärungsmodell 'Tradable Tasks': Produktion als Bündel verlagerbarer Tätigkeiten.",
+      "typ": "begriff",
+      "themen": [
+        "offshoring"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 24,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-015",
+      "frage": "Partial vs. Full Offshoring – wovon hängt es ab (Harms et al.)?",
+      "antwort": "Partial: einzelne Schritte ins Ausland; Full: gesamte Produktion. Abhängig von Prozess(reihenfolge), Offshoring- und Transportkosten. Modularisierung macht Full Offshoring attraktiver.",
+      "typ": "konzept",
+      "themen": [
+        "offshoring"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 25,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-016",
+      "frage": "Welche drei Dimensionen der Wertschöpfung gibt es?",
+      "antwort": "Leistungstiefe (vertikal: wie viele Wertschöpfungsstufen selbst, Fertigungstiefe), Leistungsbreite (horizontal: Spektrum an Produkten, Programmbreite), Leistungsintensität (Menge, Stückzahl). Zusammen ergeben sie die Betriebsgröße.",
+      "typ": "begriff",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 30,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-017",
+      "frage": "Welche drei Formen der Wertschöpfungsverteilung gibt es?",
+      "antwort": "Mengenteilung (Standorte unterscheiden sich in der Menge/Leistungsintensität), Artenteilung (im Programm/Leistungsbreite, z. B. Renner- und Exotenwerk), Prozessteilung (in den Wertschöpfungsstufen/Leistungstiefe, z. B. Komponentenwerk → Endproduktwerk).",
+      "typ": "begriff",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 31,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-018",
+      "frage": "Vor- und Nachteile der Mengenteilung?",
+      "antwort": "Gleiches Programm und gleiche Stufen, nur andere Mengen (z. B. zwei Werke für verschiedene Märkte). Vorteil: Ausfallsicherheit, Marktnähe. Nachteil: weniger Skaleneffekte.",
+      "typ": "analyse",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-019",
+      "frage": "Vor- und Nachteile der Artenteilung?",
+      "antwort": "Standorte unterscheiden sich im Programm (Rennerwerk für Standard, Exotenwerk für Sonderprodukte). Vorteil: Spezialisierung, passende Prozesse je Werk. Nachteil: Abhängigkeit, wenn ein Werk ausfällt.",
+      "typ": "analyse",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-020",
+      "frage": "Vor- und Nachteile der Prozessteilung?",
+      "antwort": "Standorte übernehmen verschiedene Wertschöpfungsstufen. Vorteil: jede Stufe am besten Ort. Nachteil: Transporte, Abstimmung, Bestände zwischen den Stufen.",
+      "typ": "analyse",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 34,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-021",
+      "frage": "Komplementäre vs. redundante Verteilung?",
+      "antwort": "Komplementär: Leistungsumfänge unterscheiden sich vollständig (Vor- und Endmontage) – effizient, aber verletzlich. Redundant: überschneiden sich zumindest teilweise (USA- und Europawerk mit ähnlichen Produkten) – robust, aber teurer.",
+      "typ": "konzept",
+      "themen": [
+        "wertschoepfungsverteilung",
+        "zielkonflikte"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-022",
+      "frage": "In welchen Schritten wird eine Verteilung der Wertschöpfung bewertet?",
+      "antwort": "1 Strategie und Motive, 2 Teilbarkeit der Prozesskette prüfen, 3 Strukturkonzepte bilden, 4 Standort-Grobauswahl als Datenbasis, 5 qualitativ (Argumentenbilanz, NWA) und quantitativ (Investitionsrechnung, Szenarien, Sensitivität) bewerten, 6 Änderungsstrategie ableiten. Ein nicht teilbarer Prozess kann nur als Ganzes verlagert werden.",
+      "typ": "konzept",
+      "themen": [
+        "standortstrukturplanung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 37,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-023",
+      "frage": "Welches Spektrum liegt zwischen Make und Buy?",
+      "antwort": "Make (Hierarchie, Koordination durch Anweisung): Funktionalorganisation, Profit Center. Hybrid (Netzwerk, 'relational contracting'): Joint Venture, Lizenz/Franchising, langfristiger Liefervertrag. Buy (Markt, Koordination durch Preise, 'spot contracting'): Kaufvertrag, Tausch. Internalisierung nach links, Externalisierung nach rechts.",
+      "typ": "konzept",
+      "themen": [
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 38,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-024",
+      "frage": "Wie läuft eine Make-or-Buy-Entscheidung ab?",
+      "antwort": "1 Strategische Bewertung: Eigenleistung strategisch zwingend? ja → Make (z. B. Kernkompetenzanalyse, Strategieportfolio nach Picot). 2 Wirtschaftliche Bewertung: Eigenleistung wirtschaftlich zwingend? (Selbstkosten und abbaubare Fixkosten vs. Fremdbezug, z. B. Nutzschwellenanalyse) → Make oder Buy. 3 Kooperative Aspekte: Voraussetzungen für Kooperation? → Kooperation oder Buy.",
+      "typ": "konzept",
+      "themen": [
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 40,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-025",
+      "frage": "Was ist die Nutzschwelle (Break-even) bei Make-or-Buy?",
+      "antwort": "Die Menge, bei der Fremdbezugskosten und Eigenfertigungskosten (Fixkosten + variable Kosten) gleich sind: p_F · x = K_fix + k_v · x → x* = K_fix / (p_F − k_v). Unterhalb: Buy, oberhalb: Make.",
+      "typ": "rechnung",
+      "themen": [
+        "nutzschwellenanalyse",
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 41,
+      "formeln": [
+        "nutzschwelle"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-026",
+      "frage": "Welche Varianten der Nutzschwellenanalyse gibt es?",
+      "antwort": "Bei unbekannter Bedarfshöhe: kritische Menge; bei unbekannter Bedarfsdauer: kritische Dauer. Ergebnis: Break-even-Punkte mit Intervallen je Alternative. Erweiterbar um Rabatte beim Fremdbezug und sprungfixe Kosten (z. B. zusätzliche Facharbeiter).",
+      "typ": "konzept",
+      "themen": [
+        "nutzschwellenanalyse"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 42,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-027",
+      "frage": "Welche Kriterien bestimmen die optimale Betriebsgröße?",
+      "antwort": "Transaktionskosten (niedrig → kleinere Betriebe, Fremdbezug günstig), Handelbarkeit von Zwischenprodukten (gut → kleinere Betriebe), Skaleneffekte (groß → größere Betriebe), Führbarkeit der Aktivitäten (viele Geschäftsfelder → schwer zu koordinieren, gegen Größe).",
+      "typ": "konzept",
+      "themen": [
+        "standortplanung"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 45,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-028",
+      "frage": "Wie läuft die Standortwahl ab?",
+      "antwort": "Standortanforderungsprofil (Soll: Fest-, Mindest-, Wunschforderungen) und Standortprofil (Ist: Standortfaktoren global, regional, lokal) → Grobauswahl (K.-o.-Prüfung) → Feinauswahl (z. B. Nutzwertanalyse) → Rangfolge. Erst wenn Anforderungen und Standorte vollständig beschrieben sind, ist eine fundierte Auswahl möglich.",
+      "typ": "konzept",
+      "themen": [
+        "standortwahl"
+      ],
+      "lernziel": "lz2-4",
+      "folie": 49,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-029",
+      "frage": "Was ist das Standortanforderungsprofil?",
+      "antwort": "Das Soll-Profil mit allen relevanten und gewünschten Standortmerkmalen, abgeleitet aus den Unternehmenszielen (strategisch, taktisch, operativ). Neutrale Standortfaktoren werden zu unternehmensspezifischen Kriterien; jedem Kriterium wird ein Wert als Fest-, Mindest- oder Wunschforderung zugeordnet.",
+      "typ": "begriff",
+      "themen": [
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-4",
+      "folie": 50,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-030",
+      "frage": "Erkläre Fest-, Mindest-, Wunschforderung und Sonderkriterium bei der Standortwahl.",
+      "antwort": "Festforderung (K.-o.): muss erfüllt sein, sonst scheidet der Standort aus. Mindestforderung: verbindlich bis/ab Schwellenwert, darunter K.-o. Wunschforderung: nicht zwingend, entscheidet, wenn Fest- und Mindestforderungen gleich gut erfüllt sind. Sonderkriterium: nicht direkt aus Standortfaktoren ableitbar, als Fest- oder Mindestforderung (z. B. Fördermittel an das Gelände gebunden).",
+      "typ": "begriff",
+      "themen": [
+        "forderungsarten",
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-4",
+      "folie": 51,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-031",
+      "frage": "Was ist das Standortprofil?",
+      "antwort": "Das Ist-Profil: beschreibt einen konkreten Standort über Standortfaktoren, qualitativ oder quantitativ, auf drei Ebenen (global, regional, lokal). Die Beschreibung ist neutral – gewertet wird erst beim Abgleich mit dem Anforderungsprofil.",
+      "typ": "begriff",
+      "themen": [
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 53,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-032",
+      "frage": "Welche drei Ebenen der Standortwahl gibt es?",
+      "antwort": "Global: Staat oder Wirtschaftsraum – Politik, Recht, Steuern, Industrialisierung. Regional: Wirtschaftsraum – Verkehr, Arbeitskräfte, Energie. Lokal: Gelände und Umfeld. Für die Halle sind global und regional gesetzt, die Entscheidung fällt lokal.",
+      "typ": "begriff",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 54,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-033",
+      "frage": "Nenne globale Standortfaktoren.",
+      "antwort": "Außen- und Wirtschaftspolitik, politisches System (Stabilität, Berechenbarkeit), Finanz- und Steuerpolitik (Kapitalverkehr, Gewinntransfer, Steuerlast, Förderprogramme), Gesetze (Handels-, Arbeits-, Umwelt-, Bau-, Steuerrecht, Zölle), Industrialisierung (vorhandene Industrie, Technologie, Arbeitsmarkt, Wirtschaftskraft).",
+      "typ": "konzept",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 55,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-034",
+      "frage": "Nenne regionale Standortfaktoren.",
+      "antwort": "Verkehrsanbindung (Land, Wasser, Luft; Nähe zu Lieferanten/Abnehmern), Arbeitskräfte (Verfügbarkeit, Qualifikation, Kosten, Pendler), Infrastruktur (soziale Einrichtungen, Dienstleister, Labore, Wissenschaft), Energieversorgung (Leistung, Spannung, Preis, Zuverlässigkeit), Klima, Behörden und Verwaltung (Vorschriften, Abgaben, Flächennutzungs-/Bebauungsplan, Förderung).",
+      "typ": "konzept",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 56,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-035",
+      "frage": "Nenne lokale Standortfaktoren.",
+      "antwort": "Gelände (Größe, Form, Boden, Preis, Erschließung, Altlasten), Verkehrsanbindung (Straße, Bahn, Luft, Hafen), Wasserversorgung, Entsorgung (Abfall, Abwasser, Abgase), ökologische Aspekte (Natur-, Landschafts-, Gewässerschutz), Nachbarbetriebe.",
+      "typ": "konzept",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 58,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-036",
+      "frage": "Unterscheide Flächennutzungsplan und Bebauungsplan.",
+      "antwort": "Flächennutzungsplan: vorbereitender Plan der Gemeinde, zeigt beabsichtigte Nutzung (Industrie, Verkehr, Wohnen), enthält Auflagen. Bebauungsplan: rechtskräftig, von der Kommune beschlossen, konkrete Vorgaben zu Art und Maß der Nutzung, Bauweise, Mindestabständen.",
+      "typ": "begriff",
+      "themen": [
+        "standortwahl"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 57,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-037",
+      "frage": "Worauf achtet man beim Gelände im Detail?",
+      "antwort": "Größe und Form (rechteckig = optimale Flächennutzung), Ebene (vermeidet Erdarbeiten, leichtes Gefälle für Regenabfluss), Tragfähigkeit (Sumpf-/Moorböden → hohe Gründungskosten), Erschließung (teurer, spart aber Aufwand), Altlasten (teure Sanierung bei industrieller Vornutzung).",
+      "typ": "konzept",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 59,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-038",
+      "frage": "Welche positiven und negativen Effekte haben Nachbarbetriebe?",
+      "antwort": "Positiv: gemeinsam genutzte Anlagen (Kläranlage, Heizkraftwerk), Agglomerationsvorteile (Zulieferer, Dienstleister vor Ort). Negativ: Lärm, Rauch, Geruch, Gefährdungspotenzial (z. B. explosionsgefährdete Anlagen).",
+      "typ": "konzept",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 60,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-039",
+      "frage": "Woher kommen Informationen für das Standortprofil?",
+      "antwort": "Laut Buch u. a.: IHK, Wirtschaftsförderung, statistische Ämter, Arbeitsämter, Flurkarten, Stadtpläne, Bauvorschriften, Hochschulen, Beratungen, Banken. Für die Halle: Lageplan/Liegenschaftsverwaltung, Bebauungsplan, Bodengutachten, Medien- und Leitungspläne, Begehung.",
+      "typ": "konzept",
+      "themen": [
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-040",
+      "frage": "Beschreibe Vor-, Grob- und Feinauswahl.",
+      "antwort": "Vorauswahl: breite Übersicht, Long-List → 10–20 Regionen. Grobauswahl: Fest- und Mindestforderungen prüfen → Short-List 4–6. Feinauswahl: qualitativ und quantitativ bewerten → Rangfolge. Detaillierung steigt, Zahl der Alternativen sinkt.",
+      "typ": "konzept",
+      "themen": [
+        "standortwahl"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 63,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-041",
+      "frage": "Wie funktioniert die K.-o.-Prüfung der Grobauswahl?",
+      "antwort": "Jeder Standort der Long-List wird geprüft: alle Festforderungen erfüllt? alle Schwellenwerte erfüllt? Beides ja → Short-List, sonst ungeeignet. Fällt ein Standort auf einer höheren Ebene durch, entfällt die Prüfung der unteren Ebenen.",
+      "typ": "konzept",
+      "themen": [
+        "standortwahl",
+        "grob-feinauswahl"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 64,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-042",
+      "frage": "Welche Verfahren kommen für die Feinauswahl in Frage?",
+      "antwort": "Multikriterielle Verfahren (viele Kriterien/Ziele: Nutzwertanalyse, Sensitivitätstest) oder Verfahren mit einem Ziel (Kosten-Nutzen-Analyse, Transportkostenoptimierung). Sie unterscheiden sich in Genauigkeit, Horizont, Aussagekraft; genauer = aufwendiger, daher so genau wie nötig.",
+      "typ": "konzept",
+      "themen": [
+        "standortwahl",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 66,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-043",
+      "frage": "Welche drei Größen braucht die Nutzwertanalyse und wie wird der Nutzwert berechnet?",
+      "antwort": "Kriterien (aus dem Anforderungsprofil, eindeutig, vollständig, überschneidungsfrei), Gewichtung (relative Bedeutung, besser per paarweisem Vergleich), Erfüllungsgrad (meist Skala 1–10, Wertebereiche festlegen). Nutzwert = Σ (Gewicht × Erfüllungsgrad).",
+      "typ": "rechnung",
+      "themen": [
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 67,
+      "formeln": [
+        "nutzwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-044",
+      "frage": "Wie funktioniert die Gewichtung per paarweisem Vergleich?",
+      "antwort": "Jedes Kriterium (Zeile) wird mit jedem anderen (Spalte) verglichen: 2 = wichtiger, 1 = gleich wichtig, 0 = weniger wichtig. Zeilensumme / Gesamtsumme aller Punkte = Gewicht. Bei 5 Kriterien ist die Summe aller Punkte 20.",
+      "typ": "rechnung",
+      "themen": [
+        "nutzwertanalyse",
+        "paarweiser-vergleich"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 68,
+      "formeln": [
+        "nutzwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-045",
+      "frage": "Welche typischen Fehler gibt es bei der Nutzwertanalyse und wie begegnet man ihnen?",
+      "antwort": "Abhängige Kriterien → Überbewertung eines Aspekts; einseitige, subjektive Einschätzung verfälscht. Gegenmittel: Wertebereiche je Kriterium vorher festlegen, mehrere Personen bewerten, Sensitivität prüfen.",
+      "typ": "analyse",
+      "themen": [
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 69,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-046",
+      "frage": "Warum gehört zu jeder Nutzwertanalyse eine Sensitivitätsanalyse?",
+      "antwort": "Weil die Rangfolge an der Gewichtung hängen kann: Im Folienbeispiel kippt der Vorsprung von A auf B, wenn K1 von 0,40 auf 0,30 und K4 von 0,30 auf 0,40 verschoben wird. Gewichte begründen, dokumentieren und kritische Gewichte im Team diskutieren.",
+      "typ": "analyse",
+      "themen": [
+        "nutzwertanalyse",
+        "sensitivitaetsanalyse"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-047",
+      "frage": "Welche Szenarien der Verlagerung von Wertschöpfung gibt es?",
+      "antwort": "Verlagerung nach dem Produktionsstart (Prozesskette stabil, Know-how am Mutterstandort; aber doppelte Schulung, Überbrückungsbestände, Freigaben wiederholen), Verlagerung vor dem Produktionsstart (Parallelproduktion sichert Risiken ab; hoher Abstimmungsaufwand, hohe Kompetenz nötig), standortübergreifende Abwicklung (keine Übergabe/Redundanz; aber Distanz, Sprache, Zeitzonen).",
+      "typ": "konzept",
+      "themen": [
+        "offshoring"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 72,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-048",
+      "frage": "Welche drei Gruppen von Bewertungsmethoden gibt es?",
+      "antwort": "Qualitativ (subjektiv bewertbare, multikriterielle Faktoren: Portfolios, SWOT, Argumentenbilanz, Checklisten, Scoring, Nutzwertanalyse, AHP, Profilmethode), Quantitativ (objektiv messbar, meist eine ökonomische Zielgröße: Investitionsrechnung, Nutzschwellenanalyse, Entscheidungsbaum, Operations Research, Spieltheorie), Kombiniert (Kosten-Nutzen-Portfolio, szenariobasierte Wirtschaftlichkeit).",
+      "typ": "begriff",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 74,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-049",
+      "frage": "Was zeigt das Standort-Portfolio nach Lüder?",
+      "antwort": "Achsen: Standortattraktivität (gering → hoch) und Erfolgspotenzial der Produkte. Normstrategien: Verlagerung an attraktivere Standorte, Standort ausbauen/Verlagerung hierher, Teilverlagerung, Standort schrumpfen/Stilllegung. Positionierung ist subjektiv, daher Bewertung transparent machen; Einsatz früh in der Strukturplanung.",
+      "typ": "konzept",
+      "themen": [
+        "standortstrukturplanung",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 75,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-050",
+      "frage": "Was zeigen das Strategieportfolio nach Picot und das Standortstrukturportfolio nach Kontny?",
+      "antwort": "Picot: auf Basis der Transaktionskosten; Achsen Spezifität/strategische Bedeutung/Unsicherheit und Barrieren für die Auslagerung (Know-how, Kapital) → Eigenerstellung ausbauen, halten oder abbauen. Kontny: Strukturattraktivität (per NWA) und Strukturposition (Logistik, Prozessbeherrschung), vier Zonen von 'kein' bis 'hohes Erfolgspotenzial'; für Planung und Controlling der Standortstruktur.",
+      "typ": "konzept",
+      "themen": [
+        "bewertungsmethoden",
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 76,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-051",
+      "frage": "Was zeigt das Kernkompetenz-Portfolio?",
+      "antwort": "Achsen Kompetenzstärke (niedrig → hoch) und Marktattraktivität; verbindet interne Ressourcensicht mit externer Marktsicht. Normstrategien: Entwickeln, Nutzen, Outsourcen, Übertragen. Kompetenzen über Produkt- und Prozessanalyse, ergänzt durch Benchmarking, Workshops, Interviews.",
+      "typ": "konzept",
+      "themen": [
+        "kernkompetenz-portfolio",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 77,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-052",
+      "frage": "Welche vier Strategien liefert die SWOT-Analyse?",
+      "antwort": "SO: Stärken nutzen, um Chancen zu ergreifen. ST: Stärken nutzen, um Risiken abzuwehren. WO: Schwächen abbauen, um Chancen zu nutzen. WT: Schwächen verringern, Risiken meiden. Ablauf nach Bienert: Erfolgsfaktoren identifizieren, Daten erheben, Vergleichsobjekte festlegen, Profil erstellen, analysieren.",
+      "typ": "konzept",
+      "themen": [
+        "swot-analyse",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 78,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-053",
+      "frage": "Wie funktioniert die Argumentenbilanz und was sind ihre Stärken und Schwächen?",
+      "antwort": "Vor- und Nachteile werden gegenübergestellt, nicht-monetäre Kriterien systematisch aufgelistet, Entscheider wägen ab. + klare Struktur, geringer Aufwand, mehr Transparenz. − keine Gewichtung, je Alternative evtl. andere Argumente. Am besten ergänzend zur NWA.",
+      "typ": "konzept",
+      "themen": [
+        "argumentenbilanz",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 79,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-054",
+      "frage": "Was ist der Analytische Hierarchieprozess (AHP)?",
+      "antwort": "Variante der Nutzwertanalyse mit Zielhierarchie und Paarvergleichen; prüft die Konsistenz der Urteile, ist aber aufwendig.",
+      "typ": "begriff",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 80,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-055",
+      "frage": "Wie funktioniert die Profilmethode?",
+      "antwort": "Alternativen werden mit einem Idealprofil verglichen, z. B. auf einer 7-Punkte-Skala; Maß ist die euklidische Distanz zum Ideal – je kleiner, desto besser.",
+      "typ": "rechnung",
+      "themen": [
+        "profilmethode",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 80,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-056",
+      "frage": "Nenne quantitative Bewertungsverfahren der Standortplanung.",
+      "antwort": "Statistische Erfolgsfaktoren (Korrelation, braucht viele Daten), multivariate Analysen (Cluster, Faktoren, Regression), Investitionsrechnung (dynamische wie Kapitalwert am besten), Nutzschwellenanalyse, Simultanplanung (lineare Programmierung), Operations Research (Transport-/Zuordnungsoptimierung), Spieltheorie (Reaktionen der Konkurrenz).",
+      "typ": "konzept",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 82,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-057",
+      "frage": "Wie wird mit einem Entscheidungsbaum entschieden?",
+      "antwort": "Für jede Alternative wird der Erwartungswert aus den Ergebnissen der Umweltzustände und ihren Wahrscheinlichkeiten berechnet; gewählt wird der höchste Erwartungswert. Folienbeispiel: groß bauen 10,0 Mio. € vs. klein bauen 7 + 0,6 · 4,5 = 9,7 Mio. €; Schwelle bei p = 2/3.",
+      "typ": "rechnung",
+      "themen": [
+        "entscheidungsbaum",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 83,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-058",
+      "frage": "Was sind kombinierte Bewertungsverfahren?",
+      "antwort": "Kosten-Nutzen-Portfolio (Nutzwert über einer wirtschaftlichen Größe, z. B. Abele; Kreisgröße = Kapitalwert) und szenariobasierte Wirtschaftlichkeit (Aufwände/Erträge über Perioden, qualitative Kriterien auf Kosten/Erträge projiziert, Sensitivität, Worst/Best Case – robust, aber aufwendig).",
+      "typ": "konzept",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 84,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-059",
+      "frage": "Was sagt der Grundsatz 'so genau wie nötig, nicht so genau wie möglich' bei der Methodenwahl?",
+      "antwort": "Genauere Verfahren sind aufwendiger; die Methode muss nur so genau sein, wie die Entscheidung es erfordert.",
+      "typ": "analyse",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-7",
+      "folie": 85,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k2-060",
+      "frage": "Welche Anforderungen sind standortrelevant? Beispiel 'Messraum schwingungsarm'.",
+      "antwort": "Nur Anforderungen, die vom Standort abhängen, gehen ins Standortanforderungsprofil. 'Messraum schwingungsarm' betrifft das Layout, nicht den Standort. 'Kran über der Versuchsfläche' ist indirekt relevant (Mindest: zulässige Hallenhöhe), 'Anlieferung großer Anlagen' direkt (Zufahrt für __ t, Tor __ m).",
+      "typ": "analyse",
+      "themen": [
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-4",
+      "folie": 52,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a2-01",
+      "typ": "rechnung",
+      "titel": "Nutzschwelle Make or Buy (Folienbeispiel)",
+      "aufgabe": "Fremdbezug kostet 30 € je Stück. Eigenfertigung: 30.000 € Fixkosten plus 15 € je Stück. Bei welcher Menge liegt die Nutzschwelle, und was ist darunter bzw. darüber vorteilhaft?",
+      "themen": [
+        "nutzschwellenanalyse",
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 41,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "nutzschwelle"
+      ],
+      "gesucht": "Nutzschwelle x*",
+      "loesungsweg": [
+        "30 · x = 30.000 + 15 · x",
+        "15 · x = 30.000",
+        "x* = 2.000 Stück",
+        "Unter 2.000 Stück: Buy, darüber: Make"
+      ],
+      "ergebnis": "x* = 2.000 Stück; darunter Buy, darüber Make",
+      "antworten": [
+        {
+          "label": "Nutzschwelle",
+          "wert": 2000,
+          "einheit": "Stück",
+          "toleranz": 20.0
+        }
+      ]
+    },
+    {
+      "id": "a2-02",
+      "typ": "rechnung",
+      "titel": "Übung: Nutzschwelle für Versuchstage",
+      "aufgabe": "Eigene Anlage oder Versuche beim Partner einkaufen? Beim Partner kostet ein Versuchstag 120 €. Die eigene Anlage kostet 40.000 € pro Jahr fix plus 40 € je Versuchstag. Ab wie vielen Versuchstagen pro Jahr lohnt die eigene Anlage?",
+      "themen": [
+        "nutzschwellenanalyse",
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 43,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt nur die Aufgabe; der Lösungsweg ist nach dem Schema von Folie 41 selbst gerechnet.",
+      "formeln": [
+        "nutzschwelle"
+      ],
+      "loesungsweg": [
+        "120 · x = 40.000 + 40 · x",
+        "80 · x = 40.000",
+        "x* = 500 Versuchstage pro Jahr"
+      ],
+      "ergebnis": "Ab 500 Versuchstagen pro Jahr lohnt die eigene Anlage (Make); darunter Versuche beim Partner einkaufen.",
+      "antworten": [
+        {
+          "label": "Nutzschwelle",
+          "wert": 500,
+          "einheit": "Versuchstage/Jahr",
+          "toleranz": 5.0
+        }
+      ]
+    },
+    {
+      "id": "a2-03",
+      "typ": "rechnung",
+      "titel": "Gewichtung per paarweisem Vergleich (Folienbeispiel)",
+      "aufgabe": "Fünf Kriterien wurden paarweise verglichen (2 = Zeile wichtiger, 1 = gleich, 0 = weniger wichtig). Zeilensummen: K1 Fläche und Erweiterbarkeit 8, K2 Zufahrt für Schwerlast 1, K3 Nähe zu Laboren und Werkstatt 3, K4 Medienanschluss 6, K5 Baugrund und Erschließung 2. Bestimme die Gewichte.",
+      "themen": [
+        "nutzwertanalyse",
+        "paarweiser-vergleich"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 68,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "nutzwert"
+      ],
+      "loesungsweg": [
+        "Summe aller Punkte bei 5 Kriterien: 5 · 4 = 20 (Kontrolle: 8+1+3+6+2 = 20)",
+        "g1 = 8/20 = 0,40",
+        "g2 = 1/20 = 0,05",
+        "g3 = 3/20 = 0,15",
+        "g4 = 6/20 = 0,30",
+        "g5 = 2/20 = 0,10"
+      ],
+      "ergebnis": "0,40 · 0,05 · 0,15 · 0,30 · 0,10",
+      "antworten": [
+        {
+          "label": "g1",
+          "wert": 0.4,
+          "einheit": "",
+          "toleranz": 0.005
+        },
+        {
+          "label": "g2",
+          "wert": 0.05,
+          "einheit": "",
+          "toleranz": 0.005
+        },
+        {
+          "label": "g3",
+          "wert": 0.15,
+          "einheit": "",
+          "toleranz": 0.005
+        },
+        {
+          "label": "g4",
+          "wert": 0.3,
+          "einheit": "",
+          "toleranz": 0.005
+        },
+        {
+          "label": "g5",
+          "wert": 0.1,
+          "einheit": "",
+          "toleranz": 0.005
+        }
+      ]
+    },
+    {
+      "id": "a2-04",
+      "typ": "rechnung",
+      "titel": "Nutzwertanalyse für drei Flächen (Folienbeispiel)",
+      "aufgabe": "Gewichte K1–K5: 0,40 · 0,05 · 0,15 · 0,30 · 0,10. Erfüllungsgrade: Fläche A 8 · 6 · 9 · 5 · 7; Fläche B 6 · 9 · 5 · 8 · 6; Fläche C 9 · 7 · 3 · 4 · 4. Berechne die Nutzwerte und die Rangfolge.",
+      "themen": [
+        "nutzwertanalyse",
+        "standortwahl"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 70,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "nutzwert"
+      ],
+      "loesungsweg": [
+        "A: 3,20 + 0,30 + 1,35 + 1,50 + 0,70 = 7,05",
+        "B: 2,40 + 0,45 + 0,75 + 2,40 + 0,60 = 6,60",
+        "C: 3,60 + 0,35 + 0,45 + 1,20 + 0,40 = 6,00"
+      ],
+      "ergebnis": "A 7,05 > B 6,60 > C 6,00 → Fläche A",
+      "antworten": [
+        {
+          "label": "Nutzwert A",
+          "wert": 7.05,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Nutzwert B",
+          "wert": 6.6000000000000005,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Nutzwert C",
+          "wert": 6.0,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a2-05",
+      "typ": "rechnung",
+      "titel": "Sensitivität der Nutzwertanalyse (Folienbeispiel)",
+      "aufgabe": "Im vorherigen Beispiel wird das Gewicht von K1 von 0,40 auf 0,30 gesenkt und das von K4 von 0,30 auf 0,40 erhöht. Wie lauten die neuen Nutzwerte von A und B, und was folgt daraus?",
+      "themen": [
+        "nutzwertanalyse",
+        "sensitivitaetsanalyse"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 71,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "nutzwert"
+      ],
+      "loesungsweg": [
+        "A: 0,30·8 + 0,05·6 + 0,15·9 + 0,40·5 + 0,10·7 = 6,75",
+        "B: 0,30·6 + 0,05·9 + 0,15·5 + 0,40·8 + 0,10·6 = 6,80",
+        "Jetzt liegt B vorn: Der Vorsprung von A hängt an der Gewichtung."
+      ],
+      "ergebnis": "A 6,75, B 6,80 → Rangfolge kippt; Gewichte begründen, dokumentieren, im Team diskutieren",
+      "antworten": [
+        {
+          "label": "Nutzwert A",
+          "wert": 6.75,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Nutzwert B",
+          "wert": 6.8,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a2-06",
+      "typ": "rechnung",
+      "titel": "Profilmethode (Folienbeispiel)",
+      "aufgabe": "Idealprofil (Skala 1–7): Erweiterungsmöglichkeit 7, Zufahrt 5, Nähe zu Laboren 6, Medien 6. Fläche A: 6 · 4 · 7 · 4. Fläche B: 4 · 7 · 3 · 6. Berechne die euklidische Distanz zum Ideal.",
+      "themen": [
+        "profilmethode",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 81,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "loesungsweg": [
+        "A: √((7−6)² + (5−4)² + (6−7)² + (6−4)²) = √(1+1+1+4) = √7 ≈ 2,6",
+        "B: √((7−4)² + (5−7)² + (6−3)² + (6−6)²) = √(9+4+9+0) = √22 ≈ 4,7",
+        "Kleinere Distanz ist besser → A"
+      ],
+      "ergebnis": "A ≈ 2,6; B ≈ 4,7 → Fläche A liegt näher am Ideal",
+      "antworten": [
+        {
+          "label": "Distanz A",
+          "wert": 2.65,
+          "einheit": "",
+          "toleranz": 0.05
+        },
+        {
+          "label": "Distanz B",
+          "wert": 4.69,
+          "einheit": "",
+          "toleranz": 0.05
+        }
+      ],
+      "formeln": []
+    },
+    {
+      "id": "a2-07",
+      "typ": "rechnung",
+      "titel": "Entscheidungsbaum Hallengröße (Folienbeispiel)",
+      "aufgabe": "Groß bauen bringt sicher 10,0 Mio. €. Klein bauen bringt 7,0 Mio. €; kommen weitere Maschinen (p = 0,6), wird erweitert und es kommen 4,5 Mio. € hinzu, sonst (p = 0,4) nichts. Berechne den Erwartungswert von 'klein bauen' und die Schwellenwahrscheinlichkeit.",
+      "themen": [
+        "entscheidungsbaum",
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 83,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "loesungsweg": [
+        "EW(klein) = 7,0 + 0,6 · 4,5 = 9,7 Mio. €",
+        "9,7 < 10,0 → groß bauen",
+        "Schwelle: 7 + p · 4,5 = 10 → p = 3/4,5 = 2/3"
+      ],
+      "ergebnis": "EW klein = 9,7 Mio. € < 10,0 Mio. € → groß bauen; ab p > 2/3 wäre klein bauen besser",
+      "antworten": [
+        {
+          "label": "EW klein bauen",
+          "wert": 9.7,
+          "einheit": "Mio. €",
+          "toleranz": 0.05
+        },
+        {
+          "label": "Schwelle p",
+          "wert": 0.667,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ],
+      "formeln": []
+    },
+    {
+      "id": "a2-08",
+      "typ": "zuordnung",
+      "titel": "Grobauswahl: K.-o.-Prüfung (Folienbeispiel)",
+      "aufgabe": "Vier Flächen werden geprüft. Fläche D: Bebauungsplan erlaubt keine Halle. Flächen A–C erfüllen Festforderung, Mindestgrundfläche und Schwerlastzufahrt. Ordne jeder Fläche das Ergebnis zu.",
+      "themen": [
+        "grob-feinauswahl",
+        "standortwahl"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 65,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Fläche A",
+          "rechts": "Short-List"
+        },
+        {
+          "links": "Fläche B",
+          "rechts": "Short-List"
+        },
+        {
+          "links": "Fläche C",
+          "rechts": "Short-List"
+        },
+        {
+          "links": "Fläche D",
+          "rechts": "ungeeignet – weitere Prüfungen entfallen"
+        }
+      ]
+    },
+    {
+      "id": "a2-09",
+      "typ": "zuordnung",
+      "titel": "Standortfaktoren nach Ebene",
+      "aufgabe": "Ordne die Standortfaktoren der richtigen Ebene zu.",
+      "themen": [
+        "standortfaktoren"
+      ],
+      "lernziel": "lz2-5",
+      "folie": 54,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Mehrfachzuordnung: rechte Seite wiederholt sich (global/regional/lokal).",
+      "paare": [
+        {
+          "links": "Politisches System, Stabilität",
+          "rechts": "global"
+        },
+        {
+          "links": "Steuerlast, Förderprogramme des Staates",
+          "rechts": "global"
+        },
+        {
+          "links": "Verfügbarkeit qualifizierter Arbeitskräfte",
+          "rechts": "regional"
+        },
+        {
+          "links": "Flächennutzungs- und Bebauungsplan",
+          "rechts": "regional"
+        },
+        {
+          "links": "Bodenbeschaffenheit und Altlasten",
+          "rechts": "lokal"
+        },
+        {
+          "links": "Nachbarbetriebe und Agglomerationsvorteile",
+          "rechts": "lokal"
+        }
+      ]
+    },
+    {
+      "id": "a2-10",
+      "typ": "zuordnung",
+      "titel": "Formen der Wertschöpfungsverteilung",
+      "aufgabe": "Ordne jeder Verteilungsform das passende Beispiel und die Dimension zu.",
+      "themen": [
+        "wertschoepfungsverteilung"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 31,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Mengenteilung",
+          "rechts": "Zwei Werke fertigen dasselbe Produkt für verschiedene Märkte (Leistungsintensität)"
+        },
+        {
+          "links": "Artenteilung",
+          "rechts": "Rennerwerk für Standardprodukte, Exotenwerk für Sonderprodukte (Leistungsbreite)"
+        },
+        {
+          "links": "Prozessteilung",
+          "rechts": "Komponentenwerk liefert an Endproduktwerk (Leistungstiefe)"
+        }
+      ]
+    },
+    {
+      "id": "a2-11",
+      "typ": "zuordnung",
+      "titel": "Motivgruppen",
+      "aufgabe": "Ordne die Motive der richtigen Motivgruppe zu.",
+      "themen": [
+        "standortmotive"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 13,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Local-Content-Vorschriften umgehen",
+          "rechts": "Absatzmotiv"
+        },
+        {
+          "links": "Steuervorteile und Subventionen",
+          "rechts": "Kosten- und Erfolgsmotiv"
+        },
+        {
+          "links": "Nähe zu qualifiziertem Personal",
+          "rechts": "Beschaffungsmotiv"
+        },
+        {
+          "links": "Natural Hedging",
+          "rechts": "Sonstiges Motiv"
+        }
+      ]
+    },
+    {
+      "id": "a2-12",
+      "typ": "zuordnung",
+      "titel": "Zwischen Make und Buy",
+      "aufgabe": "Ordne die Kooperationsform der Koordinationsart zu.",
+      "themen": [
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 39,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Profit Center",
+          "rechts": "Hierarchie (Make) – Koordination durch Anweisung"
+        },
+        {
+          "links": "Joint Venture",
+          "rechts": "Netzwerk (hybrid) – relational contracting"
+        },
+        {
+          "links": "Langfristiger Liefervertrag",
+          "rechts": "Netzwerk (hybrid) – relational contracting"
+        },
+        {
+          "links": "Kaufvertrag",
+          "rechts": "Markt (Buy) – spot contracting"
+        }
+      ]
+    },
+    {
+      "id": "a2-13",
+      "typ": "zuordnung",
+      "titel": "Bewertungsmethoden einordnen",
+      "aufgabe": "Ordne jede Methode ihrer Gruppe zu.",
+      "themen": [
+        "bewertungsmethoden"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 74,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "SWOT-Analyse",
+          "rechts": "qualitativ"
+        },
+        {
+          "links": "Nutzwertanalyse",
+          "rechts": "qualitativ"
+        },
+        {
+          "links": "Profilmethode",
+          "rechts": "qualitativ"
+        },
+        {
+          "links": "Kapitalwertmethode",
+          "rechts": "quantitativ"
+        },
+        {
+          "links": "Nutzschwellenanalyse",
+          "rechts": "quantitativ"
+        },
+        {
+          "links": "Entscheidungsbaum",
+          "rechts": "quantitativ"
+        },
+        {
+          "links": "Kosten-Nutzen-Portfolio",
+          "rechts": "kombiniert"
+        }
+      ]
+    },
+    {
+      "id": "a2-14",
+      "typ": "zuordnung",
+      "titel": "Forderungsarten an der Halle",
+      "aufgabe": "Ordne die Beispiele der passenden Forderungsart zu.",
+      "themen": [
+        "forderungsarten",
+        "standortanforderungsprofil"
+      ],
+      "lernziel": "lz2-4",
+      "folie": 51,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Bebauungsplan lässt eine Halle dieser Art zu",
+          "rechts": "Festforderung (K.-o.)"
+        },
+        {
+          "links": "Grundfläche mindestens __ m², Zufahrt für __ t",
+          "rechts": "Mindestforderung"
+        },
+        {
+          "links": "Kurzer Weg zur bestehenden Werkstatt",
+          "rechts": "Wunschforderung"
+        },
+        {
+          "links": "Fördermittel an das Hochschulgelände gebunden",
+          "rechts": "Sonderkriterium"
+        }
+      ]
+    },
+    {
+      "id": "a2-15",
+      "typ": "reihenfolge",
+      "titel": "Ablauf der Standortwahl",
+      "aufgabe": "Bringe die Schritte in die richtige Reihenfolge.",
+      "themen": [
+        "standortwahl"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 63,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Standortanforderungsprofil und Standortprofil erstellen",
+        "Vorauswahl: Long-List mit 10–20 Regionen",
+        "Grobauswahl: K.-o.-Prüfung → Short-List mit 4–6",
+        "Feinauswahl: qualitativ und quantitativ bewerten",
+        "Rangfolge der Standorte"
+      ]
+    },
+    {
+      "id": "a2-16",
+      "typ": "reihenfolge",
+      "titel": "Ablauf der Make-or-Buy-Entscheidung",
+      "aufgabe": "Bringe die Prüfschritte in die richtige Reihenfolge.",
+      "themen": [
+        "make-or-buy"
+      ],
+      "lernziel": "lz2-3",
+      "folie": 40,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Strategische Bewertung: Eigenleistung strategisch zwingend?",
+        "Wirtschaftliche Bewertung: Eigenleistung wirtschaftlich zwingend?",
+        "Kooperative Aspekte: Voraussetzungen für Kooperation?"
+      ]
+    },
+    {
+      "id": "a2-17",
+      "typ": "wahr-falsch",
+      "titel": "Kurz geprüft (Folie 46)",
+      "aufgabe": "Entscheide, ob die Aussage zutrifft.",
+      "themen": [
+        "standortplanung",
+        "wertschoepfungsverteilung",
+        "direktinvestition",
+        "nutzschwellenanalyse"
+      ],
+      "lernziel": "lz2-1",
+      "folie": 46,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt nur die Fragen; Aussagen und Begründungen sind aus den Folien abgeleitet.",
+      "aussagen": [
+        {
+          "aussage": "Standortwahl und Standortstrukturplanung sind dasselbe.",
+          "korrekt": false,
+          "begruendung": "Standortwahl wählt einen geografischen Standort; Standortstrukturplanung optimiert die Verteilung und Struktur im Netz."
+        },
+        {
+          "aussage": "Ein Exotenwerk fertigt Sonderprodukte, ein Rennerwerk Standardprodukte (Artenteilung).",
+          "korrekt": true,
+          "begruendung": "Folie 33."
+        },
+        {
+          "aussage": "Eine vertikale Direktinvestition ist sinnvoll bei teuren Zwischenbeständen oder hohem Abstimmungsaufwand.",
+          "korrekt": true,
+          "begruendung": "Folie 20; Grund sind unterschiedliche Faktorpreise."
+        },
+        {
+          "aussage": "Links der Nutzschwelle (kleine Mengen) ist Eigenfertigung günstiger.",
+          "korrekt": false,
+          "begruendung": "Links der Nutzschwelle ist Buy günstiger, rechts Make."
+        }
+      ]
+    },
+    {
+      "id": "a2-18",
+      "typ": "multiple-choice",
+      "titel": "Portfolioinvestition",
+      "aufgabe": "Welche Aussagen treffen auf eine Direktinvestition zu? (mehrere richtig)",
+      "themen": [
+        "direktinvestition"
+      ],
+      "lernziel": "lz2-2",
+      "folie": 19,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "optionen": [
+        "Ab 10 % der Anteile oder Stimmrechte",
+        "Ziel ist vor allem Risikostreuung",
+        "Überträgt Kapital und Management",
+        "Langfristiges Interesse mit Kontrolle oder Einfluss"
+      ],
+      "korrekt": [
+        0,
+        2,
+        3
+      ],
+      "erklaerung": "Risikostreuung und kurz- bis mittelfristige Rendite kennzeichnen die Portfolioinvestition."
+    },
+    {
+      "id": "a2-19",
+      "typ": "multiple-choice",
+      "titel": "SWOT-Strategien",
+      "aufgabe": "Ein Standort hat eine Schwäche (lange Zufahrt) und es gibt eine Chance (Fördermittel für Infrastruktur). Welche SWOT-Strategie passt?",
+      "themen": [
+        "swot-analyse"
+      ],
+      "lernziel": "lz2-6",
+      "folie": 78,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "optionen": [
+        "SO",
+        "ST",
+        "WO",
+        "WT"
+      ],
+      "korrekt": [
+        2
+      ],
+      "erklaerung": "WO: Schwächen abbauen, um Chancen zu nutzen."
+    }
+  ]
+}

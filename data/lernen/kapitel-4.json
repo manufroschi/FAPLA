@@ -1,0 +1,1707 @@
+{
+  "kapitel": 4,
+  "titel": "Produktionsprozessplanung",
+  "quelle": "FAPLAN_T5_Kapitel4.pdf (Blug, WS 2026/27, Termin 5)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz4-1",
+      "text": "Die vier Ziele der Produktionsprozessplanung und ihre Konflikte kennen"
+    },
+    {
+      "id": "lz4-2",
+      "text": "Eine Produktionsaufgabe analysieren und Teilefamilien bilden"
+    },
+    {
+      "id": "lz4-3",
+      "text": "Fertigungsverfahren nach DIN 8580 zuordnen und Technologieketten bilden"
+    },
+    {
+      "id": "lz4-4",
+      "text": "Vorgabezeiten aufbauen und einen Arbeitsplan erstellen"
+    },
+    {
+      "id": "lz4-5",
+      "text": "Wirtschaftliche Losgrößen bestimmen"
+    },
+    {
+      "id": "lz4-6",
+      "text": "Einen Vorranggraphen aufstellen und eine Montage austakten"
+    },
+    {
+      "id": "lz4-7",
+      "text": "Die Prozesskette eines Versuchsaufbaus planen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k4-001",
+      "frage": "Was ist die Kernfrage der Produktionsprozessplanung und was liefert sie?",
+      "antwort": "Wie werden die Anforderungen eines Produkts prozesstechnisch umgesetzt? Teilverrichtungen werden zeitlich und räumlich abgestimmt. Ergebnis: Technologieketten, Arbeitspläne, Montageabläufe, Zeiten (die wiederum die Kapazitätsrechnung aus Kap. 3 korrigieren).",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprozessplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 7,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-002",
+      "frage": "Nenne die vier Ziele der Produktionsprozessplanung.",
+      "antwort": "Zukunftsfähigkeit (Technologien, die dauerhafte Wettbewerbsvorteile sichern), Kostenminimierung (geringe Herstellkosten – einziges quantifizierbares Kriterium), Prozess-Kommunalität (viele Produkte über gleiche Prozessketten), Nivellierung (gleichmäßige Auslastung, harmonisierte Zeiten). Sie widersprechen sich teilweise – vorab strategisch ausrichten.",
+      "typ": "begriff",
+      "themen": [
+        "ziele-prozessplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 10,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-003",
+      "frage": "Was muss die Technologie je Wettbewerbsstrategie nach Porter leisten?",
+      "antwort": "Kostenführerschaft: Verfahren entlang der Lernkurve verbessern, Material und Arbeit sparen, Größendegression. Differenzierung: hohe Toleranzen, umfassende Qualitätskontrolle, zuverlässige Termine, schnelle Abwicklung. Kostenschwerpunkt: Wertkette auf ein Segment abstimmen, gezielt Kosten senken. Differenzierungsschwerpunkt: Wertkette auf einzelne Abnehmersegmente abstimmen, Abnehmerwert steigern.",
+      "typ": "konzept",
+      "themen": [
+        "ziele-prozessplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 11,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-004",
+      "frage": "Was kennzeichnet das Ziel Kostenminimierung?",
+      "antwort": "In der Praxis zentral bei der Technologiewahl; einziges quantifizierbares Unterkriterium der Zukunftsfähigkeit. Im Blick: beeinflussbare Betriebs-, Personal-, Fertigungskosten. Wesentlicher Treiber: Bearbeitungszeit × Maschinenstundensatz; weitere Potenziale maximale Produktivität und Verfügbarkeit.",
+      "typ": "konzept",
+      "themen": [
+        "ziele-prozessplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 12,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-005",
+      "frage": "Was bedeutet Prozess-Kommunalität?",
+      "antwort": "Verschiedene Produkte über möglichst gleiche Prozessketten fertigen, weil jede neue Variante zusätzliche Prozesse und Steuerungsaufwand erzeugen kann. Variantenprägende Merkmale möglichst spät in die Kette verlagern, neue Produkte auf bestehenden Maschinen und Abläufen; Umsetzung z. B. über Segmentierung.",
+      "typ": "begriff",
+      "themen": [
+        "ziele-prozessplanung",
+        "teilefamilien"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 13,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-006",
+      "frage": "Was bedeutet Nivellierung der Prozesskette?",
+      "antwort": "Ungleich verteilte Aufträge über die Zeit glätten (lieber etwas Fertigteilbestand als jede Schwankung direkt bedienen) und Bearbeitungszeiten harmonisieren – innerhalb der Kette und zwischen Produkten. Voraussetzung für Standards und hohe Auslastung; Ziel Fertigung im Takt mit minimalem Bestand.",
+      "typ": "begriff",
+      "themen": [
+        "ziele-prozessplanung",
+        "nivellierung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 14,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-007",
+      "frage": "Warum spart Harmonisieren Bestand? (Folienbeispiel 9/5/4 min)",
+      "antwort": "Ungleiche Stationszeiten 9, 5 und 4 min (Summe 18): Der Engpass mit 9 min bestimmt den Ausstoß (1 Teil/9 min), vor ihm entsteht Puffer. Harmonisiert auf 3 × 6 min: 1 Teil/6 min, ohne Puffer, gleichmäßig ausgelastet. Harmonisieren heißt Arbeitsinhalt verschieben, nicht nur schneller werden.",
+      "typ": "analyse",
+      "themen": [
+        "nivellierung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-008",
+      "frage": "Was ist das Ziel der Analyse der Produktionsaufgabe?",
+      "antwort": "Bearbeitungsprofil aller Werkstücke ermitteln, Werkstücke technologisch sinnvoll zu Teilegruppen zusammenfassen, Produktionsaufgabe mit den Fähigkeiten der Technologien abgleichen → anforderungsgerechtes Fertigungskonzept. Beschreibung über Anforderungsmerkmale: Auftragsdaten, Zeitwerte, Geometrie, Werkstoff.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprozessplanung"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 18,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-009",
+      "frage": "Wie wählt man repräsentative Werkstücke aus?",
+      "antwort": "Zufällige Stichprobe (ca. 20 % der Werkstücke, ausreichende statistische Sicherheit) oder ABC-Analyse (Sortierkriterium z. B. Kapazitätsbedarf, braucht Daten zum ganzen Spektrum). Die Auswahl muss die Anforderungen des gesamten Spektrums repräsentieren.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprozessplanung",
+        "abc-analyse"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 19,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-010",
+      "frage": "Welche werkstückbezogenen Merkmale gibt es?",
+      "antwort": "Geometrie (Form, Maße, Maß-/Form-/Lagetoleranzen), Werkstoff (Werkstoff und Zustand, bestimmt mögliche Verfahren), Oberfläche (genormte Kennwerte wie Rauheit, funktionserfüllende Eigenschaften), Randzone (Härte, Eigenspannung, Gefüge – nur zerstörend, in Stichproben). Nur ein Teil steht in der Zeichnung.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprozessplanung"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-011",
+      "frage": "Wie entsteht aus dem Bearbeitungsprofil der Prozess (Beispiel Deckel)?",
+      "antwort": "Aus jedem Merkmal folgt ein Prozessschritt, die Toleranz entscheidet über das Verfahren: Rohteil Platte → Sägen; Planfläche Ebenheit 0,05 mm, Ra 1,6 → Planfräsen mit Schlichtschnitt; Zentrierbohrung Ø52 H7 → Ausspindeln oder Reiben; 4 × Ø9 → Bohren; 6 × M6 → Gewindebohren/-fräsen.",
+      "typ": "analyse",
+      "themen": [
+        "produktionsprozessplanung",
+        "profilabgleich"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 21,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-012",
+      "frage": "Wie führt der Weg vom Produktzweck zum Fertigungsprozess?",
+      "antwort": "Produktzweck → Produktfunktionen → Wirkprinzipien → fertigungsbedingte Eigenschaften → Fertigungsprozesse (Produktplanung/Vertrieb → Entwicklung/Konstruktion → Arbeitsvorbereitung → Herstellung). Technology Footprint: fertigungsbedingte Eigenschaften, die unmittelbar durch Prozesse ins Material kommen. Erst technologische Machbarkeit, dann Wirtschaftlichkeit.",
+      "typ": "konzept",
+      "themen": [
+        "produktionsprozessplanung",
+        "technologiekette"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-013",
+      "frage": "Was ist Simultaneous Engineering?",
+      "antwort": "Produktgestaltung und Fertigungsplanung früh synchronisieren: Konstrukteure spezifizieren zuerst Formelemente der Hauptfunktionsträger, ordnen Werkstoff, Toleranzen, Oberflächen zu; funktionsbeschreibende Eigenschaften werden früh vollständig erfasst. Gewinn: größerer Spielraum, breiterer Technologiefokus, fertigungsgerechte Konzepte.",
+      "typ": "begriff",
+      "themen": [
+        "produktionsprozessplanung"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 23,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-014",
+      "frage": "Welche drei Ähnlichkeitsstufen von Teilefamilien gibt es?",
+      "antwort": "Formgleichheit (Form und meist Funktion identisch; Wiederholteile, hohe Stückzahl, Sondermaschinen, Transferstraßen), Formähnlichkeit (ähnliche Form, gleiche/ähnliche Vorgangsfolge; Additivserien, Maschinenfließreihen, kurze DLZ), gleiche Arbeitsvorgänge (gleiche Vorgänge an ähnlichen Werkstücken; bessere Auslastung, höhere Automatisierung).",
+      "typ": "konzept",
+      "themen": [
+        "teilefamilien"
+      ],
+      "lernziel": "lz4-2",
+      "folie": 24,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-015",
+      "frage": "Warum muss die Technologieplanung eng an die Konstruktion gebunden werden?",
+      "antwort": "Fehler aus Konstruktion und Technologieplanung kosten in Fertigung und Montage 30–40 % mehr Aufwand als ihre Vermeidung.",
+      "typ": "analyse",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 26,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-016",
+      "frage": "Welche drei Phasen der Technologieplanung unterscheidet Trommer?",
+      "antwort": "Technologieketten (Gestalt, Technologie, Werkstoff; unternehmensneutral, produktionsmittelunabhängig, inkl. Innovationen) → Fertigungsfolgen (Projektion auf die konkrete Produktionsumgebung, nicht-wertschöpfende Schritte ergänzen; multikriteriell bewertet) → Einzelprozesse (Operations- und Bewegungsplanung: Werkzeug, Bahn, Schnittparameter). Veränderungspotenzial und Kostenfestlegung sind am Anfang am größten; Informationsreifegrad und Aufwand steigen.",
+      "typ": "konzept",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 27,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-017",
+      "frage": "In welcher Planungsphase wird der Großteil der Kosten festgelegt?",
+      "antwort": "Am Anfang – bei den Technologieketten. Dort sind Veränderungspotenzial und Kostenfestlegung am größten.",
+      "typ": "analyse",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 27,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-018",
+      "frage": "Was ist eine Technologiekette? Beispiel?",
+      "antwort": "Folge von Fertigungstechnologien vom Rohteil zum Fertigteil. Beispiel Welle: Alternative 1 Schmieden → Drehen → Härten → Schleifen; Alternative 2 Drehen → Härten → Hartdrehen. Welche besser ist, entscheiden Toleranz, Oberfläche, Stückzahl und vorhandene Maschinen.",
+      "typ": "begriff",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 29,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-019",
+      "frage": "Wo kommen nicht-wertschöpfende Schritte erstmals in den Plan?",
+      "antwort": "In der Fertigungsfolge (Projektion der Technologiekette auf die Produktionsumgebung): Transport, Spannen/Umspannen, Entgraten, Prüfen. Sie sind oft zeitlich größer als die Bearbeitung.",
+      "typ": "analyse",
+      "themen": [
+        "technologiekette",
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 30,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-020",
+      "frage": "Wie werden Konstruktion und Technologieplanung nach Fallböhmer verzahnt?",
+      "antwort": "Phase I (Konstrukteur): funktionale Produktelemente, Werkstoff, Geometrie, Toleranzen, Oberflächen. Phase II (Technologieplaner): Erweiterung um nicht-funktionale Elemente, alternative Technologieketten (A–B–C oder A–D–E–F), Rückkopplung an die Konstruktion.",
+      "typ": "konzept",
+      "themen": [
+        "technologiekette",
+        "produktionsprozessplanung"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 31,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-021",
+      "frage": "Welche drei Bewertungsmodelle für Technologieketten nennt Müller?",
+      "antwort": "Reifende Kostenbewertung (quantitativ, Fertigungs-/Montagekosten, wird mit dem Planungsstand genauer), qualitative Aspekte (Prozesssicherheit, Wandlungsfähigkeit, Arbeitssicherheit, Ergonomie, Standardisierung, technisches Risiko), Einmalaufwände (Sonderbetriebsmittel, Vorrichtungen, Planungsaufwand, Entwicklung zur Serienreife).",
+      "typ": "konzept",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-022",
+      "frage": "Nenne die sechs Hauptgruppen nach DIN 8580 und ihre Wirkung auf den Zusammenhalt.",
+      "antwort": "1 Urformen (Zusammenhalt schaffen), 2 Umformen (beibehalten), 3 Trennen (vermindern), 4 Fügen (vermehren), 5 Beschichten (vermehren), 6 Stoffeigenschaft ändern. 1 = Form schaffen, 2–5 = Form ändern, 6 = Stoffeigenschaft ändern.",
+      "typ": "begriff",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-023",
+      "frage": "Nenne Beispiele für Urformen nach Ausgangszustand.",
+      "antwort": "Flüssig: Druck-, Niederdruck-, Schwerkraft-, Stranggießen. Plastisch: Extrudieren, Spritzgießen. Breiig: Gießen von Beton, Gips, Keramik. Körnig/pulverförmig: Pressen, Sandformverfahren, Lasergenerieren. Span-/faserförmig: Span- und Faserplatten, Papier. Gas/ionisiert: Abscheiden aus der Dampfphase, elektrolytisches Abscheiden.",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 34,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-024",
+      "frage": "Wozu gehört die additive Fertigung und was ist ihr Prinzip?",
+      "antwort": "Zum Urformen (Rapid Prototyping): Teil unmittelbar aus digitalen Daten (CAD), schichtweiser Aufbau; Werkstoffe Kunststoffe, Wachse, Papier, Sande, Metalle (z. B. Lasergenerieren: Metallpulver schichtweise aufschmelzen).",
+      "typ": "begriff",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-025",
+      "frage": "Welche Gruppen hat das Umformen?",
+      "antwort": "Druckumformen (DIN 8583: Walzen, Gesenk-, Freiformen), Zugdruckumformen (8584: Tiefziehen, Drücken), Zugumformen (8585: Längen, Weiten, Tiefen), Biegeumformen (8586), Schubumformen (8587). Warm/kalt: Grenze ist die Rekristallisationstemperatur.",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 36,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-026",
+      "frage": "Welche Gruppen hat das Trennen – und welcher Fallstrick lauert?",
+      "antwort": "Zerteilen (8588: Scherschneiden, Spalten), Spanen mit geometrisch bestimmter Schneide (8589: Drehen, Fräsen, Bohren, Sägen), Spanen mit geometrisch unbestimmter Schneide (Schleifen, Honen, Läppen), Abtragen (8590: thermisch, chemisch, elektrochemisch), Zerlegen (8591: Schrauben lösen), Reinigen (8592). Fallstrick: Sägen ist Spanen, nicht Zerteilen; Zerlegen und Reinigen gehören auch zum Trennen.",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 37,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-027",
+      "frage": "Spanen mit geometrisch bestimmter vs. unbestimmter Schneide?",
+      "antwort": "Bestimmt (Fräsen, Drehen, Bohren, Sägen): Schneidenzahl, Form, Lage eindeutig; hohe Flexibilität, große Einsatzbreite; Hartbearbeitung dank harter Schneidstoffe. Unbestimmt (Schleifen, Honen, Läppen): viele Schneiden gleichzeitig; klassisch für Hartbearbeitung; sehr hohe Genauigkeit und Oberflächengüte.",
+      "typ": "analyse",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 38,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-028",
+      "frage": "Welche Gruppen hat das Fügen nach DIN 8593 und welche Schlussarten gibt es?",
+      "antwort": "Zusammensetzen, Füllen, An- und Einpressen, Fügen durch Ur-/Umformen, Schweißen, Löten, Kleben, textiles Fügen. Schlussarten: Formschluss, Kraftschluss, Stoffschluss. Montage = Fügen + Handhaben, Justieren, Kontrollieren.",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 39,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-029",
+      "frage": "Was ist Beschichten, was Stoffeigenschaft ändern?",
+      "antwort": "Beschichten: fest haftende Schicht aus formlosem Stoff aufbringen (aus flüssigem … ionisiertem Zustand, auch durch Schweißen/Löten); Funktionen Korrosion, Verschleiß, Reibwert, Optik. Stoffeigenschaft ändern: Eigenschaften im atomaren Bereich verändern – Wärmebehandeln, thermomechanisch behandeln, Sintern, Brennen, Magnetisieren, Bestrahlen; meist nach der Formgebung.",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 40,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-030",
+      "frage": "Welche Genauigkeit erreichen typische Verfahren (IT-Qualität)?",
+      "antwort": "Sandguss IT 14–16 (Ra 12,5–50), Drehen/Fräsen IT 7–11 (Ra 0,8–6,3), Schleifen IT 5–7 (0,2–1,6), Honen IT 4–6 (0,1–0,8), Läppen IT 3–5 (0,05–0,4). Je enger die Toleranz, desto weiter hinten in der Kette und desto teurer. (Werte als typische Richtwerte vom Dozenten ergänzt.)",
+      "typ": "konzept",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 41,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-031",
+      "frage": "Wozu braucht man Zeitdaten?",
+      "antwort": "Terminierung und Kapazitätsplanung, Kostenberechnung und Angebotskalkulation, Investitionsplanung, Entgelt und Lohn. Zeitwirtschaft = alle Aktivitäten zur Erfassung, Verwendung und Auswertung von Zeitdaten.",
+      "typ": "begriff",
+      "themen": [
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 49,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-032",
+      "frage": "Welche vier Wege zur Vorgabezeit gibt es?",
+      "antwort": "Schätzen (mit Vergleichsleistungen), Messen (analytisch, z. B. REFA-Zeitaufnahme), Berechnen (synthetisch, z. B. MTM), Planzeiten (Tabellen, Formeln). Genauigkeit und Aufwand steigen grob in dieser Reihenfolge; Planzeiten machen Aufwand wiederverwendbar. Vorgabezeit = Zeit für ordnungsgemäße Durchführung bei Normalleistung.",
+      "typ": "konzept",
+      "themen": [
+        "zeitwirtschaft",
+        "vorgabezeit"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 50,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-033",
+      "frage": "Wie ist die Auftragszeit nach REFA aufgebaut?",
+      "antwort": "T = t_r + t_a. Rüstzeit t_r = Rüstgrund- + Rüsterholungs- + Rüstverteilzeit. Ausführungszeit t_a = m · t_e mit Zeit je Einheit t_e = t_g + t_er + t_v und Grundzeit t_g = t_h (Hauptzeit) + t_n (Nebenzeit). Verteilzeit meist Zuschlag 5–15 %.",
+      "typ": "rechnung",
+      "themen": [
+        "zeitwirtschaft",
+        "vorgabezeit"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 51,
+      "formeln": [
+        "auftragszeit-refa"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-034",
+      "frage": "Wie berechnet man bei der REFA-Zeitaufnahme die Soll-Zeit?",
+      "antwort": "Soll-Zeit = Ist-Zeit × Leistungsgrad / 100 %. Beispiel: 2,0 min gemessen bei 110 % Leistungsgrad → 2,2 min. Der Leistungsgrad wird parallel zur Messung beurteilt, weil die Leistung schwankt.",
+      "typ": "rechnung",
+      "themen": [
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 53,
+      "formeln": [
+        "soll-zeit-leistungsgrad"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-035",
+      "frage": "Was ist der Unterschied zwischen Arbeitsplan und Fertigungsauftrag?",
+      "antwort": "Arbeitsplan: auftragsneutral (Kopf mit Sachnummer, Werkstoff, Rohmaß; je Vorgang Nummer, Beschreibung, Arbeitsplatz, Werkzeuge, Vorrichtungen, Rüstzeit, Zeit je Einheit; Fuß mit Freigabe). Fertigungsauftrag = Arbeitsplan + Auftragsdaten (Auftragsnummer, Menge, Losgröße, Termine, Auftragszeit).",
+      "typ": "begriff",
+      "themen": [
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 58,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-036",
+      "frage": "Wofür wird der Arbeitsplan gebraucht?",
+      "antwort": "Lohnermittlung (Akkord, Prämie), Personaleinsatzplanung, Steuerung der Materialflüsse, Kapazitätsplanung/-steuerung, Betriebsmittelsteuerung, Kostenkalkulation. Er enthält die Arbeitsvorgänge in Reihenfolge, je mit Kostenstelle und Vorgabezeit.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 56,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-037",
+      "frage": "Wie läuft die Arbeitsplanerstellung ab?",
+      "antwort": "Ausgangsteil (Art, Form, Maße, Gewicht) → Vorgangsfolge (Vorgänge, Teilvorgänge) → Fertigungsmittel (Maschinen, Vorrichtungen, Werkzeuge; erst technisch möglich, dann wirtschaftlich) → Vorgabezeiten (Rüst- und Stückzeiten). Iterativ; detaillierteste Form ist das NC-Programm.",
+      "typ": "konzept",
+      "themen": [
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 59,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-038",
+      "frage": "Nenne die fünf Methoden der Arbeitsplanung mit Aufwand.",
+      "antwort": "Wiederholplanung (gleicher Plan, sehr gering), Variantenplanung (Standardarbeitsplan ausfüllen, gering), Anpassungsplanung (ähnlichen Plan kopieren und anpassen, mittel), Neuplanung (mit Katalogen/Tabellen, hoch), Änderungsplanung (bestehenden Plan modifizieren, je nach Umfang).",
+      "typ": "begriff",
+      "themen": [
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 60,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-039",
+      "frage": "Was beeinflusst die Losgröße und was spricht für kleine bzw. große Lose?",
+      "antwort": "Allgemein: Lagerraum, Finanzspielraum, Lagerfähigkeit. Eigenfertigung: Auslastung, Flexibilität, Durchlauf- und Rüstzeiten. Fremdbeschaffung: Lieferfähigkeit, Preise, Transport-/Verpackungseinheiten. Kleine Lose: flexibel, weniger Fläche, kurze DLZ. Große Lose: bessere Auslastung, günstigere Preise, volle Transporte.",
+      "typ": "konzept",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-040",
+      "frage": "Wie lautet die optimale Losgröße nach Andler und welche Annahmen gelten?",
+      "antwort": "x_opt = √(2 · B · A / k_L) mit B = Jahresbedarf, A = losfixe Kosten (Rüsten, Bestellen), k_L = Lager- und Zinskosten je Stück und Jahr. Annahmen: konstanter Verbrauch, kein Sicherheitsbestand. Streubereich ½ bis 2 · x_opt.",
+      "typ": "rechnung",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 63,
+      "formeln": [
+        "andler-losgroesse"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-041",
+      "frage": "Warum ist die Abweichung von x_opt oft unkritisch?",
+      "antwort": "Die Gesamtkostenkurve ist um das Optimum flach: Im Folienbeispiel kosten ½ x_opt und 2 x_opt nur je +25 %, 1,5 x_opt +8 %. Abweichungen aus guten Gründen kosten wenig.",
+      "typ": "analyse",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 64,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-042",
+      "frage": "Wie funktioniert die gleitende wirtschaftliche Losgröße?",
+      "antwort": "Bedarfe aufeinanderfolgender Perioden werden so lange zu einem Los zusammengefasst, wie die Kosten pro Stück (losfixe Kosten + Lagerkosten) sinken; beim Minimum wird das Los gebildet. Dynamisches Verfahren für schwankende Bedarfe.",
+      "typ": "konzept",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 65,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-043",
+      "frage": "Warum sollten Losgrößen in der Kette harmonisiert werden?",
+      "antwort": "Der Bestand zwischen zwei Stufen fällt in Stufen der Nachfolge-Losgröße; die Losgrößenpaarung bestimmt den mittleren Bestand (Beispiel Härteofen Los 50, Drehmaschine Los 10: Ø 20 Teile). Abgestimmte Losgrößen senken Bestand.",
+      "typ": "analyse",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 66,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-044",
+      "frage": "Was besagt das Trichtermodell zu kleineren Losen?",
+      "antwort": "Verteilermaschinen versorgen mehrere Folgemaschinen; große Lose blockieren sie lange, Folgemaschinen brauchen Vorrat → höherer Bestand, längere DLZ. Kleinere Lose versorgen Folgeprozesse schneller und regelmäßiger: weniger Arbeitsvorrat ohne Auslastungsverlust, kürzere DLZ; Bewertung: geringere Kapitalbindung, kürzere Lieferzeit meist nur qualitativ.",
+      "typ": "konzept",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 67,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-045",
+      "frage": "Wie läuft die Montageplanung ab?",
+      "antwort": "Erzeugnisstruktur (Baugruppen, Einzelteile) → Ablaufstruktur (Vorranggraph) → Daten (Vorgabezeiten) → Montagesystem (Organisation, Technik), iterativ mehrfach durchlaufen. Phasen nach VDI 2222/REFA-6-Stufen: Aufgabe erfassen, Randbedingungen, Grob-, Feinplanung. Ziel: flexible Struktur bei Menge, Variante, Fügetechnik, Organisation, Ergonomie.",
+      "typ": "konzept",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 69,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-046",
+      "frage": "Wie stellt man die Erzeugnisstruktur dar?",
+      "antwort": "Als Strukturbaum mit Stufen (E Erzeugnis Stufe 0, Baugruppen, Einzelteile) bzw. als Strukturstückliste (alle Ebenen mit Stufenangabe) oder Baukastenstückliste (je Baugruppe nur die nächst tiefere Ebene).",
+      "typ": "konzept",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 70,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-047",
+      "frage": "Was zeigt ein Vorranggraph?",
+      "antwort": "Knoten = Teilverrichtungen, Kanten = Reihenfolgebeziehungen; Eintrag zum frühesten Zeitpunkt; parallele Pfade = Freiheitsgrade. Vorgabezeiten stehen nicht im Graphen.",
+      "typ": "begriff",
+      "themen": [
+        "vorranggraph"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-048",
+      "frage": "Welche vier Grundformen der Montage ergeben sich aus Objekt und Arbeitsplatz?",
+      "antwort": "Objekt fest / Arbeitsplatz stationär: Baustellenmontage. Objekt beweglich / Arbeitsplatz stationär: Reihen- und Taktmontage. Objekt fest / Arbeitsplatz beweglich: Gruppenmontage (Personal wechselt zwischen Objekten). Beides beweglich: Fließmontage.",
+      "typ": "konzept",
+      "themen": [
+        "montageformen"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 72,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-049",
+      "frage": "Welche Montagestrukturtypen gibt es?",
+      "antwort": "Produktorientiert (Produktgruppen getrennt), personalqualifikationsorientiert (Elektrik, Hydraulik, Mechanik), betriebsmittelorientiert (Kranbereich, Prüfstand, Lackiererei – teure ortsgebundene Mittel), materialflussorientiert (Lager → Montage → Versand), produktstrukturorientiert (Baugruppen- → Endmontage). Praxis: fast immer Mischformen.",
+      "typ": "konzept",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 73,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-050",
+      "frage": "Was ist MTM und welche Verfahrensstufen gibt es?",
+      "antwort": "Methods-Time Measurement: Bewegungsfolge Hinlangen → Greifen → Bringen → Fügen → Loslassen; 1 TMU = 1/100.000 h = 0,036 s. MTM-Grundverfahren (Grundbewegungen ≈ 8 TMU, Analyseaufwand 1:200–250), MTM-Standarddaten (≈ 15 TMU, 1:80–120), MTM-UAS (≈ 53–100 TMU, 1:10–30) – im Planungsstadium meist UAS. Normalleistung: mittelgut geübter Mensch, auf Dauer ohne Ermüdung.",
+      "typ": "konzept",
+      "themen": [
+        "mtm",
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 74,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-051",
+      "frage": "Was ist das Multimoment-Verfahren?",
+      "antwort": "Stichprobenverfahren statt lückenloser Messung, für Häufigkeit oder Dauer unregelmäßiger Vorgänge bei 95 % statistischer Sicherheit. MMH: Zeitarten bei zufälligen Rundgängen zählen; MMZ: zufällig fixierte Zeitmesspunkte.",
+      "typ": "begriff",
+      "themen": [
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 75,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-052",
+      "frage": "Was ist Leistungsabstimmung und wie berechnet man die Taktzeit?",
+      "antwort": "Austaktung/Line Balancing: Teilverrichtungen so auf Stationen verteilen, dass die Taktzeit nirgends überschritten wird. Taktzeit = verfügbare Arbeitszeit / geforderte Stückzahl. Optimal, wenn die Stationszahl ohne Verletzung der Vorrangbeziehungen nicht weiter sinken kann.",
+      "typ": "rechnung",
+      "themen": [
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 76,
+      "formeln": [
+        "taktzeit"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-053",
+      "frage": "Welche fünf Problemtypen der Austaktung gibt es?",
+      "antwort": "ALBP-F: Stationszahl und Taktzeit gegeben, zulässige Verteilung gesucht. ALBP-1: Taktzeit gegeben, minimale Stationszahl. ALBP-2: Stationszahl gegeben, minimale Taktzeit (typisch bei bestehenden Linien). ALBP-E: beides minimieren, maximale Linieneffizienz. ALBP-G: variable Raten/Stationen, minimale Summe der Stillstandszeiten.",
+      "typ": "begriff",
+      "themen": [
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 77,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-054",
+      "frage": "Wie berechnet man Ausgleichsverlust und Linieneffizienz?",
+      "antwort": "Ausgleichsverlust T_A = Σ (Taktzeit − Stationszeit). Linieneffizienz = Σ Stationszeiten / (Stationszahl · Taktzeit). Theoretische Mindestzahl der Stationen = ⌈Σ Zeiten / Taktzeit⌉.",
+      "typ": "rechnung",
+      "themen": [
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 77,
+      "formeln": [
+        "linieneffizienz"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-055",
+      "frage": "Takt = höchste Stationszeit oder Takt = mittlere Belastung?",
+      "antwort": "Takt = höchste Stationszeit: keine Überlast, aber schlechteste Auslastung. Takt = mittlere Belastung: höhere Auslastung, aber Ausgleich nötig (Ausgleichsmechanismen).",
+      "typ": "analyse",
+      "themen": [
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 78,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-056",
+      "frage": "Wie funktioniert das Rangwertverfahren?",
+      "antwort": "Rangwert jeder Verrichtung = eigene Zeit + Zeiten aller (direkten und indirekten) Nachfolger. Verrichtungen werden nach fallendem Rangwert den Stationen zugeordnet, sofern alle Vorgänger zugeordnet sind und die Taktzeit nicht überschritten wird. Heuristik – Suboptimum möglich.",
+      "typ": "konzept",
+      "themen": [
+        "rangwertverfahren",
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 79,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-057",
+      "frage": "Getaktetes vs. kontinuierliches Fließprinzip; starre vs. flexible Verkettung?",
+      "antwort": "Getaktet: Objekt steht während der Arbeit (gut für Justage), Takt darf nie überschritten werden. Kontinuierlich: Objekt fährt durch, schwimmende Stationsgrenzen erlauben Über-/Unterschreiten. Starre Verkettung: gleiche Geschwindigkeit, fester Abstand, regelmäßiger Ausstoß. Flexible Verkettung: Werker bestimmt Übergabe, Puffer gleichen Schwankungen aus.",
+      "typ": "konzept",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 81,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-058",
+      "frage": "Nenne kapazitive Ausgleichsmechanismen in der Montage.",
+      "antwort": "Reihenfolgebildung (ungünstige Folgen vermeiden, nur mit weiteren Mechanismen), Springer (vielseitige Kräfte für absehbare Spitzen), selbstorganisierte Gruppe (gegenseitige Hilfe), stationsübergreifende Montage (Werker begleitet Produkt über mehrere Takte), Puffer (entkoppeln, glätten), Driftbereiche/Schwimmen (lockern den starren Takt).",
+      "typ": "konzept",
+      "themen": [
+        "ausgleichsmechanismen",
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 82,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-059",
+      "frage": "Wie bewertet man Zukunftsfähigkeit und Kosten einer Prozessalternative?",
+      "antwort": "Zukunftsfähigkeit qualitativ: Differenzierungspotenzial, Weiterentwicklung (Lebenszyklus, Multiplikation), Außenwirkung (Energie, Emissionen, Image). Kosten über Maschinenstundensatz (Abschreibung, Zinsen, Instandhaltung, Raum, Energie, Werkzeuge): doppelter Satz braucht doppelte Geschwindigkeit; nur die billigste Maschine zu wählen lässt teure schlecht ausgelastet. Später NWA plus erweiterte Wirtschaftlichkeitsrechnung.",
+      "typ": "konzept",
+      "themen": [
+        "maschinenstundensatz"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 84,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-060",
+      "frage": "Wie lautet die Kostenvergleichsformel für Montagesysteme?",
+      "antwort": "K_F = K_VO / N_G + K_AW / N_A + K_AF + K_ZU / N_P: einmalige Vorbereitungskosten je Gesamtstückzahl + Auftragswiederholkosten je Losgröße + Ausführungskosten je Stück + periodische Zusatzkosten je Stück der Periode. Für größere Investitionen dynamische Verfahren.",
+      "typ": "rechnung",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 85,
+      "formeln": [
+        "kostenvergleich-montage"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k4-061",
+      "frage": "Wie bewertet man Kommunalität und Nivellierung?",
+      "antwort": "Kommunalität über einen Abhängigkeitsgraphen aus Arbeitsplänen/Rückmeldungen: Linien über Bereichsgrenzen weisen auf Segmentierungsbedarf hin, Linien im Bereich auf abgeschlossene Bearbeitung. Nivellierung über Austaktungsverluste; in der Fertigung Rüstzeit + Prozesszeit × Losgröße vergleichen.",
+      "typ": "konzept",
+      "themen": [
+        "teilefamilien",
+        "nivellierung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 86,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a4-01",
+      "typ": "rechnung",
+      "titel": "Auftragszeit nach REFA (Folienbeispiel)",
+      "aufgabe": "Hauptzeit 6 min, Nebenzeit 2 min je Stück. Zuschläge: 5 % Erholung, 10 % Verteilzeit. Losgröße 40 Stück. Rüstgrundzeit 45 min plus 10 % Rüstverteilzeit. Berechne t_e, t_a, t_r und die Auftragszeit T.",
+      "themen": [
+        "zeitwirtschaft",
+        "vorgabezeit"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 52,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "auftragszeit-refa"
+      ],
+      "loesungsweg": [
+        "t_g = 6 + 2 = 8,0 min",
+        "t_e = 8,0 · (1 + 0,05 + 0,10) = 9,2 min",
+        "t_a = 40 · 9,2 = 368,0 min",
+        "t_r = 45 · 1,10 = 49,5 min",
+        "T = 49,5 + 368,0 = 417,5 min ≈ 7,0 h"
+      ],
+      "ergebnis": "T = 417,5 min ≈ 7,0 h",
+      "antworten": [
+        {
+          "label": "t_e",
+          "wert": 9.2,
+          "einheit": "min",
+          "toleranz": 0.05
+        },
+        {
+          "label": "t_a",
+          "wert": 368,
+          "einheit": "min",
+          "toleranz": 1
+        },
+        {
+          "label": "t_r",
+          "wert": 49.5,
+          "einheit": "min",
+          "toleranz": 0.1
+        },
+        {
+          "label": "T",
+          "wert": 417.5,
+          "einheit": "min",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a4-02",
+      "typ": "rechnung",
+      "titel": "Rüstanteil bei kleinem Los",
+      "aufgabe": "Gleiche Daten wie im REFA-Beispiel, aber nur 5 Stück. Wie hoch ist die Auftragszeit und der Rüstanteil?",
+      "themen": [
+        "zeitwirtschaft",
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 52,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": true,
+      "hinweis": "Die Folie nennt nur 'über 50 %'; der genaue Wert ist selbst gerechnet.",
+      "formeln": [
+        "auftragszeit-refa"
+      ],
+      "loesungsweg": [
+        "t_a = 5 · 9,2 = 46,0 min",
+        "T = 49,5 + 46,0 = 95,5 min",
+        "Rüstanteil = 49,5 / 95,5 ≈ 51,8 %"
+      ],
+      "ergebnis": "Rüstanteil ≈ 51,8 % – über 50 %, die Losgröße zählt",
+      "antworten": [
+        {
+          "label": "T",
+          "wert": 95.5,
+          "einheit": "min",
+          "toleranz": 0.5
+        },
+        {
+          "label": "Rüstanteil",
+          "wert": 51.8,
+          "einheit": "%",
+          "toleranz": 0.5
+        }
+      ]
+    },
+    {
+      "id": "a4-03",
+      "typ": "rechnung",
+      "titel": "REFA-Zeitaufnahme: Leistungsgrad",
+      "aufgabe": "Eine Tätigkeit wird mit 2,0 min gemessen, der Leistungsgrad wird auf 110 % beurteilt. Wie hoch ist die Soll-Zeit? Und bei 2,4 min und 90 %?",
+      "themen": [
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 53,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": true,
+      "hinweis": "Zweiter Teil (2,4 min, 90 %) ergänzt.",
+      "formeln": [
+        "soll-zeit-leistungsgrad"
+      ],
+      "loesungsweg": [
+        "Soll = 2,0 · 110 / 100 = 2,2 min",
+        "Soll = 2,4 · 90 / 100 = 2,16 min"
+      ],
+      "ergebnis": "2,2 min bzw. 2,16 min",
+      "antworten": [
+        {
+          "label": "Soll-Zeit 1",
+          "wert": 2.2,
+          "einheit": "min",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Soll-Zeit 2",
+          "wert": 2.16,
+          "einheit": "min",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a4-04",
+      "typ": "rechnung",
+      "titel": "Praxisphase: Arbeitsplan Deckel für 20 und 60 Stück",
+      "aufgabe": "Arbeitsplan Deckel (t_r / t_e in min): AVO 10 Sägen 10 / 1,5; AVO 20 Fräsen, bohren, Gewinde (BAZ) 60 / 8,0; AVO 30 Entgraten 0 / 2,0; AVO 40 Prüfen 5 / 1,5. Berechne die Auftragszeiten für 20 und 60 Stück, den Rüstanteil und ob das Bearbeitungszentrum 60 Deckel in einer Schicht von 450 min schafft.",
+      "themen": [
+        "arbeitsplan",
+        "zeitwirtschaft"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 91,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": true,
+      "hinweis": "Die 20-Stück-Werte stehen auf Folie 57; die Rechnung für 60 Stück und die Schichtfrage ist selbst gerechnet (keine Musterlösung auf den Folien).",
+      "formeln": [
+        "auftragszeit-refa"
+      ],
+      "loesungsweg": [
+        "20 Stück: 40 + 220 + 40 + 35 = 335 min (Folie 57)",
+        "60 Stück: 100 + 540 + 120 + 95 = 855 min",
+        "Rüstanteil: 75/335 ≈ 22,4 % bzw. 75/855 ≈ 8,8 %",
+        "Engpass AVO 20: 60 + 60 · 8,0 = 540 min > 450 min → nein, eine Schicht reicht nicht"
+      ],
+      "ergebnis": "335 min bzw. 855 min; Rüstanteil 22,4 % bzw. 8,8 %; BAZ braucht 540 min → schafft 60 Deckel nicht in 450 min",
+      "antworten": [
+        {
+          "label": "T (20 Stk)",
+          "wert": 335.0,
+          "einheit": "min",
+          "toleranz": 1
+        },
+        {
+          "label": "T (60 Stk)",
+          "wert": 855.0,
+          "einheit": "min",
+          "toleranz": 1
+        },
+        {
+          "label": "Rüstanteil 20",
+          "wert": 22.4,
+          "einheit": "%",
+          "toleranz": 0.3
+        },
+        {
+          "label": "Rüstanteil 60",
+          "wert": 8.8,
+          "einheit": "%",
+          "toleranz": 0.3
+        },
+        {
+          "label": "AVO 20 bei 60 Stk",
+          "wert": 540.0,
+          "einheit": "min",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a4-05",
+      "typ": "rechnung",
+      "titel": "Andler-Losgröße (Folienbeispiel)",
+      "aufgabe": "Jahresbedarf 4.800 Stück, losfixe Kosten 120 € je Los, Lager- und Zinskosten 2 € je Stück und Jahr. Berechne x_opt und die Gesamtkosten bei x_opt, ½ x_opt und 2 x_opt.",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 64,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "andler-losgroesse"
+      ],
+      "loesungsweg": [
+        "x_opt = √(2 · 4.800 · 120 / 2) = √576.000 ≈ 759 ≈ 760 Stück",
+        "K(760) = 4.800/760 · 120 + 760/2 · 2 ≈ 758 + 760 ≈ 1.518 €",
+        "K(380) ≈ 1.516 + 380 ≈ 1.896 € (+25 %)",
+        "K(1.520) ≈ 379 + 1.520 ≈ 1.899 € (+25 %)"
+      ],
+      "ergebnis": "x_opt ≈ 760 Stück, Gesamtkosten ≈ 1.518 €/Jahr; halbe oder doppelte Losgröße nur +25 %",
+      "antworten": [
+        {
+          "label": "x_opt",
+          "wert": 759,
+          "einheit": "Stück",
+          "toleranz": 2
+        },
+        {
+          "label": "Kosten bei 760",
+          "wert": 1517.8947368421054,
+          "einheit": "€",
+          "toleranz": 3
+        },
+        {
+          "label": "Kosten bei 380",
+          "wert": 1895.7894736842106,
+          "einheit": "€",
+          "toleranz": 3
+        }
+      ]
+    },
+    {
+      "id": "a4-06",
+      "typ": "rechnung",
+      "titel": "Andler-Losgröße (Variante)",
+      "aufgabe": "Ein Probekörper wird mit 2.400 Stück pro Jahr benötigt. Rüstkosten 80 € je Los, Lager- und Zinskosten 1,20 € je Stück und Jahr. Berechne die optimale Losgröße und die Zahl der Lose pro Jahr.",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 63,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Zahlen frei gewählt nach dem Schema von Folie 63.",
+      "formeln": [
+        "andler-losgroesse"
+      ],
+      "loesungsweg": [
+        "x_opt = √(2 · 2.400 · 80 / 1,2) = √320.000 ≈ 566 Stück",
+        "Lose pro Jahr = 2.400 / 566 ≈ 4,2"
+      ],
+      "ergebnis": "x_opt ≈ 566 Stück, ≈ 4,2 Lose pro Jahr",
+      "antworten": [
+        {
+          "label": "x_opt",
+          "wert": 565.685424949238,
+          "einheit": "Stück",
+          "toleranz": 3
+        },
+        {
+          "label": "Lose pro Jahr",
+          "wert": 4.242640687119285,
+          "einheit": "",
+          "toleranz": 0.1
+        }
+      ]
+    },
+    {
+      "id": "a4-07",
+      "typ": "rechnung",
+      "titel": "Gleitende wirtschaftliche Losgröße (Folienbeispiel)",
+      "aufgabe": "Bedarfe der Perioden 1–4: 60 · 30 · 80 · 50 Stück. Losfixe Kosten A = 200 €, Lagerkosten 1 € je Stück und Periode. Bilde das erste Los nach der gleitenden wirtschaftlichen Losgröße.",
+      "themen": [
+        "losgroessenplanung"
+      ],
+      "lernziel": "lz4-5",
+      "folie": 65,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "loesungsweg": [
+        "Periode 1: Los 60, Kosten 200 → 3,33 €/Stück",
+        "1–2: Los 90, Kosten 200 + 30 · 1 = 230 → 2,56 €/Stück",
+        "1–3: Los 170, Kosten 230 + 80 · 2 = 390 → 2,29 €/Stück ← Minimum",
+        "1–4: Los 220, Kosten 390 + 50 · 3 = 540 → 2,45 €/Stück (steigt)"
+      ],
+      "ergebnis": "Erstes Los über drei Perioden: 170 Stück (2,29 €/Stück)",
+      "antworten": [
+        {
+          "label": "Losgröße",
+          "wert": 170,
+          "einheit": "Stück",
+          "toleranz": 0
+        },
+        {
+          "label": "Kosten pro Stück",
+          "wert": 2.29,
+          "einheit": "€",
+          "toleranz": 0.01
+        }
+      ],
+      "formeln": []
+    },
+    {
+      "id": "a4-08",
+      "typ": "rechnung",
+      "titel": "Rangwertverfahren (Folienbeispiel)",
+      "aufgabe": "Verrichtungen mit Zeiten: A 4, B 3, C 5, D 2, E 4, F 3, G 2, H 3 min. Vorrang: A→C, B→C, C→E, D→E, E→G, F→G, G→H. Verfügbar 420 min für 42 Stück. Berechne Taktzeit, Mindestzahl der Stationen, Rangwerte und eine Zuordnung nach dem Rangwertverfahren mit Ausgleichsverlust und Linieneffizienz.",
+      "themen": [
+        "rangwertverfahren",
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 79,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": true,
+      "hinweis": "Die Vorrangbeziehungen sind aus den Rangwerten der Folie rekonstruiert (Graph auf der Folie nur grafisch).",
+      "formeln": [
+        "taktzeit",
+        "linieneffizienz"
+      ],
+      "loesungsweg": [
+        "Taktzeit = 420 / 42 = 10 min",
+        "Σ Zeiten = 26 min → mindestens ⌈2,6⌉ = 3 Stationen",
+        "Rangwerte: A 18, B 17, C 14, D 11, E 9, F 8, G 5, H 3",
+        "Station 1: A (4) + B (3) + D (2) = 9 min, Leerzeit 1",
+        "Station 2: C (5) + E (4) = 9 min, Leerzeit 1",
+        "Station 3: F (3) + G (2) + H (3) = 8 min, Leerzeit 2",
+        "Ausgleichsverlust = 1 + 1 + 2 = 4 min",
+        "Linieneffizienz = 26 / (3 · 10) ≈ 87 %"
+      ],
+      "ergebnis": "Takt 10 min, 3 Stationen, Ausgleichsverlust 4 min, Linieneffizienz ≈ 87 %",
+      "antworten": [
+        {
+          "label": "Taktzeit",
+          "wert": 10,
+          "einheit": "min",
+          "toleranz": 0
+        },
+        {
+          "label": "Mindestzahl Stationen",
+          "wert": 3,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Rangwert A",
+          "wert": 18,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Ausgleichsverlust",
+          "wert": 4,
+          "einheit": "min",
+          "toleranz": 0
+        },
+        {
+          "label": "Linieneffizienz",
+          "wert": 86.7,
+          "einheit": "%",
+          "toleranz": 0.5
+        }
+      ]
+    },
+    {
+      "id": "a4-09",
+      "typ": "zuordnung",
+      "titel": "Rangwerte zuordnen",
+      "aufgabe": "Ordne jeder Verrichtung aus dem Folienbeispiel ihren Rangwert zu.",
+      "themen": [
+        "rangwertverfahren"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 79,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "A (4 min)",
+          "rechts": "18"
+        },
+        {
+          "links": "B (3 min)",
+          "rechts": "17"
+        },
+        {
+          "links": "C (5 min)",
+          "rechts": "14"
+        },
+        {
+          "links": "D (2 min)",
+          "rechts": "11"
+        },
+        {
+          "links": "E (4 min)",
+          "rechts": "9"
+        },
+        {
+          "links": "F (3 min)",
+          "rechts": "8"
+        },
+        {
+          "links": "G (2 min)",
+          "rechts": "5"
+        },
+        {
+          "links": "H (3 min)",
+          "rechts": "3"
+        }
+      ]
+    },
+    {
+      "id": "a4-10",
+      "typ": "rechnung",
+      "titel": "Austaktung (Variante)",
+      "aufgabe": "Eine Demontage besteht aus sechs Verrichtungen: P 3, Q 4, R 2, S 5, T 3, U 1 min. Vorrang: P→R, Q→R, R→S, R→T, S→U, T→U. Pro Schicht stehen 360 min zur Verfügung, gefordert sind 45 Stück. Bestimme Taktzeit, Mindestzahl der Stationen, Rangwerte und eine Zuordnung nach dem Rangwertverfahren.",
+      "themen": [
+        "rangwertverfahren",
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 79,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Zahlen frei gewählt nach dem Schema der Folien 79–80.",
+      "formeln": [
+        "taktzeit",
+        "linieneffizienz"
+      ],
+      "loesungsweg": [
+        "Taktzeit = 360 / 45 = 8 min",
+        "Σ = 18 min → mindestens ⌈2,25⌉ = 3 Stationen",
+        "Rangwerte: Q 4+2+5+3+1 = 15, P 3+11 = 14, R 2+9 = 11, S 5+1 = 6, T 3+1 = 4, U 1",
+        "Station 1: Q (4) + P (3) = 7 min (R passt nicht mehr: 9 > 8)",
+        "Station 2: R (2) + S (5) = 7 min (T passt nicht: 10 > 8)",
+        "Station 3: T (3) + U (1) = 4 min",
+        "Ausgleichsverlust = 1 + 1 + 4 = 6 min; Linieneffizienz = 18 / 24 = 75 %"
+      ],
+      "ergebnis": "Takt 8 min, 3 Stationen (7 · 7 · 4 min), Effizienz 75 %",
+      "antworten": [
+        {
+          "label": "Taktzeit",
+          "wert": 8,
+          "einheit": "min",
+          "toleranz": 0
+        },
+        {
+          "label": "Mindestzahl Stationen",
+          "wert": 3,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Rangwert Q",
+          "wert": 15,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Ausgleichsverlust",
+          "wert": 6,
+          "einheit": "min",
+          "toleranz": 0
+        },
+        {
+          "label": "Linieneffizienz",
+          "wert": 75,
+          "einheit": "%",
+          "toleranz": 0.5
+        }
+      ]
+    },
+    {
+      "id": "a4-11",
+      "typ": "rechnung",
+      "titel": "Kostenvergleich Montagesystem (Folienbeispiel)",
+      "aufgabe": "Einmalige Vorbereitung 50.000 € bei 10.000 Stück Gesamtmenge; Auftragswiederholkosten 300 € bei Losgröße 100; Ausführungskosten 12 € je Stück; Zusatzkosten 20.000 € je Periode bei 2.000 Stück je Periode. Wie hoch sind die Fertigungskosten je Stück?",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 85,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kostenvergleich-montage"
+      ],
+      "loesungsweg": [
+        "50.000 / 10.000 = 5 €",
+        "300 / 100 = 3 €",
+        "12 €",
+        "20.000 / 2.000 = 10 €",
+        "K_F = 5 + 3 + 12 + 10 = 30 € je Stück"
+      ],
+      "ergebnis": "K_F = 30 € je Stück",
+      "antworten": [
+        {
+          "label": "K_F",
+          "wert": 30,
+          "einheit": "€",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a4-12",
+      "typ": "zuordnung",
+      "titel": "Übung: Hauptgruppe nach DIN 8580 zuordnen",
+      "aufgabe": "Zu welcher Hauptgruppe gehört das Verfahren?",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 45,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Sägen",
+          "rechts": "Trennen (Spanen mit geometrisch bestimmter Schneide)"
+        },
+        {
+          "links": "Gießen",
+          "rechts": "Urformen (aus flüssigem Zustand)"
+        },
+        {
+          "links": "Lasergenerieren",
+          "rechts": "Urformen (aus pulverförmigem Zustand)"
+        },
+        {
+          "links": "Tiefziehen",
+          "rechts": "Umformen (Zugdruckumformen)"
+        },
+        {
+          "links": "Härten",
+          "rechts": "Stoffeigenschaft ändern (Wärmebehandeln)"
+        },
+        {
+          "links": "Lackieren",
+          "rechts": "Beschichten (aus flüssigem Zustand)"
+        },
+        {
+          "links": "Galvanisieren",
+          "rechts": "Beschichten (aus ionisiertem Zustand)"
+        },
+        {
+          "links": "Kleben",
+          "rechts": "Fügen (Stoffschluss)"
+        },
+        {
+          "links": "Reinigen",
+          "rechts": "Trennen (Reinigen)"
+        },
+        {
+          "links": "Schrauben lösen",
+          "rechts": "Trennen (Zerlegen)"
+        }
+      ]
+    },
+    {
+      "id": "a4-13",
+      "typ": "zuordnung",
+      "titel": "Trennen: Gruppen und Beispiele",
+      "aufgabe": "Ordne die Beispiele der Gruppe des Trennens zu.",
+      "themen": [
+        "din-8580"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 37,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "'Erodieren' als Beispiel für thermisches Abtragen ergänzt.",
+      "paare": [
+        {
+          "links": "Scherschneiden",
+          "rechts": "Zerteilen (DIN 8588)"
+        },
+        {
+          "links": "Drehen",
+          "rechts": "Spanen mit geometrisch bestimmter Schneide (DIN 8589)"
+        },
+        {
+          "links": "Honen",
+          "rechts": "Spanen mit geometrisch unbestimmter Schneide (DIN 8589)"
+        },
+        {
+          "links": "Erodieren (thermisch)",
+          "rechts": "Abtragen (DIN 8590)"
+        },
+        {
+          "links": "Schrauben lösen",
+          "rechts": "Zerlegen (DIN 8591)"
+        }
+      ]
+    },
+    {
+      "id": "a4-14",
+      "typ": "zuordnung",
+      "titel": "Problemtypen der Austaktung",
+      "aufgabe": "Ordne jedem Problemtyp zu, was gegeben und was gesucht ist.",
+      "themen": [
+        "leistungsabstimmung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 77,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "ALBP-F",
+          "rechts": "Stationszahl und Taktzeit gegeben – zulässige Verteilung gesucht"
+        },
+        {
+          "links": "ALBP-1",
+          "rechts": "Taktzeit gegeben – minimale Stationszahl"
+        },
+        {
+          "links": "ALBP-2",
+          "rechts": "Stationszahl gegeben – minimale Taktzeit"
+        },
+        {
+          "links": "ALBP-E",
+          "rechts": "Beides minimieren – maximale Linieneffizienz"
+        },
+        {
+          "links": "ALBP-G",
+          "rechts": "Variable Raten und Stationen – minimale Summe der Stillstandszeiten"
+        }
+      ]
+    },
+    {
+      "id": "a4-15",
+      "typ": "zuordnung",
+      "titel": "REFA-Zeitarten",
+      "aufgabe": "Ordne jedem Zeitbegriff seine Zusammensetzung zu.",
+      "themen": [
+        "zeitwirtschaft",
+        "vorgabezeit"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 51,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Auftragszeit T",
+          "rechts": "Rüstzeit t_r + Ausführungszeit t_a"
+        },
+        {
+          "links": "Ausführungszeit t_a",
+          "rechts": "Stückzahl m · Zeit je Einheit t_e"
+        },
+        {
+          "links": "Zeit je Einheit t_e",
+          "rechts": "Grundzeit + Erholungszeit + Verteilzeit"
+        },
+        {
+          "links": "Grundzeit t_g",
+          "rechts": "Hauptzeit + Nebenzeit"
+        },
+        {
+          "links": "Rüstzeit t_r",
+          "rechts": "Rüstgrund- + Rüsterholungs- + Rüstverteilzeit"
+        }
+      ]
+    },
+    {
+      "id": "a4-16",
+      "typ": "zuordnung",
+      "titel": "Methoden der Arbeitsplanung",
+      "aufgabe": "Ordne jeder Methode ihre Basis zu.",
+      "themen": [
+        "arbeitsplan"
+      ],
+      "lernziel": "lz4-4",
+      "folie": 60,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Wiederholplanung",
+          "rechts": "Gleicher Plan, nur Auftragsdaten aktualisieren"
+        },
+        {
+          "links": "Variantenplanung",
+          "rechts": "Standardarbeitsplan ausfüllen"
+        },
+        {
+          "links": "Anpassungsplanung",
+          "rechts": "Ähnlichen Plan kopieren und anpassen"
+        },
+        {
+          "links": "Neuplanung",
+          "rechts": "Mit Katalogen und Tabellen neu erstellen"
+        },
+        {
+          "links": "Änderungsplanung",
+          "rechts": "Bestehenden Plan bei Änderungen modifizieren"
+        }
+      ]
+    },
+    {
+      "id": "a4-17",
+      "typ": "zuordnung",
+      "titel": "Ausgleichsmechanismen",
+      "aufgabe": "Ordne jedem Mechanismus seine Wirkung zu.",
+      "themen": [
+        "ausgleichsmechanismen"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 82,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Springer",
+          "rechts": "Hoch qualifizierte, vielseitige Kräfte fangen absehbare Spitzen ab"
+        },
+        {
+          "links": "Puffer",
+          "rechts": "Entkoppeln die Linie und glätten die Auslastung"
+        },
+        {
+          "links": "Driftbereiche",
+          "rechts": "Lockern den starren Takt, wenn Folgeprodukte den Verlust aufholen"
+        },
+        {
+          "links": "Stationsübergreifende Montage",
+          "rechts": "Ein Werker begleitet das Produkt über mehrere Takte"
+        },
+        {
+          "links": "Reihenfolgebildung",
+          "rechts": "Ungünstige Produktfolgen vermeiden"
+        }
+      ]
+    },
+    {
+      "id": "a4-18",
+      "typ": "reihenfolge",
+      "titel": "Phasen nach Trommer",
+      "aufgabe": "Bringe die Phasen der Technologieplanung in die richtige Reihenfolge.",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 27,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Technologieketten",
+        "Fertigungsfolgen",
+        "Einzelprozesse"
+      ]
+    },
+    {
+      "id": "a4-19",
+      "typ": "reihenfolge",
+      "titel": "Technologiekette Welle (Alternative 1)",
+      "aufgabe": "Bringe die Schritte der ersten Technologiekette für die Welle in die richtige Reihenfolge.",
+      "themen": [
+        "technologiekette"
+      ],
+      "lernziel": "lz4-3",
+      "folie": 29,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Schmieden",
+        "Drehen",
+        "Härten",
+        "Schleifen"
+      ]
+    },
+    {
+      "id": "a4-20",
+      "typ": "reihenfolge",
+      "titel": "Ablauf der Montageplanung",
+      "aufgabe": "Bringe die Schritte in die richtige Reihenfolge.",
+      "themen": [
+        "montageplanung"
+      ],
+      "lernziel": "lz4-6",
+      "folie": 69,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Erzeugnisstruktur",
+        "Ablaufstruktur (Vorranggraph)",
+        "Daten (Vorgabezeiten)",
+        "Montagesystem"
+      ]
+    },
+    {
+      "id": "a4-21",
+      "typ": "wahr-falsch",
+      "titel": "Kurz geprüft (Folie 46)",
+      "aufgabe": "Entscheide, ob die Aussage zutrifft.",
+      "themen": [
+        "ziele-prozessplanung",
+        "technologiekette",
+        "din-8580"
+      ],
+      "lernziel": "lz4-1",
+      "folie": 46,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt nur die Fragen; Aussagen und Begründungen sind aus den Folien abgeleitet.",
+      "aussagen": [
+        {
+          "aussage": "Die Kostenminimierung ist das einzige der vier Ziele, das sich quantifizieren lässt.",
+          "korrekt": true,
+          "begruendung": "Folie 10 und 12."
+        },
+        {
+          "aussage": "Der Großteil der Kosten wird bei den Einzelprozessen festgelegt.",
+          "korrekt": false,
+          "begruendung": "Bei den Technologieketten am Anfang."
+        },
+        {
+          "aussage": "Nicht-wertschöpfende Schritte kommen erstmals in der Fertigungsfolge in den Plan.",
+          "korrekt": true,
+          "begruendung": "Folie 30."
+        },
+        {
+          "aussage": "Das Zerlegen gehört zur Hauptgruppe Fügen.",
+          "korrekt": false,
+          "begruendung": "Zerlegen gehört zum Trennen (DIN 8591)."
+        }
+      ]
+    },
+    {
+      "id": "a4-22",
+      "typ": "multiple-choice",
+      "titel": "Montageform für Versuchsaufbauten",
+      "aufgabe": "Welche Montageformen nennt die Folie als typisch für Versuchsaufbauten in der Halle?",
+      "themen": [
+        "montageformen"
+      ],
+      "lernziel": "lz4-7",
+      "folie": 72,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "optionen": [
+        "Baustellenmontage",
+        "Gruppenmontage",
+        "Taktstraßenmontage",
+        "Fließmontage"
+      ],
+      "korrekt": [
+        0,
+        1
+      ],
+      "erklaerung": "Folie 72: Versuchsaufbauten sind meist Baustellen- oder Gruppenmontage."
+    }
+  ]
+}
