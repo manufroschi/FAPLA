@@ -53,6 +53,11 @@ function Zuordnung({ a, fertig }: { a: Aufgabe; fertig: Fertig }) {
       <button onClick={pruefen} disabled={wahl.some((w) => !w)}>
         Prüfen
       </button>
+      {geprueft && (
+        <button className="leise" onClick={() => setGeprueft(false)}>
+          Lösung ausblenden
+        </button>
+      )}
     </div>
   );
 }
@@ -87,6 +92,11 @@ function MultipleChoice({ a, fertig }: { a: Aufgabe; fertig: Fertig }) {
       >
         Prüfen
       </button>
+      {geprueft && (
+        <button className="leise" onClick={() => setGeprueft(false)}>
+          Lösung ausblenden
+        </button>
+      )}
       {geprueft && a.erklaerung && <Html md={a.erklaerung} className="erklaerung" />}
     </div>
   );
@@ -132,6 +142,11 @@ function WahrFalsch({ a, fertig }: { a: Aufgabe; fertig: Fertig }) {
       >
         Prüfen
       </button>
+      {geprueft && (
+        <button className="leise" onClick={() => setGeprueft(false)}>
+          Lösung ausblenden
+        </button>
+      )}
     </div>
   );
 }
@@ -178,6 +193,11 @@ function Reihenfolge({ a, fertig }: { a: Aufgabe; fertig: Fertig }) {
       >
         Prüfen
       </button>
+      {geprueft && (
+        <button className="leise" onClick={() => setGeprueft(false)}>
+          Lösung ausblenden
+        </button>
+      )}
     </div>
   );
 }
@@ -206,9 +226,8 @@ function Offen({ a, fertig }: { a: Aufgabe; fertig: Fertig }) {
         </p>
       )}
       <textarea placeholder="Deine Lösung / Nebenrechnung …" value={notiz} onChange={(e) => setNotiz(e.target.value)} rows={3} />
-      {!offen ? (
-        <button onClick={() => setOffen(true)}>Lösung zeigen</button>
-      ) : (
+      <button onClick={() => setOffen((o) => !o)}>{offen ? 'Lösung ausblenden' : 'Lösung zeigen'}</button>
+      {offen && (
         <div className="loesung">
           {a.loesungsweg && a.loesungsweg.length > 0 && (
             <ol>
