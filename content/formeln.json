@@ -2050,5 +2050,67 @@
     "verwandt": [
       "anlaufkurve-potenz"
     ]
+  },
+  {
+    "id": "beleuchtungsstaerke",
+    "name": "Beleuchtungsstärke",
+    "kapitel": 8,
+    "abschnitt": "arbeitsumgebung",
+    "formel_text": "E = Φ / A  [lx];  Leuchtdichte L = I / A",
+    "formel_latex": "E=\\frac{\\Phi}{A}",
+    "variablen": [
+      {
+        "symbol": "E",
+        "bedeutung": "Beleuchtungsstärke",
+        "einheit": "lx"
+      },
+      {
+        "symbol": "Φ",
+        "bedeutung": "Lichtstrom",
+        "einheit": "lm"
+      },
+      {
+        "symbol": "A",
+        "bedeutung": "beleuchtete Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "I",
+        "bedeutung": "Lichtstärke",
+        "einheit": "cd"
+      }
+    ],
+    "hinweise": "Richtwerte: Verkehrswege/Sanitär 50–100 lx, Büro/Maschinen/Montage ca. 250–500 lx, Mess- und Prüfplätze 750–1000 lx.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 8.5.1.2",
+    "verwandt": [
+      "tagesexpositionspegel"
+    ]
+  },
+  {
+    "id": "grundflaechenzahl",
+    "name": "Grundflächenzahl (GRZ)",
+    "kapitel": 9,
+    "abschnitt": "einflussfaktoren-auf-das-gebaeude",
+    "formel_text": "GRZ = bebaute Fläche / Grundstücksfläche",
+    "formel_latex": "GRZ=\\frac{A_{bebaut}}{A_{Grundstück}}",
+    "variablen": [
+      {
+        "symbol": "A_bebaut",
+        "bedeutung": "bebaute Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "A_Grundstück",
+        "bedeutung": "Grundstücksfläche",
+        "einheit": "m²"
+      }
+    ],
+    "hinweise": "Legt die maximale Bebauungsdichte fest (Bebauungsplan); zusammen mit Geschossflächenzahl, Abstandsflächen, Baulinien und Baugrenzen.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 9.1.2.1",
+    "verwandt": [
+      "flaechennutzungsgrad"
+    ]
   }
 ]

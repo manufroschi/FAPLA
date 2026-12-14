@@ -141,7 +141,7 @@ Neuere Ansätze für mehr Änderungsflexibilität:
 **Licht:**
 
 - Bis zu 90 % der Informationen werden visuell aufgenommen; gute Beleuchtung senkt Fehler um 30–60 %.
-- Größen: Lichtstrom Φ [lm], Lichtstärke I [cd], **Beleuchtungsstärke E = Φ/A [lx]**, Leuchtdichte L = I/A, Reflexionsgrad.
+- Größen: Lichtstrom Φ [lm], Lichtstärke I [cd], **[Beleuchtungsstärke](#formel:beleuchtungsstaerke) E = Φ/A [lx]**, Leuchtdichte L = I/A, Reflexionsgrad.
 - Richtwerte: Verkehrswege, Sanitär 50–100 lx; Büro, Maschinen, Montage ca. 250–500 lx; Großraumbüro, Mess- und Prüfplätze 750–1000 lx.
 - Tageslicht nutzen (Blendschutz), Prüfplätze ans Fenster, Allgemeinbeleuchtung nie heller als die Arbeitsplatzbeleuchtung, flimmerfrei (mind. 75 Hz).
 

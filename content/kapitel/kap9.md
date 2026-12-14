@@ -58,7 +58,7 @@ Zuordnung zur Fabrikplanung: Vorplanung ≈ Grobplanung/Ideal- und Realplanung, 
 
 - Erwerbbarkeit, Erschließung, Bebaubarkeit, Umwelt (Altlasten, Immissionsschutz), Personalverfügbarkeit.
 - Baurecht: **Flächennutzungsplan** (Innen-/Außenbereich; Bauen im Außenbereich nur ausnahmsweise), **Bebauungsplan**, Gebietsart nach Baunutzungsverordnung (z. B. Gewerbe-, Industriegebiet).
-- **Grundflächenzahl** = bebaute Fläche / Grundstücksfläche, Geschossflächenzahl, Abstandsflächen (Landesbauordnung), Baugrenzen, Baulinien.
+- **[Grundflächenzahl](#formel:grundflaechenzahl)** = bebaute Fläche / Grundstücksfläche, Geschossflächenzahl, Abstandsflächen (Landesbauordnung), Baugrenzen, Baulinien.
 - Flächen für Lkw-Erschließung, Wenden und Anlieferung können einen großen Teil des Grundstücks beanspruchen.
 
 **Innere Faktoren:**
