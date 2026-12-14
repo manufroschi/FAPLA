@@ -4,7 +4,10 @@ import { istDemo } from './data';
 import Login from './pages/Login';
 import Sperre from './pages/Sperre';
 import ThemaSchalter from './thema';
+<<<<<<< HEAD
 import Tooltip from './components/Tooltip';
+=======
+>>>>>>> 00ac097625641f1ade23ef798a2c835db25e0bf7
 import Start from './pages/Start';
 import KapitelListe from './pages/KapitelListe';
 import KapitelSeite from './pages/KapitelSeite';
