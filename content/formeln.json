@@ -1673,5 +1673,382 @@
     "verwandt": [
       "kapitalwert"
     ]
+  },
+  {
+    "id": "logistikeffizienz",
+    "name": "Logistikeffizienz",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "Logistikeffizienz = Logistikleistung / Logistikkosten",
+    "formel_latex": "\\text{Logistikeffizienz}=\\frac{\\text{Logistikleistung}}{\\text{Logistikkosten}}",
+    "variablen": [
+      {
+        "symbol": "Logistikleistung",
+        "bedeutung": "Durchsatz, Durchlaufzeit, Termintreue",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Logistikkosten",
+        "bedeutung": "Bestandskosten und Betriebskosten",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Übergeordnete Kennzahl zur Bewertung einer Steuerungskonfiguration. Die Auslastung ist bewusst keine eigene Zielgröße.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.1",
+    "verwandt": [
+      "durchlaufzeit-auftrag",
+      "termintreue",
+      "durchsatz-toc"
+    ]
+  },
+  {
+    "id": "durchlaufzeit-auftrag",
+    "name": "Durchlaufzeit eines Auftrags",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "ZDA = TAE − TAB",
+    "formel_latex": "ZDA=T_{AE}-T_{AB}",
+    "variablen": [
+      {
+        "symbol": "ZDA",
+        "bedeutung": "Durchlaufzeit des Auftrags",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TAE",
+        "bedeutung": "Bearbeitungsende des Auftrags",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TAB",
+        "bedeutung": "Bearbeitungsanfang des Auftrags (Freigabe)",
+        "einheit": "BKT"
+      }
+    ],
+    "hinweise": "BKT = Betriebskalendertage. Kenngröße ist die mittlere Durchlaufzeit der in einem Zeitraum fertiggestellten Aufträge.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.2",
+    "verwandt": [
+      "logistikeffizienz"
+    ]
+  },
+  {
+    "id": "termintreue",
+    "name": "Termintreue",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "TT = Anzahl Aufträge mit TA_UG ≤ TA ≤ TA_OG / Anzahl Aufträge · 100 %",
+    "formel_latex": "TT=\\frac{AnzAuf\\ (TA_{UG}\\le TA\\le TA_{OG})}{AnzAuf}\\cdot 100\\,\\%",
+    "variablen": [
+      {
+        "symbol": "AnzAuf",
+        "bedeutung": "Anzahl Aufträge im Zeitraum",
+        "einheit": "–"
+      },
+      {
+        "symbol": "TA",
+        "bedeutung": "Terminabweichung",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TA_UG, TA_OG",
+        "bedeutung": "untere/obere Grenze der zulässigen Terminabweichung",
+        "einheit": "BKT"
+      }
+    ],
+    "hinweise": "Arten: Zugangs-, Abgangs-, relative Termintreue und Liefertreue (Kundenwunschtermin). Formel im Buch als Bild; hier aus dem Text rekonstruiert.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.3",
+    "verwandt": [
+      "logistikeffizienz",
+      "servicegrad"
+    ]
+  },
+  {
+    "id": "durchsatz-toc",
+    "name": "Durchsatz (Theory of Constraints)",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "Durchsatz = Nettoerlös − total variable Kosten der verkauften Produkte (je Zeitraum)",
+    "formel_latex": "D=E_{netto}-K_{var}",
+    "variablen": [
+      {
+        "symbol": "E_netto",
+        "bedeutung": "Nettoerlös der verkauften Produkte",
+        "einheit": "€"
+      },
+      {
+        "symbol": "K_var",
+        "bedeutung": "total variable Kosten (Material, Fremdbezug, Zölle, Transport)",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Nicht verkaufte Produkte zählen als Bestand. Direkte Löhne und Gemeinkosten sind keine variablen Kosten.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 7.3.1.3",
+    "verwandt": [
+      "logistikeffizienz"
+    ]
+  },
+  {
+    "id": "kapazitaetsflexibilitaet",
+    "name": "Kapazitätsflexibilität",
+    "kapitel": 7,
+    "abschnitt": "entkopplungsmechanismen",
+    "formel_text": "Kapazitätsflexibilität = min(Betriebsmittelflexibilität; Mitarbeiterflexibilität)",
+    "formel_latex": "KF=\\min(KF_{BM};\\,KF_{MA})",
+    "variablen": [
+      {
+        "symbol": "KF_BM",
+        "bedeutung": "Kapazitätsflexibilität der Betriebsmittel",
+        "einheit": "–"
+      },
+      {
+        "symbol": "KF_MA",
+        "bedeutung": "Kapazitätsflexibilität der Mitarbeitenden",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Formel als Text im Buch formuliert. Jede Anpassung braucht eine Retardationszeit.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 7.2.2.3",
+    "verwandt": []
+  },
+  {
+    "id": "flaechennutzungsgrad",
+    "name": "Flächennutzungsgrad",
+    "kapitel": 8,
+    "abschnitt": "8-3-flaechenbedarfsplanung",
+    "formel_text": "Flächennutzungsgrad [%] = genutzte Fläche [m²] / insgesamt verfügbare Fläche [m²] · 100",
+    "formel_latex": "FNG=\\frac{A_{genutzt}}{A_{gesamt}}\\cdot 100\\,\\%",
+    "variablen": [
+      {
+        "symbol": "A_genutzt",
+        "bedeutung": "genutzte Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "A_gesamt",
+        "bedeutung": "insgesamt verfügbare Fläche",
+        "einheit": "m²"
+      }
+    ],
+    "hinweise": "Bewertungskriterium für das Werkslayout; ungenutzte Fläche wird oft zur Abstellfläche.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.2",
+    "verwandt": [
+      "flaechenkennzahl",
+      "total-traffic"
+    ]
+  },
+  {
+    "id": "total-traffic",
+    "name": "Transportaufwand (Total traffic)",
+    "kapitel": 8,
+    "abschnitt": "8-6-risikobetrachtung-und-bewertung",
+    "formel_text": "Total traffic = Σᵢ Σⱼ dᵢⱼ · vᵢⱼ",
+    "formel_latex": "TT=\\sum_{i=1}^{N}\\sum_{j=1}^{N} d_{ij}\\,v_{ij}",
+    "variablen": [
+      {
+        "symbol": "dᵢⱼ",
+        "bedeutung": "Abstand zwischen Maschine i und j",
+        "einheit": "m"
+      },
+      {
+        "symbol": "vᵢⱼ",
+        "bedeutung": "Transportvolumen zwischen i und j",
+        "einheit": "z. B. Transporte/Periode"
+      },
+      {
+        "symbol": "N",
+        "bedeutung": "Anzahl der Maschinen",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Nach Afentakis et al. Im Buch wird dᵢⱼ für eine Ringanordnung als j − i bzw. N + j − i (für j < i) angegeben; Formel im Buch als Bild.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.3",
+    "verwandt": [
+      "flaechennutzungsgrad"
+    ]
+  },
+  {
+    "id": "tagesexpositionspegel",
+    "name": "Tages-Lärmexpositionspegel",
+    "kapitel": 8,
+    "abschnitt": "arbeitsumgebung",
+    "formel_text": "L_EX,8h = L_Aeq,T + 10 · lg(T / T_r)  dB(A),  T_r = 8 h",
+    "formel_latex": "L_{EX,8h}=L_{Aeq,T}+10\\,\\lg\\frac{T}{T_r}",
+    "variablen": [
+      {
+        "symbol": "L_Aeq,T",
+        "bedeutung": "zeitlicher Mittelwert des A-bewerteten Schalldruckpegels über T",
+        "einheit": "dB(A)"
+      },
+      {
+        "symbol": "T",
+        "bedeutung": "Expositionsdauer",
+        "einheit": "h"
+      },
+      {
+        "symbol": "T_r",
+        "bedeutung": "Bezugsdauer 8 h",
+        "einheit": "h"
+      }
+    ],
+    "hinweise": "Obere Auslöseschwelle 85 dB(A): Gehörschutz, Vorsorge, Lärmminderungsprogramm.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.1",
+    "verwandt": []
+  },
+  {
+    "id": "rlt-volumenstrom-schadstoff",
+    "name": "RLT-Volumenstrom aus Schadstoffbilanz",
+    "kapitel": 9,
+    "abschnitt": "raumlufttechnische-anlage",
+    "formel_text": "Bilanz: V̇_AU · C_AU + Ġ = V̇_AB · C_AB;  mit V̇_AU = V̇_AB = V̇ und C_AB = C_R:  V̇ = Ġ / (C_R − C_AU)",
+    "formel_latex": "\\dot V=\\frac{\\dot G}{C_R-C_{AU}}",
+    "variablen": [
+      {
+        "symbol": "V̇",
+        "bedeutung": "notwendiger Volumenstrom",
+        "einheit": "m³/h"
+      },
+      {
+        "symbol": "Ġ",
+        "bedeutung": "freigesetzter Schadstoffstrom",
+        "einheit": "mg/h"
+      },
+      {
+        "symbol": "C_R",
+        "bedeutung": "zulässige Raumluftkonzentration (AGW)",
+        "einheit": "mg/m³"
+      },
+      {
+        "symbol": "C_AU",
+        "bedeutung": "Konzentration der Außenluft (oft 0)",
+        "einheit": "mg/m³"
+      }
+    ],
+    "hinweise": "Formel 9.1 steht im Buch als Text; 9.2 ist ein Bild und hier aus 9.1 umgestellt (Mischlüftung, dichte Hülle). Es gilt der größere Volumenstrom aus Schadstoff- und Wärmelast.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formeln 9.1–9.2",
+    "verwandt": [
+      "rlt-volumenstrom-waerme"
+    ]
+  },
+  {
+    "id": "rlt-volumenstrom-waerme",
+    "name": "RLT-Volumenstrom aus Wärmelast",
+    "kapitel": 9,
+    "abschnitt": "raumlufttechnische-anlage",
+    "formel_text": "Δϑ = ϑ_AB − ϑ_ZU;  V̇ = Q̇_K / (c · ρ · Δϑ)",
+    "formel_latex": "\\dot V=\\frac{\\dot Q_K}{c\\,\\rho\\,\\Delta\\vartheta},\\quad \\Delta\\vartheta=\\vartheta_{AB}-\\vartheta_{ZU}",
+    "variablen": [
+      {
+        "symbol": "V̇",
+        "bedeutung": "Volumenstrom der RLT-Anlage",
+        "einheit": "m³/s"
+      },
+      {
+        "symbol": "Q̇_K",
+        "bedeutung": "Kühllast (innere Wärmelasten)",
+        "einheit": "W"
+      },
+      {
+        "symbol": "c",
+        "bedeutung": "spezifische Wärmekapazität der Luft",
+        "einheit": "J/(kg·K)"
+      },
+      {
+        "symbol": "ρ",
+        "bedeutung": "Dichte der Luft",
+        "einheit": "kg/m³"
+      },
+      {
+        "symbol": "Δϑ",
+        "bedeutung": "Temperaturdifferenz Abluft − Zuluft",
+        "einheit": "K"
+      }
+    ],
+    "hinweise": "Formeln im Buch als Bild; Variablenliste aus dem Buch, Zusammenhang daraus rekonstruiert. Wärmeabgabe je Person ca. 100–250 W (VDI 3802).",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formeln 9.3–9.4",
+    "verwandt": [
+      "rlt-volumenstrom-schadstoff"
+    ]
+  },
+  {
+    "id": "anlaufkurve-potenz",
+    "name": "Anlaufkurve als Potenzfunktion",
+    "kapitel": 10,
+    "abschnitt": "anlaufkurve",
+    "formel_text": "Yᵢ = α · xᵢ^β",
+    "formel_latex": "Y_i=\\alpha\\,x_i^{\\beta}",
+    "variablen": [
+      {
+        "symbol": "Yᵢ",
+        "bedeutung": "Outputmenge im Zeitraum i",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "xᵢ",
+        "bedeutung": "Anzahl Zeiträume nach Produktionsbeginn",
+        "einheit": "–"
+      },
+      {
+        "symbol": "α",
+        "bedeutung": "Output im ersten Zeitraum (Funktionswert bei x = 1)",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "β",
+        "bedeutung": "Anlaufexponent (Steigung)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "β aus vergangenen ähnlichen Anläufen schätzen; Steigung wächst mit α und β.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abb. 10.8",
+    "verwandt": [
+      "anlaufkurve-s"
+    ]
+  },
+  {
+    "id": "anlaufkurve-s",
+    "name": "Anlaufkurve als S-Funktion",
+    "kapitel": 10,
+    "abschnitt": "anlaufkurve",
+    "formel_text": "Bereich I: Yᵢ = α_I · (xᵢ + c)^β_I;  Bereich II: Yᵢ = α_II · xᵢ^β_II",
+    "formel_latex": "Y_i=\\alpha_I(x_i+c)^{\\beta_I}\\ \\text{(I)},\\qquad Y_i=\\alpha_{II}\\,x_i^{\\beta_{II}}\\ \\text{(II)}",
+    "variablen": [
+      {
+        "symbol": "c",
+        "bedeutung": "Konstante (bei Monaten 1–10)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "α_I",
+        "bedeutung": "Output im ersten Zeitraum",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "α_II",
+        "bedeutung": "Output im ersten Zeitraum von Bereich II",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "β_I, β_II",
+        "bedeutung": "Anlaufexponenten",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "In der Praxis typischer Verlauf (Stanford-Kurve): erst flach (Erprobung), dann steil (Lernen), dann Abflachen vor der Kammlinie.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abb. 10.9",
+    "verwandt": [
+      "anlaufkurve-potenz"
+    ]
   }
 ]

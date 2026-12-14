@@ -1181,5 +1181,555 @@
     "verwandt": [
       "investitionsrechnung"
     ]
+  },
+  {
+    "id": "produktionssteuerung",
+    "begriff": "Produktionssteuerung",
+    "kapitel": 7,
+    "abschnitt": "kapitel-7-gestaltung-der-produktionssteuerung",
+    "kurz": "Setzt die Vorgaben der Produktionsplanung trotz Störungen um: Auftragsveranlassung, -abwicklung und -überwachung; terminliche, mengenmäßige und kapazitive Zuordnung.",
+    "verwandt": [
+      "steuerungsaufgaben",
+      "logistikeffizienz",
+      "layoutplanung"
+    ]
+  },
+  {
+    "id": "rekonfiguration-steuerung",
+    "begriff": "Rekonfiguration der Steuerung",
+    "kapitel": 7,
+    "abschnitt": "7-1-prinzipien-zur-auslegung-der-produktionssteuerung",
+    "kurz": "Gezielte, radikale Änderung von Steuerungslogik und -konfiguration; ergänzt durch inkrementelle Anpassung im KVP. Ausdruck der Wandlungsfähigkeit.",
+    "verwandt": [
+      "wandlungsfaehigkeit",
+      "produktionssteuerung"
+    ]
+  },
+  {
+    "id": "synchronisation-stabilitaet",
+    "begriff": "Stabilität und Synchronisation",
+    "kapitel": 7,
+    "abschnitt": "stabilitaet-und-synchronisation",
+    "kurz": "Grundprinzipien der Steuerung: Stabilität durch Bedarfsglättung, Synchronisation über die Taktzeit; der Engpass gibt als Schrittmacher den Takt vor.",
+    "verwandt": [
+      "nivellierung",
+      "just-in-time",
+      "leistungsabstimmung"
+    ]
+  },
+  {
+    "id": "segmentierte-steuerung",
+    "begriff": "Segmentierte Steuerung",
+    "kapitel": 7,
+    "abschnitt": "segmentierte-steuerung",
+    "kurz": "Statt zentraler Steuerung der ganzen Fabrik eigene Steuerung je Segment; Datenkonsistenz an den Schnittstellen wichtig.",
+    "verwandt": [
+      "segmentierung",
+      "steuerungsabschnitte"
+    ]
+  },
+  {
+    "id": "push-pull-steuerung",
+    "begriff": "Push- und Pull-Steuerung (Steuerungsprinzip)",
+    "kapitel": 7,
+    "abschnitt": "push-und-pull-steuerung",
+    "kurz": "Push: antizipierend und zentral aus dem Plan über die Stückliste (MRP). Pull: reaktiv aus dem tatsächlichen Verbrauch (Kanban). In der Praxis hybrid.",
+    "verwandt": [
+      "push-pull",
+      "kanban",
+      "mrp"
+    ]
+  },
+  {
+    "id": "produktionskennlinien",
+    "begriff": "Produktionskennlinien / Betriebspunkt",
+    "kapitel": 7,
+    "abschnitt": "7-2-konfiguration-der-produktionssteuerung",
+    "kurz": "Nach Wiendahl/Nyhuis: Wahl eines Zielbestands als Betriebspunkt legt Auslastung und Durchlaufzeit fest; die Steuerung muss diesen Punkt halten.",
+    "verwandt": [
+      "logistische-kenngroessen",
+      "conwip"
+    ]
+  },
+  {
+    "id": "wertstromanalyse",
+    "begriff": "Wertstromanalyse",
+    "kapitel": 7,
+    "abschnitt": "wertstromanalyse",
+    "kurz": "Abbildung von Material- und Informationsfluss einer Produktfamilie mit Prozess- und Datenkästen, Bestandsdreiecken (Reichweite) und Zeitlinie.",
+    "verwandt": [
+      "steuerungsabschnitte",
+      "teilefamilien"
+    ]
+  },
+  {
+    "id": "steuerungsabschnitte",
+    "begriff": "Steuerungsabschnitte / Entkopplungspunkte",
+    "kapitel": 7,
+    "abschnitt": "steuerungsabschnitte",
+    "kurz": "Horizontale Gliederung der Produktion in Abschnitte mit eigener Steuerung; Kriterien: Kundenkopplungspunkt, Prozessstabilität, Prozesskommunalität, Losgrößenrestriktionen, organisatorische Schnittstellen, Engpässe.",
+    "verwandt": [
+      "kundenkopplungspunkt",
+      "entkopplungsmechanismen"
+    ]
+  },
+  {
+    "id": "kundenkopplungspunkt",
+    "begriff": "Kundenkopplungspunkt (KKP)",
+    "kapitel": 7,
+    "abschnitt": "steuerungsabschnitte",
+    "kurz": "Übergang von kundenanonymer (Lager-) zu kundenspezifischer (Auftrags-)Fertigung; Lage hängt von Lieferzeit/Durchlaufzeit und Variantenentstehung ab. Davor Kosten und Bestand, danach Durchlaufzeit und Liefertreue im Fokus.",
+    "verwandt": [
+      "steuerungsabschnitte",
+      "entkopplungsmechanismen",
+      "auftragserzeugung"
+    ]
+  },
+  {
+    "id": "entkopplungsmechanismen",
+    "begriff": "Entkopplungsmechanismen",
+    "kapitel": 7,
+    "abschnitt": "entkopplungsmechanismen",
+    "kurz": "Entkopplung durch Bestand (Lagerbestände), durch Kapazität (Kapazitätsflexibilität) oder zeitliche Puffer; nach dem KKP Kapazität bevorzugen.",
+    "verwandt": [
+      "kundenkopplungspunkt",
+      "sicherheitsbestand",
+      "bestandsarten"
+    ]
+  },
+  {
+    "id": "steuerungsaufgaben",
+    "begriff": "Kernaufgaben der Produktionssteuerung (Lödding)",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Auftragserzeugung (Plan-Zugang/-Abgang), Auftragsfreigabe (Ist-Zugang), Reihenfolgebildung (Ist-Reihenfolge), Kapazitätssteuerung (Ist-Abgang).",
+    "verwandt": [
+      "auftragserzeugung",
+      "auftragsfreigabe",
+      "reihenfolgebildung",
+      "kapazitaetssteuerung"
+    ]
+  },
+  {
+    "id": "auftragserzeugung",
+    "begriff": "Auftragserzeugung",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Übergang Planung → Steuerung: Bedarfe in Aufträge umwandeln (Durchlaufterminierung, Beschaffungsdisposition, Arbeitsplanzuordnung, Losgrößenbildung, Kapazitätsgrobplanung). Auftrags-, Lager- oder programmorientierte Fertigung.",
+    "verwandt": [
+      "steuerungsaufgaben",
+      "kundenkopplungspunkt"
+    ]
+  },
+  {
+    "id": "auftragsfreigabe",
+    "begriff": "Auftragsfreigabe",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Legt den Ist-Zugang fest. Kriterien: sofort, nach Plan-Starttermin, bestandsregelnd (z. B. ConWIP), belastungsorientiert.",
+    "verwandt": [
+      "conwip",
+      "steuerungsaufgaben"
+    ]
+  },
+  {
+    "id": "conwip",
+    "begriff": "ConWIP",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Bestandsregelnde Auftragsfreigabe: neuer Auftrag erst, wenn der Umlaufbestand eine Grenze unterschreitet; koppelt Ist-Zugang an Ist-Abgang und stabilisiert die Durchlaufzeit.",
+    "verwandt": [
+      "auftragsfreigabe",
+      "kanban"
+    ]
+  },
+  {
+    "id": "reihenfolgebildung",
+    "begriff": "Reihenfolgebildung",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Prioritätsregel für wartende Aufträge, z. B. FIFO, frühester Plan-Start/-Endtermin, KOZ, LOZ, geringster Restschlupf, rüstoptimal. Spielraum wächst mit dem Bestand.",
+    "verwandt": [
+      "steuerungsaufgaben"
+    ]
+  },
+  {
+    "id": "kapazitaetssteuerung",
+    "begriff": "Kapazitätssteuerung",
+    "kapitel": 7,
+    "abschnitt": "steuerungsaufgaben-nach-loedding",
+    "kurz": "Bestimmt den Ist-Abgang: leistungsmaximierend (Engpass voll versorgen) oder rückstandsregelnd (Rückstand = Plan-Abgang − Ist-Abgang minimieren).",
+    "verwandt": [
+      "steuerungsaufgaben",
+      "entkopplungsmechanismen"
+    ]
+  },
+  {
+    "id": "logistikeffizienz",
+    "begriff": "Logistikeffizienz",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "kurz": "Übergeordnete Kennzahl = Logistikleistung (Durchsatz, Durchlaufzeit, Termintreue) / Logistikkosten (Bestand, Betriebskosten). Auslastung ist keine eigene Zielgröße.",
+    "verwandt": [
+      "logistische-kenngroessen"
+    ]
+  },
+  {
+    "id": "logistische-kenngroessen",
+    "begriff": "Logistische Kenngrößen",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "kurz": "Bestand, Betriebskosten und Durchsatz (nach Theory of Constraints), Durchlaufzeit, Termintreue/Liefertreue.",
+    "verwandt": [
+      "logistikeffizienz",
+      "servicegrad-begriff"
+    ]
+  },
+  {
+    "id": "simulation-produktionssteuerung",
+    "begriff": "Simulation der Produktionssteuerung",
+    "kapitel": 7,
+    "abschnitt": "simulation",
+    "kurz": "Diskrete ereignisorientierte Simulation (DES) zur Entwicklung und Validierung von Steuerungsstrategien; strategische, taktische und operative Ebene; bildet begrenzte Kapazitäten ab.",
+    "verwandt": [
+      "logistikeffizienz"
+    ]
+  },
+  {
+    "id": "layoutplanung",
+    "begriff": "Layoutplanung",
+    "kapitel": 8,
+    "abschnitt": "kapitel-8-layoutplanung",
+    "kurz": "Umsetzung aller Planungsergebnisse in bauliche Strukturen: Materialfluss, Flächenbedarf, Grob- (Ideal/Real) und Feinlayout, Bewertung; meist iterativ.",
+    "verwandt": [
+      "layout-gestaltungsprinzipien",
+      "ideallayout-reallayout",
+      "gebaeudeplanung"
+    ]
+  },
+  {
+    "id": "layout-gestaltungsprinzipien",
+    "begriff": "Sieben Gestaltungsprinzipien (Lean Layout)",
+    "kapitel": 8,
+    "abschnitt": "8-1-prinzipien-der-layoutplanung",
+    "kurz": "Prozessfokussierung, Transport & Handling, Anlagenanordnung, Layoutrestriktionen, Standardisierung, Kommunikation, Transparenz (nach Eversheim).",
+    "verwandt": [
+      "layoutplanung"
+    ]
+  },
+  {
+    "id": "materialflussplanung",
+    "begriff": "Materialflussplanung",
+    "kapitel": 8,
+    "abschnitt": "8-2-materialflussplanung-und-betriebsmittelanordnung",
+    "kurz": "Ziele: richtungsorientierter Materialfluss (Vorwärtslauf, Wertzuwachs) und distanzminimale Anordnung; verkettet Bearbeitungs-, Bewegungs- und Lagerungsprozesse.",
+    "verwandt": [
+      "sankey-diagramm",
+      "affinitaetsmatrix",
+      "anordnungsverfahren"
+    ]
+  },
+  {
+    "id": "sankey-diagramm",
+    "begriff": "Sankey-Diagramm",
+    "kapitel": 8,
+    "abschnitt": "werkzeuge-der-materialflussplanung",
+    "kurz": "Transportintensitäten als mengenproportional dicke Pfeile; schneller Überblick, aber ohne räumliche Lage und bei vielen Beziehungen unübersichtlich.",
+    "verwandt": [
+      "materialflussplanung",
+      "affinitaetsmatrix"
+    ]
+  },
+  {
+    "id": "affinitaetsmatrix",
+    "begriff": "Affinitätsmatrix",
+    "kapitel": 8,
+    "abschnitt": "werkzeuge-der-materialflussplanung",
+    "kurz": "Qualitative Beziehungen zwischen Bereichen: + Nähe vorteilhaft, o kein Einfluss, − Bereiche stören sich.",
+    "verwandt": [
+      "materialflussplanung",
+      "sankey-diagramm"
+    ]
+  },
+  {
+    "id": "anordnungsverfahren",
+    "begriff": "Anordnungsverfahren",
+    "kapitel": 8,
+    "abschnitt": "anordnungsverfahren",
+    "kurz": "Mathematisch (analytisch, heuristisch: Aufbau-, Vertauschungsverfahren) und grafisch. Beispiele: Kreisverfahren (Schwerdtfeger), Dreiecksverfahren (Bloch/Schmigalla), CRAFT.",
+    "verwandt": [
+      "materialflussplanung",
+      "ideallayout-reallayout"
+    ]
+  },
+  {
+    "id": "flaechenarten",
+    "begriff": "Flächenarten",
+    "kapitel": 8,
+    "abschnitt": "flaechenarten",
+    "kurz": "Vier Ebenen: Grundstücksfläche, Gebäudefläche (Makro: Brutto-/Nettogrundriss), Bereichsfläche (Meso: Haupt-/Nebennutzfläche), Werkstattfläche (Mikro).",
+    "verwandt": [
+      "analogieschluss",
+      "layoutplanung"
+    ]
+  },
+  {
+    "id": "werksstrukturplan",
+    "begriff": "Werksstrukturplan",
+    "kapitel": 8,
+    "abschnitt": "werksstrukturplanung",
+    "kurz": "Besteht aus Werksstrukturlayout (Ist/Soll), Generalbebauungsplan (langfristiger Masterplan) und Organisationskonzept. Optimierungsgrößen: Flächen, Wege, Erweiterbarkeit.",
+    "verwandt": [
+      "layoutplanung",
+      "gebaeudeplanung"
+    ]
+  },
+  {
+    "id": "grundrissformen",
+    "begriff": "Grundrissformen",
+    "kapitel": 8,
+    "abschnitt": "grundrissformen",
+    "kurz": "I-Anordnung als Idealform, Ableitungen U, L, S, M (U besonders häufig); Ring-/Stern- und Kamm-/Fingeranordnung für modulare Montage.",
+    "verwandt": [
+      "raeumliche-grundformen",
+      "ideallayout-reallayout"
+    ]
+  },
+  {
+    "id": "ideallayout-reallayout",
+    "begriff": "Ideallayout und Reallayout",
+    "kapitel": 8,
+    "abschnitt": "ideal-und-reallayout",
+    "kurz": "Ideallayout: materialflussoptimal, ohne Restriktionen, als Blocklayout. Reallayout: Fortführung mit realen Restriktionen (Stützen, Fundamente, Medien, Tore), Auswahl einer Vorzugsvariante.",
+    "verwandt": [
+      "grundrissformen",
+      "anordnungsverfahren",
+      "layout-bewertungskriterien"
+    ]
+  },
+  {
+    "id": "arbeitsumgebung",
+    "begriff": "Arbeitsumgebung (Klima, Licht, Lärm)",
+    "kapitel": 8,
+    "abschnitt": "arbeitsumgebung",
+    "kurz": "Klima (PMV −0,5…+0,5, PPD ≤ 10 %), Licht (Montage ca. 250–500 lx, Prüfplätze 750–1000 lx), Lärm (85 dB(A) obere Auslöseschwelle).",
+    "verwandt": [
+      "golden-zone"
+    ]
+  },
+  {
+    "id": "golden-zone",
+    "begriff": "Golden Zone",
+    "kapitel": 8,
+    "abschnitt": "arbeitsplatzgestaltung",
+    "kurz": "Arbeitsplatz, an dem alles Benötigte unmittelbar erreichbar ist: keine vermeidbaren Wege, kein Transport, kein Warten; Analyse mit Spaghetti-Diagramm.",
+    "verwandt": [
+      "arbeitsumgebung",
+      "mtm"
+    ]
+  },
+  {
+    "id": "layout-bewertungskriterien",
+    "begriff": "Bewertungskriterien Layout",
+    "kapitel": 8,
+    "abschnitt": "8-6-risikobetrachtung-und-bewertung",
+    "kurz": "Bewertung per Nutzwertanalyse auf Werks-, Layout- und Arbeitsbereichsebene; wichtigstes Kriterium Materialfluss, dazu Flexibilität, Flächennutzung, Transparenz, Umsetzungsaufwand, Ergonomie.",
+    "verwandt": [
+      "nutzwertanalyse",
+      "paarweiser-vergleich"
+    ]
+  },
+  {
+    "id": "gebaeudeplanung",
+    "begriff": "Gebäudeplanung",
+    "kapitel": 9,
+    "abschnitt": "beteiligte-an-der-gebaeudeplanung",
+    "kurz": "Interdisziplinäre Planung des Fabrikgebäudes (Architektur, Tragwerk, Gebäudetechnik, Fachplaner) auf Basis des Layouts; frühe Festlegungen sind später kaum änderbar.",
+    "verwandt": [
+      "hoai-leistungsphasen",
+      "gebaeudetypologien",
+      "tga"
+    ]
+  },
+  {
+    "id": "hoai-leistungsphasen",
+    "begriff": "HOAI-Leistungsphasen",
+    "kapitel": 9,
+    "abschnitt": "beteiligte-an-der-gebaeudeplanung",
+    "kurz": "Neun Leistungsphasen: Grundlagenermittlung, Vorplanung, Entwurf, Genehmigung, Ausführungsplanung, Vorbereitung und Mitwirkung Vergabe, Objektüberwachung, Objektbetreuung; in der Fabrikplanung mit vorgeschalteter Zielplanung.",
+    "verwandt": [
+      "gebaeudeplanung",
+      "phasenorientiertes-vorgehen"
+    ]
+  },
+  {
+    "id": "gebaeude-einflussfaktoren",
+    "begriff": "Einflussfaktoren auf das Gebäude",
+    "kapitel": 9,
+    "abschnitt": "einflussfaktoren-auf-das-gebaeude",
+    "kurz": "Äußere (Standort, Baurecht: FNP, Bebauungsplan, Grundflächenzahl, Abstandsflächen) und innere Faktoren (hart: Logistik, Flexibilität; weich: Arbeitsplatzqualität, Kommunikation, Unternehmenskultur).",
+    "verwandt": [
+      "gebaeudeplanung",
+      "standortwahl"
+    ]
+  },
+  {
+    "id": "gebaeudetypologien",
+    "begriff": "Gebäudetypologien",
+    "kapitel": 9,
+    "abschnitt": "gebaeudekonzepte",
+    "kurz": "Campus, kompakter Rechteckbau, flächig-modulare (organisch wachsende) Struktur, axiale und zentrale Strukturen; Tragwerksraster bis 18 × 18 m wirtschaftlich.",
+    "verwandt": [
+      "gebaeudeplanung",
+      "wandlungsfaehigkeit"
+    ]
+  },
+  {
+    "id": "brandschutz",
+    "begriff": "Brandschutz im Industriebau",
+    "kapitel": 9,
+    "abschnitt": "brandschutz",
+    "kurz": "Nach Industriebaurichtlinie: baulich, anlagentechnisch, organisatorisch, abwehrend. Hauptgänge ≥ 2 m, nach max. 15 m erreichbar; Räume > 200 m² mit zwei Ausgängen; Rauchabschnitte ≤ 1600 m².",
+    "verwandt": [
+      "gebaeudeplanung",
+      "tga"
+    ]
+  },
+  {
+    "id": "tga",
+    "begriff": "Technische Gebäudeausrüstung (TGA)",
+    "kapitel": 9,
+    "abschnitt": "planung-der-gebaeudetechnischen-gewerke",
+    "kurz": "Sichert die Produktionsbedingungen: Raumklima, Qualitätskriterien der Luft, Prozessmedien, Brandschutz; zentrales Element ist die RLT-Anlage.",
+    "verwandt": [
+      "rlt-anlage",
+      "brandschutz"
+    ]
+  },
+  {
+    "id": "rlt-anlage",
+    "begriff": "Raumlufttechnische Anlage (RLT)",
+    "kapitel": 9,
+    "abschnitt": "raumlufttechnische-anlage",
+    "kurz": "Führt Schadstoff- und Wärmelasten ab; Volumenstrom = größter Wert aus Schadstoff-, Wärme- und Feuchtelast. Luftführung von unten nach oben oder seitlich bei hohen Lasten.",
+    "verwandt": [
+      "tga"
+    ]
+  },
+  {
+    "id": "anlaufmanagement",
+    "begriff": "Anlaufmanagement",
+    "kapitel": 10,
+    "abschnitt": "einordnung-in-die-fabrikplanung",
+    "kurz": "Unterstützungsfunktion parallel zur Fabrikplanung (Simultaneous Engineering): bewertet laufend den Reifegrad und führt das Produktionssystem vom ersten Teil bis zur stabilen Serie.",
+    "verwandt": [
+      "anlaufkurve",
+      "anlaufstufen",
+      "anlauf-spannungsfelder"
+    ]
+  },
+  {
+    "id": "anlauf-spannungsfelder",
+    "begriff": "Spannungsfelder im Anlauf",
+    "kapitel": 10,
+    "abschnitt": "spannungsfelder-im-anlauf",
+    "kurz": "Produktion vs. Erprobung, Instabilität des Systems, Abgleich lokaler und globaler Zielsysteme.",
+    "verwandt": [
+      "anlaufmanagement",
+      "anlauf-zielsystem"
+    ]
+  },
+  {
+    "id": "anlauf-einflussgroessen",
+    "begriff": "Einflussgrößen auf den Anlauf",
+    "kapitel": 10,
+    "abschnitt": "einflussgroessen-auf-den-anlauf",
+    "kurz": "Elf Faktoren: Vielfalt, Varianz, Neuheitsgrad, Dimensionierung, Automatisierungsgrad, Mitarbeiterqualifikation, Produktionsform, Verkettung, Losgröße, Wertschöpfungstiefe, Sprache/Kultur.",
+    "verwandt": [
+      "anlaufmanagement"
+    ]
+  },
+  {
+    "id": "anlaufkurve",
+    "begriff": "Anlaufkurve / Kammlinie",
+    "kapitel": 10,
+    "abschnitt": "anlaufkurve",
+    "kurz": "Produktionsvolumen je Zeitraum über die Anlaufzeit bis zur Kammlinie (geplante Normalproduktivität); als Potenzfunktion oder S-Kurve, begründet durch Lerneffekte.",
+    "verwandt": [
+      "anlaufstufen",
+      "anlaufmanagement"
+    ]
+  },
+  {
+    "id": "anlaufstufen",
+    "begriff": "Stufen des Produktionsanlaufs",
+    "kapitel": 10,
+    "abschnitt": "stufen-des-produktionsanlaufs",
+    "kurz": "Prototypenserie (Versuchswerkzeuge) → Vorserie → Nullserie (Serienwerkzeuge, Serienpersonal) → SOP → Produktionshochlauf bis zur Kammlinie.",
+    "verwandt": [
+      "anlaufkurve"
+    ]
+  },
+  {
+    "id": "anlauf-zielsystem",
+    "begriff": "Zielsystem im Anlauf (Zeugträger)",
+    "kapitel": 10,
+    "abschnitt": "zielsystem-im-anlauf",
+    "kurz": "Ergebnisebene (Termin: Time-to-market/-volume, Effektivität, Effizienz), Betriebsebene (erst Anlagenqualität, dann Menge, dann Organisation), Basisebene (Erfahrungswissen).",
+    "verwandt": [
+      "anlauf-spannungsfelder"
+    ]
+  },
+  {
+    "id": "produkteinfuehrung",
+    "begriff": "Produkteinführung",
+    "kapitel": 10,
+    "abschnitt": "produkteinfuehrung",
+    "kurz": "Varianten parallel, sukzessiv oder gestuft einführen; Produktwechsel als radikaler Wechsel, Blockumstellung oder Leertaktmethode.",
+    "verwandt": [
+      "anlaufmanagement"
+    ]
+  },
+  {
+    "id": "aenderungsmanagement",
+    "begriff": "Änderungsmanagement",
+    "kapitel": 10,
+    "abschnitt": "aenderungsmanagement",
+    "kurz": "Koordination technischer Änderungen in Planung, Ausführung und Absicherung; Ziel ist die Vorverlagerung, nicht die Minimierung von Änderungen; Eskalation in Stufen.",
+    "verwandt": [
+      "stoerungsmanagement-anlauf"
+    ]
+  },
+  {
+    "id": "stoerungsmanagement-anlauf",
+    "begriff": "Störungsmanagement im Anlauf",
+    "kapitel": 10,
+    "abschnitt": "stoerungsmanagement",
+    "kurz": "Externe und interne Störungen; Prävention, Antizipation, Ignoranz oder Reaktion (Um-/Neuplanung).",
+    "verwandt": [
+      "aenderungsmanagement"
+    ]
+  },
+  {
+    "id": "anlauf-qualifizierung",
+    "begriff": "Qualifizierung im Anlauf",
+    "kapitel": 10,
+    "abschnitt": "qualifizierung-und-wissensmanagement",
+    "kurz": "Multiplikatoren, Mentoring, Pilot-/Qualifizierungslinien, Sicherung von Erfahrungswissen; Trade-off Schulung vs. Output („lost sales“).",
+    "verwandt": [
+      "anlaufmanagement",
+      "personalbedarf"
+    ]
+  },
+  {
+    "id": "lieferantenintegration",
+    "begriff": "Lieferantenintegration",
+    "kapitel": 10,
+    "abschnitt": "logistik-im-produktionsanlauf",
+    "kurz": "Frühe Einbindung besonders von Werkzeug- und Anlagenlieferanten, da 50–70 % der Kosten in der Entwicklung festgelegt werden; nicht koordinierte, koordinierte oder gemeinsame F&E.",
+    "verwandt": [
+      "anlaufmanagement",
+      "make-or-buy"
+    ]
   }
 ]
