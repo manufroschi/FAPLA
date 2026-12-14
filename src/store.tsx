@@ -279,14 +279,27 @@ export function useStore(): Ctx {
   return c;
 }
 
-/** Phase-6-Logik: richtig → ein Fach weiter, falsch → zurück in Fach 1 */
-export function bewerteKarte(stand: KartenStand | undefined, richtig: boolean): KartenStand {
+/** Bewertungsstufen beim Lernen */
+export type Stufe = 'nicht' | 'unsicher' | 'gewusst' | 'leicht';
+export const STUFEN: { id: Stufe; text: string; taste: string; info: string }[] = [
+  { id: 'nicht', text: 'Nicht gewusst', taste: '1', info: 'zurück in Fach 1, heute noch einmal' },
+  { id: 'unsicher', text: 'Unsicher', taste: '2', info: 'bleibt im Fach, morgen wieder' },
+  { id: 'gewusst', text: 'Gewusst', taste: '3', info: 'ein Fach weiter' },
+  { id: 'leicht', text: 'Sehr leicht', taste: '4', info: 'zwei Fächer weiter' },
+];
+
+/** Phase-6-Logik mit vier Stufen. Neue Karten zählen als Fach 1. */
+export function bewerteKarte(stand: KartenStand | undefined, stufe: Stufe | boolean): KartenStand {
+  const st: Stufe = stufe === true ? 'gewusst' : stufe === false ? 'nicht' : stufe;
   const s = stand ?? { fach: 0, faellig: heute(), richtig: 0, falsch: 0 };
-  // Neue Karten zählen als Fach 1; gewusst = ein Fach weiter
-  const fach = richtig ? Math.min(ANZAHL_FAECHER, Math.max(1, s.fach) + 1) : 1;
+  const basis = Math.max(1, s.fach);
+  const fach =
+    st === 'nicht' ? 1 : st === 'unsicher' ? basis : Math.min(ANZAHL_FAECHER, basis + (st === 'leicht' ? 2 : 1));
+  const faellig = st === 'nicht' ? heute() : st === 'unsicher' ? plusTage(1) : plusTage(FACH_INTERVALL[fach]);
+  const richtig = st === 'gewusst' || st === 'leicht';
   return {
     fach,
-    faellig: richtig ? plusTage(FACH_INTERVALL[fach]) : heute(),
+    faellig,
     richtig: s.richtig + (richtig ? 1 : 0),
     falsch: s.falsch + (richtig ? 0 : 1),
     zuletzt: heute(),

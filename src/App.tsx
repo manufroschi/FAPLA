@@ -3,6 +3,7 @@ import { useStore } from './store';
 import { istDemo } from './data';
 import Login from './pages/Login';
 import Sperre from './pages/Sperre';
+import ThemaSchalter from './thema';
 import Start from './pages/Start';
 import KapitelListe from './pages/KapitelListe';
 import KapitelSeite from './pages/KapitelSeite';
@@ -33,8 +34,13 @@ const MENUE = [
 export default function App() {
   const { nutzer, abmelden, bereit, frei, cloud, sync } = useStore();
   if (!bereit) return <div className="login"><p className="unter">Lade …</p></div>;
-  if (!frei) return <Sperre />;
-  if (!nutzer) return <Login />;
+  if (!frei || !nutzer)
+    return (
+      <>
+        <ThemaSchalter className="thema-ecke" />
+        {!frei ? <Sperre /> : <Login />}
+      </>
+    );
   return (
     <div className="rahmen">
       <header className="kopf">
@@ -49,6 +55,7 @@ export default function App() {
           ))}
         </nav>
         <div className="wer">
+          <ThemaSchalter />
           <span className="avatar">{nutzer[0]}</span>
           {nutzer}
           {cloud && (
