@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "fabrikplanung",
+    "begriff": "Fabrikplanung",
+    "kapitel": 1,
+    "abschnitt": "1-1-grundlagen-der-fabrikplanung",
+    "kurz": "Gestaltung von Standort, Prozessen, Logistik, Ressourcen, Steuerung, Gebäude und Anlauf einer Fabrik; ein komplexes soziotechnisches System und eine Daueraufgabe.",
+    "verwandt": [
+      "planungsgrundfaelle",
+      "planungsdomaenen",
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "planungsanlass",
+    "begriff": "Planungsanlass",
+    "kapitel": 1,
+    "abschnitt": "planung-und-planungsanlass",
+    "kurz": "Diskrepanz zwischen Ist-Zustand der Fabrik und den inner- oder außerbetrieblichen Anforderungen; ihre Größe bestimmt Umfang und Planungsgrundfall.",
+    "verwandt": [
+      "planungsgrundfaelle"
+    ]
+  },
+  {
+    "id": "planungsgrundfaelle",
+    "begriff": "Planungsgrundfälle",
+    "kapitel": 1,
+    "abschnitt": "planungsgrundfaelle",
+    "kurz": "Neuplanung (Greenfield: Neubau) und Umplanung (Brownfield: Umgestaltung, Erweiterung, Rückbau, Revitalisierung).",
+    "verwandt": [
+      "planungsanlass",
+      "standortwahl"
+    ]
+  },
+  {
+    "id": "projektmanagement",
+    "begriff": "Projektmanagement in der Fabrikplanung",
+    "kapitel": 1,
+    "abschnitt": "projektcharakter-und-projektmanagement",
+    "kurz": "Projekt nach DIN 69901: einmalig, begrenzt, eigene Organisation; Phasen Definition, Planung, Durchführung, Abschluss.",
+    "verwandt": [
+      "planungsbeteiligte",
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "planungsbeteiligte",
+    "begriff": "Planungsbeteiligte",
+    "kapitel": 1,
+    "abschnitt": "planungsbeteiligte",
+    "kurz": "Kernteam (dauerhaft, je eine Person aus den wichtigsten Bereichen), erweitertes Team/Funktionsteams (Spezialisten), informiertes Umfeld.",
+    "verwandt": [
+      "projektmanagement"
+    ]
+  },
+  {
+    "id": "fabriklebenszyklus",
+    "begriff": "Lebenszyklus der Fabrik",
+    "kapitel": 1,
+    "abschnitt": "lebenszyklus-der-fabrik",
+    "kurz": "Fabrikelemente haben unterschiedlich lange Nutzungsdauern (Produkt kurz, Grundstück lang); Empfehlung: Fabrik als Produkt mit Lebenszyklus betrachten.",
+    "verwandt": [
+      "wandlungsbefaehiger"
+    ]
+  },
+  {
+    "id": "hierarchieebenen",
+    "begriff": "Planungstiefe (Hierarchieebenen)",
+    "kapitel": 1,
+    "abschnitt": "planungstiefe-fuenf-hierarchieebenen",
+    "kurz": "Wertschöpfungsnetzwerk, Fabrik, Bereich/Segment, Linie/Gruppe, Arbeitsplatz/Station.",
+    "verwandt": [
+      "segmentierung",
+      "make-or-buy"
+    ]
+  },
+  {
+    "id": "planungsdomaenen",
+    "begriff": "Planungsbreite und Planungsdomänen",
+    "kapitel": 1,
+    "abschnitt": "planungsbreite-und-planungsdomaenen",
+    "kurz": "Bündelung der vernetzten Planungsaufgaben in Domänen, die den Kapiteln 2–10 entsprechen.",
+    "verwandt": [
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "fabrik-als-system",
+    "begriff": "Fabrik als System",
+    "kapitel": 1,
+    "abschnitt": "die-fabrik-als-system",
+    "kurz": "Hierarchisches, funktionales und strukturales Systemkonzept (Würfelmodell); vier Grundfunktionen Bearbeiten, Transportieren, Lagern, Unterstützen.",
+    "verwandt": [
+      "fabrikobjekte"
+    ]
+  },
+  {
+    "id": "fabrikobjekte",
+    "begriff": "Objekte einer Fabrik",
+    "kapitel": 1,
+    "abschnitt": "objekte-einer-fabrik",
+    "kurz": "Ressourcen, Prozesse (direkt/indirekt) und Organisation; Wirkbeziehungen stofflich, energetisch, informationell, ökonomisch.",
+    "verwandt": [
+      "fabrik-als-system",
+      "ressourcenplanung"
+    ]
+  },
+  {
+    "id": "anforderungen-fabrikplanung",
+    "begriff": "Zehn Anforderungen an die Fabrikplanung",
+    "kapitel": 1,
+    "abschnitt": "aeussere-einfluesse-und-anforderungen-an-die-fabrikplanung",
+    "kurz": "Z. B. hohe Planungsgeschwindigkeit, unsichere Informationsbasis, permanente Planung, viele Beteiligte, partizipative Methoden.",
+    "verwandt": [
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "phasenorientiertes-vorgehen",
+    "begriff": "Phasenorientiertes Vorgehen",
+    "kapitel": 1,
+    "abschnitt": "phasenorientiertes-vorgehen",
+    "kurz": "Vorbereitung, Strukturplanung (ideal, dann real), Detailplanung, Ausführungsplanung/Ausführung; vom Groben zum Feinen.",
+    "verwandt": [
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "aachener-modell",
+    "begriff": "Aachener Modell der Fabrikplanung",
+    "kapitel": 1,
+    "abschnitt": "das-aachener-modell-der-fabrikplanung",
+    "kurz": "Planungsaufgaben in Modulen mit definierten Ein- und Ausgängen, vernetzt in einer Modullandkarte, agil gesteuert; Zirkelschlüsse über Startwerte auflösen.",
+    "verwandt": [
+      "phasenorientiertes-vorgehen",
+      "return-on-planning",
+      "bim"
+    ]
+  },
+  {
+    "id": "bim",
+    "begriff": "Building Information Modeling (BIM)",
+    "kapitel": 1,
+    "abschnitt": "digitale-methoden",
+    "kurz": "Kooperative Planungsmethode mit informationsangereichertem 3D-Gebäudemodell als zentraler Informationsquelle; Integrated Factory Modeling verbindet Fabrik- und Gebäudeplanung.",
+    "verwandt": [
+      "aachener-modell"
+    ]
+  },
+  {
+    "id": "return-on-planning",
+    "begriff": "Return on Planning",
+    "kapitel": 1,
+    "abschnitt": "return-on-planning",
+    "kurz": "Planungsrendite ROP = Planungsmehrwert / Planungskosten; ROP > 0 heißt, die Planung hat sich gelohnt.",
+    "verwandt": [
+      "aachener-modell",
+      "kapitalwert-begriff"
+    ]
+  },
+  {
+    "id": "strategieansaetze",
+    "begriff": "Strategische Ansätze",
+    "kapitel": 1,
+    "abschnitt": "strategie",
+    "kurz": "Markt-, ressourcen- und kompetenzorientierter Ansatz; Kernkompetenz: effizient, effektiv, nicht ersetzbar, nicht kopierbar.",
+    "verwandt": [
+      "kernkompetenz-portfolio",
+      "zielkonflikte"
+    ]
+  },
+  {
+    "id": "zielkonflikte",
+    "begriff": "Vier Zielkonflikte (Dichotomien)",
+    "kapitel": 1,
+    "abschnitt": "vier-zielkonflikte-dichotomien",
+    "kurz": "Flexibilität vs. Effizienz, Verfügbarkeit vs. Auslastung, Scope vs. Scale, Redundanz vs. Komplementarität.",
+    "verwandt": [
+      "positionierungsprofil",
+      "dimensionierung",
+      "wertschoepfungsverteilung"
+    ]
+  },
+  {
+    "id": "positionierungsprofil",
+    "begriff": "Positionierungsprofil",
+    "kapitel": 1,
+    "abschnitt": "vier-zielkonflikte-dichotomien",
+    "kurz": "Darstellung der bewussten Positionierung einer Fabrik in den vier Zielkonflikten, z. B. Werft vs. Golf-Fließband.",
+    "verwandt": [
+      "zielkonflikte"
+    ]
+  },
+  {
+    "id": "wandlungsfaehigkeit",
+    "begriff": "Wandlungsfähigkeit",
+    "kapitel": 1,
+    "abschnitt": "flexibilitaet-vs-wandlungsfaehigkeit",
+    "kurz": "Strukturelle Veränderungsfähigkeit über den Korridor hinaus (VDI 5201); Flexibilität wirkt nur innerhalb eines Korridors.",
+    "verwandt": [
+      "wandlungsbefaehiger",
+      "zielkonflikte"
+    ]
+  },
+  {
+    "id": "zielsystem",
+    "begriff": "Zielsystem der Fabrikplanung",
+    "kapitel": 1,
+    "abschnitt": "1-3-zielsystem-der-fabrikplanung",
+    "kurz": "Strategie, Positionierung, operative Ziele (Projekt, Anlauf, Betrieb) und Kultur.",
+    "verwandt": [
+      "zielkonflikte",
+      "return-on-planning"
+    ]
+  },
+  {
+    "id": "standortplanung",
+    "begriff": "Standortplanung",
+    "kapitel": 2,
+    "abschnitt": "kapitel-2-standortplanung",
+    "kurz": "Vorwegnahme der Entscheidung über Standorte, Verteilung und Struktur; umfasst Standortwahl und Standortstrukturplanung.",
+    "verwandt": [
+      "standortwahl",
+      "standortstrukturplanung"
+    ]
+  },
+  {
+    "id": "standortmotive",
+    "begriff": "Standortmotive",
+    "kapitel": 2,
+    "abschnitt": "standortmotive",
+    "kurz": "Absatz-, Kosten-/Erfolgs-, Beschaffungs- und sonstige Motive (z. B. Natural Hedging, Resilienz).",
+    "verwandt": [
+      "standortplanung"
+    ]
+  },
+  {
+    "id": "direktinvestition",
+    "begriff": "Direktinvestition",
+    "kapitel": 2,
+    "abschnitt": "direktinvestitionen",
+    "kurz": "Grenzüberschreitende Investition mit Kontrolle (ab 10 % Anteile); vertikal (Prozessteile verlagern) oder horizontal (ganzer Prozess zusätzlich).",
+    "verwandt": [
+      "offshoring"
+    ]
+  },
+  {
+    "id": "offshoring",
+    "begriff": "Offshoring",
+    "kapitel": 2,
+    "abschnitt": "erklaerungsansaetze",
+    "kurz": "Verlagerung von Tätigkeiten ins Ausland (Outsourcing an Fremde oder Insourcing an eigene Standorte); partial oder full, Modularisierung begünstigt Full Offshoring.",
+    "verwandt": [
+      "direktinvestition",
+      "make-or-buy"
+    ]
+  },
+  {
+    "id": "standortstrukturplanung",
+    "begriff": "Standortstrukturplanung",
+    "kapitel": 2,
+    "abschnitt": "2-2-standortstrukturplanung",
+    "kurz": "Legt Rolle der Standorte und Verteilung der Wertschöpfung im Netzwerk fest.",
+    "verwandt": [
+      "wertschoepfungsverteilung",
+      "make-or-buy"
+    ]
+  },
+  {
+    "id": "wertschoepfungsdimensionen",
+    "begriff": "Leistungstiefe, -breite, -intensität",
+    "kapitel": 2,
+    "abschnitt": "drei-dimensionen-der-wertschoepfung",
+    "kurz": "Wertschöpfungsstufen (Fertigungstiefe), Programmbreite und Stückzahl; zusammen die Betriebsgröße.",
+    "verwandt": [
+      "wertschoepfungsverteilung"
+    ]
+  },
+  {
+    "id": "wertschoepfungsverteilung",
+    "begriff": "Mengen-, Arten-, Prozessteilung",
+    "kapitel": 2,
+    "abschnitt": "formen-der-wertschoepfungsverteilung",
+    "kurz": "Standorte unterscheiden sich nach Menge, Programm (Renner-/Exotenwerk) oder Prozessstufe; komplementär oder redundant.",
+    "verwandt": [
+      "wertschoepfungsdimensionen",
+      "renner-exoten",
+      "zielkonflikte"
+    ]
+  },
+  {
+    "id": "make-or-buy",
+    "begriff": "Make-or-Buy-Entscheidung",
+    "kapitel": 2,
+    "abschnitt": "make-or-buy",
+    "kurz": "Erst strategisch, dann wirtschaftlich (z. B. Nutzschwellenanalyse), dann kooperative Aspekte prüfen; Koordination über Hierarchie, Netzwerk oder Markt.",
+    "verwandt": [
+      "nutzschwellenanalyse",
+      "kernkompetenz-portfolio"
+    ]
+  },
+  {
+    "id": "nutzschwellenanalyse",
+    "begriff": "Nutzschwellenanalyse",
+    "kapitel": 2,
+    "abschnitt": "make-or-buy",
+    "kurz": "Break-even zwischen Bereitstellungsalternativen, z. B. kritische Menge zwischen Eigenfertigung und Fremdbezug.",
+    "verwandt": [
+      "make-or-buy"
+    ]
+  },
+  {
+    "id": "standortwahl",
+    "begriff": "Standortwahl",
+    "kapitel": 2,
+    "abschnitt": "2-3-standortwahl",
+    "kurz": "Auswahl eines geografischen Standorts: Anforderungsprofil und Standortprofil abgleichen, Grob- und Feinauswahl, Rangfolge.",
+    "verwandt": [
+      "standortanforderungsprofil",
+      "standortfaktoren",
+      "nutzwertanalyse"
+    ]
+  },
+  {
+    "id": "standortanforderungsprofil",
+    "begriff": "Standortanforderungsprofil",
+    "kapitel": 2,
+    "abschnitt": "standortanforderungsprofil",
+    "kurz": "Soll-Profil aller relevanten Standortmerkmale, bewertet als Fest-, Mindest- oder Wunschforderung.",
+    "verwandt": [
+      "forderungsarten",
+      "standortfaktoren"
+    ]
+  },
+  {
+    "id": "forderungsarten",
+    "begriff": "Fest-, Mindest-, Wunschforderung",
+    "kapitel": 2,
+    "abschnitt": "standortanforderungsprofil",
+    "kurz": "Festforderung muss erfüllt sein (K.-o.), Mindestforderung ab Schwellenwert (darunter K.-o.), Wunschforderung verhandelbar.",
+    "verwandt": [
+      "standortanforderungsprofil"
+    ]
+  },
+  {
+    "id": "standortfaktoren",
+    "begriff": "Standortprofil und Standortfaktoren",
+    "kapitel": 2,
+    "abschnitt": "standortprofil-und-standortfaktoren",
+    "kurz": "Neutrales Ist-Profil eines Standorts über globale, regionale und lokale Standortfaktoren.",
+    "verwandt": [
+      "standortanforderungsprofil"
+    ]
+  },
+  {
+    "id": "grob-feinauswahl",
+    "begriff": "Vor-, Grob- und Feinauswahl",
+    "kapitel": 2,
+    "abschnitt": "vorauswahl-grobauswahl-feinauswahl",
+    "kurz": "Long-List (10–20) → K.-o.-Prüfung → Short-List (4–6) → Bewertung → Rangfolge.",
+    "verwandt": [
+      "nutzwertanalyse",
+      "forderungsarten"
+    ]
+  },
+  {
+    "id": "nutzwertanalyse",
+    "begriff": "Nutzwertanalyse",
+    "kapitel": 2,
+    "abschnitt": "feinauswahl-mit-der-nutzwertanalyse",
+    "kurz": "Multikriterielle Bewertung: Nutzwert = Σ Gewicht × Erfüllungsgrad; Gewichte per paarweisem Vergleich; immer mit Sensitivitätsprüfung.",
+    "verwandt": [
+      "grob-feinauswahl",
+      "argumentenbilanz"
+    ]
+  },
+  {
+    "id": "paarweiser-vergleich",
+    "begriff": "Paarweiser Vergleich",
+    "kapitel": 2,
+    "abschnitt": "feinauswahl-mit-der-nutzwertanalyse",
+    "kurz": "Gewichtung: jedes Kriterium mit jedem vergleichen (2/1/0 Punkte), Gewicht = Zeilensumme / Gesamtsumme.",
+    "verwandt": [
+      "nutzwertanalyse"
+    ]
+  },
+  {
+    "id": "sensitivitaetsanalyse",
+    "begriff": "Sensitivitätsanalyse",
+    "kapitel": 2,
+    "abschnitt": "feinauswahl-mit-der-nutzwertanalyse",
+    "kurz": "Prüft, wie stabil eine Rangfolge oder ein Ergebnis bei veränderten Gewichten bzw. Eingangsgrößen ist.",
+    "verwandt": [
+      "nutzwertanalyse",
+      "investitionsrechnung"
+    ]
+  },
+  {
+    "id": "bewertungsmethoden",
+    "begriff": "Bewertungsmethoden (qualitativ, quantitativ, kombiniert)",
+    "kapitel": 2,
+    "abschnitt": "2-4-bewertungsmethoden",
+    "kurz": "Qualitativ: Portfolios, SWOT, Argumentenbilanz, NWA; quantitativ: Investitionsrechnung, Nutzschwelle, Entscheidungsbaum; kombiniert: Kosten-Nutzen-Portfolio.",
+    "verwandt": [
+      "nutzwertanalyse",
+      "investitionsrechnung"
+    ]
+  },
+  {
+    "id": "kernkompetenz-portfolio",
+    "begriff": "Kernkompetenz-Portfolio",
+    "kapitel": 2,
+    "abschnitt": "qualitative-methoden",
+    "kurz": "Kompetenzstärke × Marktattraktivität → Entwickeln, Nutzen, Outsourcen, Übertragen.",
+    "verwandt": [
+      "make-or-buy",
+      "strategieansaetze"
+    ]
+  },
+  {
+    "id": "swot-analyse",
+    "begriff": "SWOT-Analyse",
+    "kapitel": 2,
+    "abschnitt": "qualitative-methoden",
+    "kurz": "Stärken/Schwächen × Chancen/Risiken → SO-, ST-, WO-, WT-Strategien.",
+    "verwandt": [
+      "argumentenbilanz"
+    ]
+  },
+  {
+    "id": "argumentenbilanz",
+    "begriff": "Argumentenbilanz",
+    "kapitel": 2,
+    "abschnitt": "qualitative-methoden",
+    "kurz": "Vor- und Nachteile gegenüberstellen; einfach und transparent, aber ohne Gewichtung – ergänzend zur Nutzwertanalyse.",
+    "verwandt": [
+      "nutzwertanalyse",
+      "swot-analyse"
+    ]
+  },
+  {
+    "id": "profilmethode",
+    "begriff": "Profilmethode",
+    "kapitel": 2,
+    "abschnitt": "qualitative-methoden",
+    "kurz": "Vergleich von Alternativen mit einem Idealprofil, z. B. über die euklidische Distanz.",
+    "verwandt": [
+      "nutzwertanalyse"
+    ]
+  },
+  {
+    "id": "entscheidungsbaum",
+    "begriff": "Entscheidungsbaum",
+    "kapitel": 2,
+    "abschnitt": "quantitative-methoden",
+    "kurz": "Bewertet Alternativen über Erwartungswerte bei unsicheren Ereignissen mit Wahrscheinlichkeiten.",
+    "verwandt": [
+      "bewertungsmethoden"
+    ]
+  },
+  {
+    "id": "dimensionierung",
+    "begriff": "Dimensionierung",
+    "kapitel": 3,
+    "abschnitt": "kapitel-3-dimensionierung-und-strukturierung",
+    "kurz": "Bestimmung der Ressourcen (Betriebsmittel, Personal, Fläche) für ein Produktionsprogramm – als Korridor, nicht als Punktwert.",
+    "verwandt": [
+      "strukturierung",
+      "kapazitaetsbedarf",
+      "produktionsprogramm"
+    ]
+  },
+  {
+    "id": "strukturierung",
+    "begriff": "Strukturierung",
+    "kapitel": 3,
+    "abschnitt": "kapitel-3-dimensionierung-und-strukturierung",
+    "kurz": "Ordnung der Funktionseinheiten und ihrer Beziehungen; Ergebnis: Segmente, Organisationsform, Grundstruktur.",
+    "verwandt": [
+      "dimensionierung",
+      "segmentierung"
+    ]
+  },
+  {
+    "id": "raeumliche-grundformen",
+    "begriff": "Räumliche Grundformen (Spine, U, Ring)",
+    "kapitel": 3,
+    "abschnitt": "organisatorische-und-raeumliche-struktur",
+    "kurz": "Spine (Achse, gut erweiterbar), U-Form (Ein-/Ausgang auf einer Seite), Ring-Form (Fluss um einen Kern).",
+    "verwandt": [
+      "strukturierung"
+    ]
+  },
+  {
+    "id": "statische-dynamische-dimensionierung",
+    "begriff": "Statische und dynamische Dimensionierung",
+    "kapitel": 3,
+    "abschnitt": "statisch-oder-dynamisch-dimensionieren",
+    "kurz": "Statisch: gleichmäßige Belastung angenommen, für grobe Auslegung; dynamisch: Belastungsschwankungen, für genaue Auslegung.",
+    "verwandt": [
+      "dimensionierung"
+    ]
+  },
+  {
+    "id": "produktionsprogramm",
+    "begriff": "Produktionsprogramm",
+    "kapitel": 3,
+    "abschnitt": "3-2-produktionsprogramm",
+    "kurz": "Art, Menge und Zeitpunkt der zu fertigenden Erzeugnisse in einem Planungszeitraum; unter Unsicherheit als Stückzahlkorridor.",
+    "verwandt": [
+      "stueckzahlkorridor",
+      "bedarfsermittlung"
+    ]
+  },
+  {
+    "id": "stueckzahlkorridor",
+    "begriff": "Stückzahlkorridor und Szenarien",
+    "kapitel": 3,
+    "abschnitt": "planen-unter-unsicherheit",
+    "kurz": "Obere und untere Absatzgrenze je Produktgruppe statt Punktprognose; gibt den Handlungsspielraum der Fabrik vor.",
+    "verwandt": [
+      "produktionsprogramm",
+      "wandlungsbefaehiger"
+    ]
+  },
+  {
+    "id": "bedarfsermittlung",
+    "begriff": "Bedarfsermittlung",
+    "kapitel": 3,
+    "abschnitt": "bedarfsermittlung",
+    "kurz": "Deterministisch (Aufträge, Stücklisten), heuristisch (Erfahrung) oder stochastisch (Prognose aus Vergangenheitswerten).",
+    "verwandt": [
+      "mrp",
+      "produktionsprogramm"
+    ]
+  },
+  {
+    "id": "primaer-sekundaerbedarf",
+    "begriff": "Primär- und Sekundärbedarf",
+    "kapitel": 3,
+    "abschnitt": "bedarfsermittlung",
+    "kurz": "Primärbedarf: verkaufsfähige Produkte und Ersatzteile; Sekundärbedarf: Rohteile und Zwischenprodukte aus der Stücklistenauflösung.",
+    "verwandt": [
+      "mrp",
+      "bedarfsermittlung"
+    ]
+  },
+  {
+    "id": "abc-analyse",
+    "begriff": "ABC-Analyse",
+    "kapitel": 3,
+    "abschnitt": "abc-und-xyz-analyse",
+    "kurz": "Klassifizierung nach Mengen- oder Wertanteil: A ≈ 20 % der Artikel mit ≈ 80 % Anteil, B ≈ 30 %/15 %, C ≈ 50 %/5 %.",
+    "verwandt": [
+      "xyz-analyse",
+      "referenzspektrum"
+    ]
+  },
+  {
+    "id": "xyz-analyse",
+    "begriff": "XYZ-Analyse",
+    "kapitel": 3,
+    "abschnitt": "abc-und-xyz-analyse",
+    "kurz": "Klassifizierung nach Prognostizierbarkeit des Bedarfs (Variationskoeffizient): X gleichmäßig, Y schwankend, Z sporadisch.",
+    "verwandt": [
+      "abc-analyse"
+    ]
+  },
+  {
+    "id": "referenzspektrum",
+    "begriff": "Referenzprodukte und Referenzspektrum",
+    "kapitel": 3,
+    "abschnitt": "teilegruppen-und-referenzspektrum",
+    "kurz": "Je Teilegruppe ein (meist A-X-)Referenzteil, auf das das Gruppenvolumen hochgerechnet wird – Basis der Dimensionierung.",
+    "verwandt": [
+      "abc-analyse",
+      "teilefamilien"
+    ]
+  },
+  {
+    "id": "kapazitaetsbedarf",
+    "begriff": "Kapazitätsbedarf",
+    "kapitel": 3,
+    "abschnitt": "3-3-kapazitaetsbedarfsplanung",
+    "kurz": "Bedarf an Betriebsmitteln, Personal und Fläche; Bilanz Bestand gegen Bedarf (Unter-/Überdeckung).",
+    "verwandt": [
+      "dimensionierung",
+      "personalbedarf"
+    ]
+  },
+  {
+    "id": "analogieschluss",
+    "begriff": "Analogieschluss",
+    "kapitel": 3,
+    "abschnitt": "drei-arten-von-kapazitaetsbedarf",
+    "kurz": "Übertragung von Erfahrungswerten ähnlicher Spektren bei ähnlichen Rahmenbedingungen, ggf. mit Korrekturfaktor.",
+    "verwandt": [
+      "kapazitaetsbedarf"
+    ]
+  },
+  {
+    "id": "ausbaustufen",
+    "begriff": "Ausbaustufen",
+    "kapitel": 3,
+    "abschnitt": "drei-arten-von-kapazitaetsbedarf",
+    "kurz": "Betriebsmittel in Ausbaustufen vorsehen; Infrastruktur (Verkehrswege, Hauptleitungen) dagegen langfristig dimensionieren.",
+    "verwandt": [
+      "kapazitaetsbedarf",
+      "wandlungsbefaehiger"
+    ]
+  },
+  {
+    "id": "mtm",
+    "begriff": "MTM (Methods-Time Measurement)",
+    "kapitel": 3,
+    "abschnitt": "kapazitaetsbedarf-berechnen-drei-schritte",
+    "kurz": "System vorbestimmter Zeiten: manuelle Abläufe in Grundbewegungen mit Normzeitwerten (TMU) gliedern; ohne Beobachtung im Planungsstadium nutzbar.",
+    "verwandt": [
+      "vorgabezeit"
+    ]
+  },
+  {
+    "id": "profilabgleich",
+    "begriff": "Bearbeitungs- und Maschinenprofil",
+    "kapitel": 3,
+    "abschnitt": "kapazitaetsbedarf-berechnen-drei-schritte",
+    "kurz": "Abgleich der Anforderungen des Bauteils mit den Fähigkeiten der Maschine, bevor die Kapazität gerechnet wird.",
+    "verwandt": [
+      "kapazitaetsbedarf"
+    ]
+  },
+  {
+    "id": "segmentierung",
+    "begriff": "Segmentierung",
+    "kapitel": 3,
+    "abschnitt": "3-4-segmentierung",
+    "kurz": "Bildung produktorientierter, weitgehend autonomer Einheiten („Fabrik in der Fabrik“), vertikal nach Produktgruppen oder horizontal nach Stufen.",
+    "verwandt": [
+      "renner-exoten",
+      "strukturierung"
+    ]
+  },
+  {
+    "id": "renner-exoten",
+    "begriff": "Renner- und Exotenfertigung",
+    "kapitel": 3,
+    "abschnitt": "3-4-segmentierung",
+    "kurz": "Rennersystem für konstant hohe Stückzahlen (effizient), Exotensystem für geringe, schwankende Stückzahlen (flexibel).",
+    "verwandt": [
+      "segmentierung",
+      "abc-analyse"
+    ]
+  },
+  {
+    "id": "cost-profit-center",
+    "begriff": "Cost-Center und Profit-Center",
+    "kapitel": 3,
+    "abschnitt": "vier-merkmale-von-segmenten",
+    "kurz": "Cost-Center: Produkte nur intern, Kostenverantwortung; Profit-Center: Produkte an den Markt, Ergebnisverantwortung.",
+    "verwandt": [
+      "segmentierung"
+    ]
+  },
+  {
+    "id": "gestaltungsprinzipien-segmente",
+    "begriff": "Gestaltungsprinzipien der Segmentierung",
+    "kapitel": 3,
+    "abschnitt": "sechs-gestaltungsprinzipien",
+    "kurz": "Flussoptimierung, räumliche Konzentration, selbststeuernde Regelkreise, Komplettbearbeitung, Entkopplung Mensch–Maschine, Teamorientierung.",
+    "verwandt": [
+      "segmentierung",
+      "kanban"
+    ]
+  },
+  {
+    "id": "fertigungsformen",
+    "begriff": "Fertigungsformen",
+    "kapitel": 3,
+    "abschnitt": "fuenf-fertigungsformen",
+    "kurz": "Punkt-, Werkstatt-, Gruppen-, Reihen- und Fließfertigung.",
+    "verwandt": [
+      "montageformen",
+      "kooperationsgrad"
+    ]
+  },
+  {
+    "id": "montageformen",
+    "begriff": "Montageformen",
+    "kapitel": 3,
+    "abschnitt": "fuenf-montageformen",
+    "kurz": "Baustellen-, Einzelplatz-, Reihen-, Fließ- und Taktstraßenmontage.",
+    "verwandt": [
+      "fertigungsformen",
+      "montageplanung"
+    ]
+  },
+  {
+    "id": "kooperationsgrad",
+    "begriff": "Kooperationsgrad nach Schmigalla",
+    "kapitel": 3,
+    "abschnitt": "auswahl",
+    "kurz": "κ = Σ kᵢ / m; niedrig → Reihenstruktur, mittel → Gruppenstruktur, hoch → Werkstattstruktur.",
+    "verwandt": [
+      "fertigungsformen"
+    ]
+  },
+  {
+    "id": "wandlungsbefaehiger",
+    "begriff": "Wandlungsbefähiger",
+    "kapitel": 3,
+    "abschnitt": "3-6-bewertung",
+    "kurz": "Universalität, Mobilität, Skalierbarkeit, Modularität, Kompatibilität – Wandlungsfähigkeit muss bewusst gekauft werden.",
+    "verwandt": [
+      "wandlungsfaehigkeit",
+      "zielkonflikte"
+    ]
+  },
+  {
+    "id": "produktionsprozessplanung",
+    "begriff": "Produktionsprozessplanung",
+    "kapitel": 4,
+    "abschnitt": "kapitel-4-produktionsprozessplanung",
+    "kurz": "Prozesstechnische Umsetzung der Produktanforderungen: Technologieketten, Arbeitspläne, Montageabläufe, Zeiten.",
+    "verwandt": [
+      "technologiekette",
+      "arbeitsplan",
+      "montageplanung"
+    ]
+  },
+  {
+    "id": "ziele-prozessplanung",
+    "begriff": "Ziele der Produktionsprozessplanung",
+    "kapitel": 4,
+    "abschnitt": "4-1-ziele",
+    "kurz": "Zukunftsfähigkeit, Kostenminimierung (einzig quantifizierbar), Prozess-Kommunalität, Nivellierung.",
+    "verwandt": [
+      "nivellierung"
+    ]
+  },
+  {
+    "id": "nivellierung",
+    "begriff": "Nivellierung und Harmonisierung",
+    "kapitel": 4,
+    "abschnitt": "4-1-ziele",
+    "kurz": "Aufträge glätten und Bearbeitungszeiten harmonisieren, um im Takt mit minimalem Bestand zu fertigen.",
+    "verwandt": [
+      "leistungsabstimmung"
+    ]
+  },
+  {
+    "id": "teilefamilien",
+    "begriff": "Teilefamilien",
+    "kapitel": 4,
+    "abschnitt": "4-2-analyse-der-produktionsaufgabe",
+    "kurz": "Zusammenfassung nach Formgleichheit, Formähnlichkeit oder gleichen Arbeitsvorgängen.",
+    "verwandt": [
+      "referenzspektrum"
+    ]
+  },
+  {
+    "id": "technologiekette",
+    "begriff": "Technologiekette (Phasen nach Trommer)",
+    "kapitel": 4,
+    "abschnitt": "drei-phasen-nach-trommer",
+    "kurz": "Technologieketten (neutral) → Fertigungsfolgen (mit nicht-wertschöpfenden Schritten) → Einzelprozesse; Kosten werden früh festgelegt.",
+    "verwandt": [
+      "din-8580",
+      "arbeitsplan"
+    ]
+  },
+  {
+    "id": "din-8580",
+    "begriff": "Fertigungsverfahren nach DIN 8580",
+    "kapitel": 4,
+    "abschnitt": "fertigungsverfahren-nach-din-8580",
+    "kurz": "Sechs Hauptgruppen: Urformen, Umformen, Trennen, Fügen, Beschichten, Stoffeigenschaft ändern.",
+    "verwandt": [
+      "technologiekette",
+      "montagetechnik"
+    ]
+  },
+  {
+    "id": "zeitwirtschaft",
+    "begriff": "Zeitwirtschaft",
+    "kapitel": 4,
+    "abschnitt": "zeitwirtschaft",
+    "kurz": "Erfassung, Verwendung und Auswertung von Zeitdaten für Terminierung, Kapazität, Kalkulation, Investition, Entgelt.",
+    "verwandt": [
+      "vorgabezeit"
+    ]
+  },
+  {
+    "id": "vorgabezeit",
+    "begriff": "Vorgabezeit (REFA)",
+    "kapitel": 4,
+    "abschnitt": "zeitwirtschaft",
+    "kurz": "Zeit für ordnungsgemäße Durchführung bei Normalleistung; Auftragszeit T = Rüstzeit + Stückzahl × Zeit je Einheit.",
+    "verwandt": [
+      "mtm",
+      "arbeitsplan",
+      "zeitwirtschaft"
+    ]
+  },
+  {
+    "id": "arbeitsplan",
+    "begriff": "Arbeitsplan",
+    "kapitel": 4,
+    "abschnitt": "arbeitsplanbildung",
+    "kurz": "Auftragsneutrale Folge der Arbeitsvorgänge mit Arbeitsplatz, Fertigungsmitteln und Vorgabezeiten; mit Auftragsdaten wird daraus der Fertigungsauftrag.",
+    "verwandt": [
+      "vorgabezeit",
+      "technologiekette"
+    ]
+  },
+  {
+    "id": "losgroessenplanung",
+    "begriff": "Losgrößenplanung",
+    "kapitel": 4,
+    "abschnitt": "losgroessenplanung",
+    "kurz": "Abwägung losfixer Kosten gegen Lager- und Zinskosten (Andler, gleitende Losgröße); kleinere Lose senken Bestand und Durchlaufzeit.",
+    "verwandt": [
+      "bestellmengenplanung"
+    ]
+  },
+  {
+    "id": "montageplanung",
+    "begriff": "Montageplanung",
+    "kapitel": 4,
+    "abschnitt": "4-4-prozessplanung-in-der-montage",
+    "kurz": "Erzeugnisstruktur → Vorranggraph → Vorgabezeiten → Montagesystem, iterativ.",
+    "verwandt": [
+      "vorranggraph",
+      "leistungsabstimmung",
+      "montageformen"
+    ]
+  },
+  {
+    "id": "vorranggraph",
+    "begriff": "Vorranggraph",
+    "kapitel": 4,
+    "abschnitt": "4-4-prozessplanung-in-der-montage",
+    "kurz": "Knoten = Teilverrichtungen, Kanten = Reihenfolgebeziehungen; parallele Pfade sind Freiheitsgrade.",
+    "verwandt": [
+      "leistungsabstimmung",
+      "rangwertverfahren"
+    ]
+  },
+  {
+    "id": "leistungsabstimmung",
+    "begriff": "Leistungsabstimmung (Austaktung)",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "kurz": "Verteilung der Teilverrichtungen auf Stationen, sodass die Taktzeit nicht überschritten wird; Problemtypen ALBP-F, -1, -2, -E, -G.",
+    "verwandt": [
+      "vorranggraph",
+      "rangwertverfahren"
+    ]
+  },
+  {
+    "id": "rangwertverfahren",
+    "begriff": "Rangwertverfahren",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "kurz": "Heuristik: Rangwert = eigene Zeit + Zeiten aller Nachfolger; Zuordnung nach absteigendem Rangwert.",
+    "verwandt": [
+      "leistungsabstimmung"
+    ]
+  },
+  {
+    "id": "ausgleichsmechanismen",
+    "begriff": "Kapazitive Ausgleichsmechanismen",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "kurz": "Reihenfolgebildung, Springer, selbstorganisierte Gruppe, stationsübergreifende Montage, Puffer, Driftbereiche.",
+    "verwandt": [
+      "leistungsabstimmung"
+    ]
+  },
+  {
+    "id": "maschinenstundensatz",
+    "begriff": "Maschinenstundensatz",
+    "kapitel": 4,
+    "abschnitt": "4-5-bewertung",
+    "kurz": "Kosten einer Maschinenstunde aus Abschreibung, Zinsen, Instandhaltung, Raum-, Energie- und ggf. Werkzeugkosten.",
+    "verwandt": [
+      "investitionsrechnung"
+    ]
+  },
+  {
+    "id": "produktionslogistik",
+    "begriff": "Produktionslogistik",
+    "kapitel": 5,
+    "abschnitt": "kapitel-5-produktionslogistikplanung",
+    "kurz": "Logistik vom Wareneingang bis zum Warenausgang, im Kern die innerbetriebliche Materialbereitstellung.",
+    "verwandt": [
+      "fuenf-r",
+      "verbrauchsorientierte-bereitstellung"
+    ]
+  },
+  {
+    "id": "fuenf-r",
+    "begriff": "Die fünf R der Materialbereitstellung",
+    "kapitel": 5,
+    "abschnitt": "ziele-die-fuenf-r",
+    "kurz": "Richtiges Material, richtige Menge, richtige Zeit, geforderte Qualität, richtiger Ort.",
+    "verwandt": [
+      "servicegrad-begriff"
+    ]
+  },
+  {
+    "id": "servicegrad-begriff",
+    "begriff": "Servicegrad",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "kurz": "Anteil befriedigter an allen Nachfragen; die Kosten steigen zum oberen Ende progressiv, das Optimum liegt meist unter 100 %.",
+    "verwandt": [
+      "sicherheitsbestand"
+    ]
+  },
+  {
+    "id": "verbrauchsorientierte-bereitstellung",
+    "begriff": "Verbrauchsorientierte Bereitstellung",
+    "kapitel": 5,
+    "abschnitt": "bereitstellungsstrategien",
+    "kurz": "Auslöser ist die Entnahme bzw. der Bestand: Bestellpunkt-, Bestellrhythmusverfahren, Kanban.",
+    "verwandt": [
+      "bestellpolitiken",
+      "kanban",
+      "push-pull"
+    ]
+  },
+  {
+    "id": "bedarfsorientierte-bereitstellung",
+    "begriff": "Bedarfsorientierte Bereitstellung",
+    "kapitel": 5,
+    "abschnitt": "bereitstellungsstrategien",
+    "kurz": "Auslöser ist ein Auftrag bzw. Bedarf: MRP, Just in Time, Just in Sequence, Einzelbeschaffung.",
+    "verwandt": [
+      "mrp",
+      "just-in-time",
+      "just-in-sequence"
+    ]
+  },
+  {
+    "id": "push-pull",
+    "begriff": "Push und Pull",
+    "kapitel": 5,
+    "abschnitt": "bereitstellungsstrategien",
+    "kurz": "Push: Bestellung aus Bestandsdisposition, Menge theoretisch unbegrenzt; Pull: Entnahme löst Nachschub aus, Bestand begrenzt.",
+    "verwandt": [
+      "kanban"
+    ]
+  },
+  {
+    "id": "bestellpolitiken",
+    "begriff": "Bestellpolitiken (s,Q), (s,S), (T,Q), (T,S)",
+    "kapitel": 5,
+    "abschnitt": "verbrauchsorientierte-verfahren",
+    "kurz": "Kombination aus Auslösung (Meldebestand s oder Rhythmus T) und Menge (fest Q oder Auffüllen auf S).",
+    "verwandt": [
+      "verbrauchsorientierte-bereitstellung"
+    ]
+  },
+  {
+    "id": "kanban",
+    "begriff": "Kanban",
+    "kapitel": 5,
+    "abschnitt": "kanban",
+    "kurz": "Pull-Verfahren mit Karten bzw. Behältern; die Entnahme erzeugt den Auftrag, die Kartenzahl begrenzt den Bestand.",
+    "verwandt": [
+      "push-pull",
+      "gestaltungsprinzipien-segmente"
+    ]
+  },
+  {
+    "id": "mrp",
+    "begriff": "MRP (Material Requirements Planning)",
+    "kapitel": 5,
+    "abschnitt": "bedarfsorientierte-verfahren",
+    "kurz": "Bedarfsorientierte Mengen- und Terminplanung über Stücklistenauflösung (Brutto- → Nettosekundärbedarf → Lose); Kapazität erst nachträglich.",
+    "verwandt": [
+      "primaer-sekundaerbedarf",
+      "bedarfsorientierte-bereitstellung"
+    ]
+  },
+  {
+    "id": "just-in-time",
+    "begriff": "Just in Time",
+    "kapitel": 5,
+    "abschnitt": "bedarfsorientierte-verfahren",
+    "kurz": "Einsatzsynchrone Bereitstellung mit dem Ideal „Zero Inventories“; braucht zuverlässige Versorgung und harmonisierte Produktion.",
+    "verwandt": [
+      "just-in-sequence",
+      "kanban"
+    ]
+  },
+  {
+    "id": "just-in-sequence",
+    "begriff": "Just in Sequence",
+    "kapitel": 5,
+    "abschnitt": "bedarfsorientierte-verfahren",
+    "kurz": "Anlieferung in der Reihenfolge der Endmontage („Perlenkette“), kaum Puffer.",
+    "verwandt": [
+      "just-in-time"
+    ]
+  },
+  {
+    "id": "einzelbeschaffung",
+    "begriff": "Einzelbeschaffung im Bedarfsfall",
+    "kapitel": 5,
+    "abschnitt": "bedarfsorientierte-verfahren",
+    "kurz": "Bestellung erst bei Kundenauftrag, rückwärts terminiert; typisch im Anlagenbau.",
+    "verwandt": [
+      "bedarfsorientierte-bereitstellung"
+    ]
+  },
+  {
+    "id": "kommissionierung",
+    "begriff": "Kommissionierung",
+    "kapitel": 5,
+    "abschnitt": "kommissionierung",
+    "kurz": "Zusammenstellen von Teilmengen aus einer Gesamtmenge (VDI 3590); größter Hebel sind Wege- und Totzeiten.",
+    "verwandt": [
+      "logistiksysteme"
+    ]
+  },
+  {
+    "id": "abc-xyz-matrix",
+    "begriff": "ABC-XYZ-Matrix",
+    "kapitel": 5,
+    "abschnitt": "bedarfsplanung",
+    "kurz": "Kombinierte Klassifizierung zur Wahl des Bereitstellungsverfahrens, z. B. A-X einsatzsynchron, C-X Kanban, A-Z Einzelbeschaffung.",
+    "verwandt": [
+      "abc-analyse",
+      "xyz-analyse"
+    ]
+  },
+  {
+    "id": "sicherheitsbestand",
+    "begriff": "Sicherheitsbestand",
+    "kapitel": 5,
+    "abschnitt": "sicherheitsbestand",
+    "kurz": "Puffer gegen Nachfrage-, Beschaffungszeit- und Liefermengenunsicherheit; konservativ, prozentual oder statistisch, quadratisch zusammengeführt.",
+    "verwandt": [
+      "servicegrad-begriff",
+      "bestandsarten"
+    ]
+  },
+  {
+    "id": "bestandsarten",
+    "begriff": "Los-, Durchschnitts-, Maximalbestand",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "kurz": "Losbestand = LG/2; Durchschnitt = LB + SB (Kapitalbindung); Maximum = 2·LB + SB (Lagerfläche).",
+    "verwandt": [
+      "sicherheitsbestand"
+    ]
+  },
+  {
+    "id": "bestellmengenplanung",
+    "begriff": "Bestellmengenplanung",
+    "kapitel": 5,
+    "abschnitt": "bestellmengenplanung",
+    "kurz": "Wirtschaftliche Bestellmenge nach Andler oder dynamisch; im Optimum sind bestellfixe Kosten und Lagerkosten gleich.",
+    "verwandt": [
+      "losgroessenplanung"
+    ]
+  },
+  {
+    "id": "milk-run",
+    "begriff": "Milk-Run",
+    "kapitel": 5,
+    "abschnitt": "transportplanung",
+    "kurz": "Versorgung auf fester Route in festem Takt; Alternative ist der Transport nach Bedarf.",
+    "verwandt": [
+      "bestellpolitiken"
+    ]
+  },
+  {
+    "id": "ressourcenplanung",
+    "begriff": "Ressourcenplanung",
+    "kapitel": 6,
+    "abschnitt": "kapitel-6-fertigungsmittel-und-personaleinsatzplanung",
+    "kurz": "Abgleich von Kapazitätsangebot und -bedarf für Personal, Fertigungs-, Montage- und Logistikmittel bis zur Investitionsentscheidung.",
+    "verwandt": [
+      "personalbedarf",
+      "investitionsrechnung"
+    ]
+  },
+  {
+    "id": "werkzeugmaschinen",
+    "begriff": "Werkzeugmaschinen",
+    "kapitel": 6,
+    "abschnitt": "fertigungsmittel",
+    "kurz": "Einzelmaschinen (universal, Einzweck) und Mehrmaschinensysteme; Kompromiss Produktivität gegen Flexibilität.",
+    "verwandt": [
+      "aufstellarten"
+    ]
+  },
+  {
+    "id": "aufstellarten",
+    "begriff": "Aufstellarten",
+    "kapitel": 6,
+    "abschnitt": "fertigungsmittel",
+    "kurz": "Direkt auf dem Boden, Aktivisolierung (Erschütterungsquellen), passive Isolierung auf Fundamentblock (Feinbearbeitung), versteifendes Fundament (große Maschinen).",
+    "verwandt": [
+      "werkzeugmaschinen"
+    ]
+  },
+  {
+    "id": "montagetechnik",
+    "begriff": "Montagetechnik",
+    "kapitel": 6,
+    "abschnitt": "montagetechnik",
+    "kurz": "Handhaben, Fügen (DIN 8593), Inbetriebnahme und Qualitätsprozesse; Ordnungszahl, Industrieroboter, modulare Montagesysteme.",
+    "verwandt": [
+      "din-8580",
+      "montageplanung"
+    ]
+  },
+  {
+    "id": "logistiksysteme",
+    "begriff": "Logistiksysteme",
+    "kapitel": 6,
+    "abschnitt": "logistiksysteme",
+    "kurz": "Ladungsträger, Lager und Lagermittel, Stetig- und Unstetigförderer, Kommissioniermittel.",
+    "verwandt": [
+      "kommissionierung",
+      "milk-run"
+    ]
+  },
+  {
+    "id": "personalbedarf",
+    "begriff": "Personalbedarf",
+    "kapitel": 6,
+    "abschnitt": "aufgaben-und-personal",
+    "kurz": "Einsatzbedarf + Reservebedarf = Bruttobedarf; − Bestand ± Zu-/Abgänge = Nettobedarf; quantitativ und qualitativ.",
+    "verwandt": [
+      "kapazitaetsbedarf",
+      "vorgabezeit"
+    ]
+  },
+  {
+    "id": "anforderungsprofil",
+    "begriff": "Anforderungs- und Qualifikationsprofil",
+    "kapitel": 6,
+    "abschnitt": "aufgaben-und-personal",
+    "kurz": "Anforderungsprofil (Soll) gegen Qualifikationsprofil (Ist) ergibt Unter- oder Überdeckung.",
+    "verwandt": [
+      "personalbedarf"
+    ]
+  },
+  {
+    "id": "lastenheft-pflichtenheft",
+    "begriff": "Lastenheft und Pflichtenheft",
+    "kapitel": 6,
+    "abschnitt": "investitionen",
+    "kurz": "Lastenheft (Auftraggeber): was und wofür; Pflichtenheft (Auftragnehmer): wie und womit.",
+    "verwandt": [
+      "investitionsrechnung"
+    ]
+  },
+  {
+    "id": "investitionsrechnung",
+    "begriff": "Investitionsrechnung",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "kurz": "Statisch (Kosten-, Gewinnvergleich, Rentabilität, Amortisation) und dynamisch (Kapitalwert, Annuität, interner Zinsfuß).",
+    "verwandt": [
+      "kapitalwert-begriff",
+      "sensitivitaetsanalyse",
+      "nutzwertanalyse"
+    ]
+  },
+  {
+    "id": "kapitalwert-begriff",
+    "begriff": "Kapitalwertmethode",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "kurz": "Summe der auf heute abgezinsten Zahlungen; > 0 heißt Verzinsung über dem Kalkulationszins; bei Konflikt mit dem internen Zinsfuß maßgeblich.",
+    "verwandt": [
+      "investitionsrechnung"
+    ]
+  }
+]
