@@ -11,6 +11,14 @@ import Karten from './pages/Karten';
 import Aufgaben from './pages/Aufgaben';
 import Fortschritt from './pages/Fortschritt';
 
+const SYNC_TEXT: Record<string, string> = {
+  synchron: 'Gespeichert und synchronisiert',
+  verbinde: 'Wird gespeichert …',
+  offline: 'Offline – Änderungen werden später hochgeladen',
+  fehler: 'Speichern in der Cloud fehlgeschlagen – lokal gesichert',
+  lokal: 'Nur in diesem Browser gespeichert',
+};
+
 const MENUE = [
   { to: '/', text: 'Start', end: true },
   { to: '/kapitel', text: 'Zusammenfassungen' },
@@ -22,7 +30,8 @@ const MENUE = [
 ];
 
 export default function App() {
-  const { nutzer, abmelden } = useStore();
+  const { nutzer, abmelden, bereit, cloud, sync } = useStore();
+  if (!bereit) return <div className="login"><p className="unter">Lade …</p></div>;
   if (!nutzer) return <Login />;
   return (
     <div className="rahmen">
@@ -40,6 +49,11 @@ export default function App() {
         <div className="wer">
           <span className="avatar">{nutzer[0]}</span>
           {nutzer}
+          {cloud && (
+            <span className={`sync sync-${sync}`} title={SYNC_TEXT[sync]}>
+              ●
+            </span>
+          )}
           <button className="leise" onClick={abmelden}>
             Wechseln
           </button>

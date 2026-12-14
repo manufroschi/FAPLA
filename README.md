@@ -40,9 +40,28 @@ Querverweise im Markdown: `[ABC-Analyse](#begriff:abc-analyse)`, `[Andler](#form
 Blockquotes, die mit `**Ergänzung:**` beginnen, werden gelb hervorgehoben. Formeln im Text gehen mit `$…$` und `$$…$$`.
 Die Kapitelliste mit Terminen und Lernzielen für noch fehlende Kapitel steht in `src/kapitel-meta.json`.
 
+## Speicherung und Login (Firebase)
+
+Mit Firebase-Konfiguration meldet sich jede Person mit Namen und Passwort an (Firebase Authentication, E-Mail `<name>@fapla.app`).
+Der Lernstand liegt in Firestore (`fortschritt/{uid}`) und ist auf allen Geräten gleich. Ohne Konfiguration läuft die Seite im lokalen Modus (nur Browser).
+
+So geht nichts verloren:
+- Jede Änderung (Karte, Markierung, Favorit, Aufgabe, „gelesen“) bekommt einen Zeitstempel. Beim Abgleich gewinnt je Eintrag die jüngere Änderung, nichts wird pauschal überschrieben.
+- Ohne Internet speichert Firestore Änderungen im Browser und lädt sie später hoch. Zusätzlich bleibt immer eine Kopie im `localStorage`.
+- Ein vorhandener Browser-Lernstand von vor der Umstellung wird beim ersten Login mit dem Cloud-Stand zusammengeführt.
+- Export/Import auf der Fortschrittsseite bleibt als Sicherung; ein Import wird zusammengeführt, nicht ersetzt.
+- `firestore.rules`: Nur die vier Konten haben Zugriff, jede Person schreibt nur ihren eigenen Stand, alle dürfen lesen (Gruppenübersicht).
+
+### Einrichtung
+
+1. Firebase-Projekt anlegen, **Authentication → E-Mail/Passwort** aktivieren und die vier Konten `merges@fapla.app`, `hannes@fapla.app`, `manu@fapla.app`, `marie@fapla.app` anlegen.
+2. **Authentication → Einstellungen → Autorisierte Domains:** `manufroschi.github.io` ergänzen.
+3. **Firestore** anlegen (Produktionsmodus, z. B. `europe-west3`) und den Inhalt von `firestore.rules` unter **Regeln** veröffentlichen.
+4. Web-App registrieren und die Werte als GitHub-Repo-Variablen (Settings → Secrets and variables → Actions → Variables) eintragen: `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID`. Lokal: `.env.local` nach `.env.example`.
+
+Lokal testen mit Emulator: `firebase emulators:start --only auth,firestore --project demo-fapla` und `VITE_FIREBASE_EMULATOR=1` setzen.
+
 ## Annahmen
 
-- **Login:** einfache Profilauswahl ohne Passwort. Für vier Personen genügt das; echte Konten bräuchten einen Server.
-- **Speicherung:** Lernstand je Person im `localStorage` des Browsers. Wer Geräte wechselt, nutzt Export/Import auf der Fortschrittsseite.
 - **Kartei-Intervalle:** Fach 1–6 = 1, 2, 4, 8, 16, 32 Tage. Nicht gewusst → zurück in Fach 1 und noch einmal am Ende der Runde.
 - **Hosting:** GitHub Pages über `.github/workflows/pages.yml` bei Push auf `main` (in den Repo-Einstellungen unter Pages „GitHub Actions“ als Quelle wählen).

@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/manufroschi/FAPLA#readme",
   "dependencies": {
+    "firebase": "^13.5.0",
     "katex": "^0.19.1",
     "marked": "^18.4.1",
     "react": "^18.3.1",

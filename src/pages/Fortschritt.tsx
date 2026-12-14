@@ -1,7 +1,7 @@
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { aufgaben, kapitel, karten } from '../data';
-import { ANZAHL_FAECHER, NUTZER, ladeFortschritt, useStore, type Fortschritt as F } from '../store';
+import { ANZAHL_FAECHER, NUTZER, useStore, type Fortschritt as F } from '../store';
 import Balken from '../components/Balken';
 
 const FACH_FARBEN = ['#d0d5dd', '#e5484d', '#f76b15', '#ffc53d', '#a3d977', '#46a758', '#1b7f4b'];
@@ -26,7 +26,11 @@ function kennzahlen(f: F) {
 }
 
 export default function Fortschritt() {
-  const { nutzer, f, ersetze } = useStore();
+  const { nutzer, f, ersetze, gruppe, cloud } = useStore();
+  const [andere, setAndere] = useState<Record<string, F>>({});
+  useEffect(() => {
+    gruppe().then(setAndere);
+  }, [gruppe]);
   const datei = useRef<HTMLInputElement>(null);
   const k = kennzahlen(f);
 
@@ -52,6 +56,7 @@ export default function Fortschritt() {
       if (!d.fortschritt) throw new Error();
       if (d.nutzer && d.nutzer !== nutzer && !confirm(`Die Datei gehört zu ${d.nutzer}. Trotzdem für ${nutzer} übernehmen?`)) return;
       ersetze(d.fortschritt);
+      alert('Import abgeschlossen. Der Stand wurde mit deinem bisherigen zusammengeführt.');
     } catch {
       alert('Die Datei konnte nicht gelesen werden.');
     }
@@ -145,7 +150,7 @@ export default function Fortschritt() {
         ))}
       </div>
 
-      <h2>Gruppe (auf diesem Gerät)</h2>
+      <h2>Gruppe{cloud ? '' : ' (auf diesem Gerät)'}</h2>
       <table className="gruppe">
         <thead>
           <tr>
@@ -157,7 +162,8 @@ export default function Fortschritt() {
         </thead>
         <tbody>
           {NUTZER.map((n) => {
-            const g = kennzahlen(n === nutzer ? f : ladeFortschritt(n));
+            const g = n === nutzer ? kennzahlen(f) : andere[n] ? kennzahlen(andere[n]) : null;
+            if (!g) return (<tr key={n}><td>{n}</td><td colSpan={3} className="klein">noch nicht gestartet</td></tr>);
             return (
               <tr key={n} className={n === nutzer ? 'ich' : ''}>
                 <td>{n}</td>
@@ -173,12 +179,12 @@ export default function Fortschritt() {
           })}
         </tbody>
       </table>
-      <p className="klein">Der Lernstand liegt im Browser. Jede Person sieht hier nur, was auf diesem Gerät gelernt wurde.</p>
+      {!cloud && <p className="klein">Der Lernstand liegt im Browser. Jede Person sieht hier nur, was auf diesem Gerät gelernt wurde.</p>}
 
       <h2>Sichern</h2>
       <div className="filter">
         <button onClick={exportieren}>Fortschritt exportieren</button>
-        <button onClick={() => datei.current?.click()}>Fortschritt importieren</button>
+        <button onClick={() => datei.current?.click()}>Fortschritt importieren (wird zusammengeführt)</button>
         <input ref={datei} type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && importieren(e.target.files[0])} />
       </div>
     </div>
