@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { aufgaben, kapitel } from '../data';
+import { aufgaben, formelNach, kapitel } from '../data';
 import { heute, useStore } from '../store';
 import Html from '../components/Html';
 import Loeser from '../components/Loeser';
@@ -16,7 +16,8 @@ const TYP_NAME: Record<string, string> = {
 };
 
 export default function Aufgaben() {
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
+  const formelFilter = params.get('f');
   const ziel = params.get('u');
   const zielKap = aufgaben.find((a) => a.id === ziel)?.kapitel;
   const [kap, setKap] = useState(Number(params.get('kap')) || zielKap || 0);
@@ -29,13 +30,14 @@ export default function Aufgaben() {
   useEffect(() => {
     const k = Number(params.get('kap')) || zielKap;
     if (k) setKap(k);
+    else if (params.get('f')) setKap(0);
   }, [params, zielKap]);
 
   useEffect(() => {
     if (ziel) setTimeout(() => document.getElementById(`a-${ziel}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
   }, [ziel]);
 
-  const liste = aufgaben.filter((a) => (!kap || a.kapitel === kap) && (!typ || a.typ === typ) && (!nurOffen || !f.aufgaben[a.id]?.geloest));
+  const liste = aufgaben.filter((a) => (!formelFilter || a.formeln?.includes(formelFilter)) && (!kap || a.kapitel === kap) && (!typ || a.typ === typ) && (!nurOffen || !f.aufgaben[a.id]?.geloest));
   const typen = [...new Set(aufgaben.map((a) => a.typ))];
 
   return (
@@ -65,6 +67,20 @@ export default function Aufgaben() {
           nur ungelöste
         </label>
       </div>
+      {formelFilter && (
+        <p className="filter-hinweis">
+          Nur Aufgaben zur Formel <strong>{formelNach.get(formelFilter)?.name ?? formelFilter}</strong>{' '}
+          <button
+            className="leise"
+            onClick={() => {
+              params.delete('f');
+              setParams(params);
+            }}
+          >
+            ✕ Filter aufheben
+          </button>
+        </p>
+      )}
       {liste.length === 0 && <p className="leer">Keine Aufgaben in dieser Auswahl.</p>}
       {liste.map((a) => {
         const st = f.aufgaben[a.id];

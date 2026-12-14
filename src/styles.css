@@ -321,3 +321,28 @@ button.fach.gewaehlt { box-shadow: 0 0 0 3px var(--akzent-hell); border-color: v
 .filter.zentriert { justify-content: center; }
 .filter.zentriert .primaer { margin-top: 0; }
 @media (max-width: 800px) { .bewerten.vier { grid-template-columns: 1fr 1fr; } }
+
+/* Formel-Kacheln in der Zusammenfassung */
+.formel-kacheln { display: grid; grid-template-columns: 1fr; gap: 0.8rem; margin: 1rem 0 1.4rem; }
+.formel-kachel { border: 1px solid var(--linie); border-left: 4px solid var(--formel); border-radius: var(--radius); background: var(--bg); padding: 0.7rem 1rem; min-width: 0; }
+.fk-kopf { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.fk-name { font-weight: 700; color: var(--formel); }
+.formel-kachel .formel-tex { padding: 0.2rem 0; }
+.formel-kachel .katex-display { margin: 0.5em 0; }
+.formel-kachel details { margin: 0.3rem 0; font-size: 0.9rem; }
+.formel-kachel .verweise { margin-top: 0.5rem; }
+
+/* Abschnitte abhaken */
+.md h2, .md h3 { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.abhaken {
+  margin-left: auto; font-size: 0.75rem; font-weight: 500; padding: 0.15em 0.6em; border-radius: 999px;
+  color: var(--leise); background: var(--flaeche); white-space: nowrap;
+}
+.abhaken.an { color: var(--ok); background: var(--ok-hell); border-color: var(--ok); }
+.md h2.erledigt, .md h3.erledigt { color: var(--leise); }
+.toc li.erledigt a { color: var(--leise); }
+.toc li.erledigt a::before { content: '✓ '; color: var(--ok); }
+.abschnitt-zaehler { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 0.3rem; }
+.klein-balken { height: 4px; margin-bottom: 0.4rem; }
+.filter-hinweis { background: var(--akzent-hell); padding: 0.4rem 0.8rem; border-radius: 8px; }
+.formel-kachel .formel-tex { overflow-x: auto; }
