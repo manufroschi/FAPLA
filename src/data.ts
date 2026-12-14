@@ -36,7 +36,9 @@ function frontMatter(raw: string): { meta: Record<string, unknown>; body: string
 // ---- Kapitel ----
 const geparst = new Map<number, Kapitel>();
 for (const [pfad, raw] of Object.entries(kapitelDateien)) {
-  const { meta, body } = frontMatter(raw);
+  const { meta, body: rohBody } = frontMatter(raw);
+  const h1 = rohBody.match(/^\s*#\s+([^\n]*)\n/);
+  const body = h1 ? rohBody.slice(h1[0].length) : rohBody;
   const nr = Number(meta.nummer ?? pfad.match(/kap(\d+)/)?.[1]);
   if (!nr) continue;
   geparst.set(nr, {
@@ -47,6 +49,7 @@ for (const [pfad, raw] of Object.entries(kapitelDateien)) {
     quelle: meta.quelle ? String(meta.quelle) : undefined,
     lernziele: Array.isArray(meta.lernziele) ? meta.lernziele.map(String) : [],
     body,
+    titelAnker: h1 ? slug(h1[1].replace(/[*_`]/g, '')) : undefined,
     status: 'inhalt',
   });
 }

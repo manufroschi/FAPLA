@@ -259,3 +259,4 @@ details summary { cursor: pointer; color: var(--akzent); }
 .sync-verbinde { color: var(--gelb); }
 .sync-offline { color: var(--leise); }
 .sync-fehler { color: var(--nok); }
+.stichwort { font-size: 0.78rem; color: var(--leise); }

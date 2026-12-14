@@ -71,7 +71,7 @@ export function renderMarkdown(md: string): { html: string; abschnitte: { id: st
   wurzel.querySelectorAll('blockquote').forEach((q) => {
     const t = q.textContent?.trim() ?? '';
     if (/^Ergänzung:/i.test(t)) q.classList.add('ergaenzung');
-    else if (/^Demo-Inhalt:/i.test(t)) q.classList.add('demo');
+    else if (/^(Demo-Inhalt|Hinweis):/i.test(t)) q.classList.add('demo');
     else if (/^(Merke|Wichtig|Klausur)/i.test(t)) q.classList.add('merke');
   });
   wurzel.querySelectorAll('table').forEach((t) => {

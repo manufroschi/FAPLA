@@ -88,7 +88,7 @@ export default function KapitelSeite() {
         <p className="kap-nr">
           Kapitel {k.nummer} {k.termin && `· ${k.termin}`}
         </p>
-        <h1>{k.titel}</h1>
+        <h1 id={k.titelAnker}>{k.titel}</h1>
         {k.lernziele.length > 0 && (
           <div className="lernziele">
             <h3>Lernziele</h3>

@@ -8,7 +8,8 @@ export interface Kapitel {
   termin?: string;
   quelle?: string;
   lernziele: string[];
-  body: string; // Markdown ohne Front-Matter
+  body: string; // Markdown ohne Front-Matter und ohne führende H1
+  titelAnker?: string; // Slug der entfernten H1, damit Links darauf weiter funktionieren
   status: 'inhalt' | 'geplant' | 'fehlt';
 }
 
@@ -52,7 +53,9 @@ export interface Karte {
   themen?: string[];
   lernziel?: string;
   formeln?: string[];
-  folie?: number;
+  folie?: number | null;
+  buchabschnitt?: string;
+  stichworte?: string[];
   ergaenzung?: boolean;
 }
 
@@ -65,7 +68,9 @@ export interface Aufgabe {
   aufgabe: string;
   themen?: string[];
   formeln?: string[];
-  folie?: number;
+  folie?: number | null;
+  buchabschnitt?: string;
+  stichworte?: string[];
   herkunft?: string;
   ergaenzung?: boolean;
   quelle?: string;

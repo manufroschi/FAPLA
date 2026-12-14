@@ -1,7 +1,7 @@
 import { begriffLink, begriffNach, formelLink, formelNach } from '../data';
 
 /** Kleine Link-Chips zu Begriffen (mit Abschnitt in der Zusammenfassung) und Formeln */
-export default function Verweise({ themen, formeln, kapitel, folie }: { themen?: string[]; formeln?: string[]; kapitel?: number; folie?: number }) {
+export default function Verweise({ themen, formeln, kapitel, folie, buchabschnitt, stichworte }: { themen?: string[]; formeln?: string[]; kapitel?: number; folie?: number | null; buchabschnitt?: string; stichworte?: string[] }) {
   const t = (themen ?? []).filter(Boolean);
   const f = (formeln ?? []).filter(Boolean);
   if (!t.length && !f.length && !kapitel) return null;
@@ -11,6 +11,7 @@ export default function Verweise({ themen, formeln, kapitel, folie }: { themen?:
         <a className="chip chip-kap" href={`#/kapitel/${kapitel}`}>
           Kap. {kapitel}
           {folie ? ` · Folie ${folie}` : ''}
+          {buchabschnitt ? ` · Buch ${buchabschnitt}` : ''}
         </a>
       )}
       {t.map((id) => {
@@ -25,6 +26,11 @@ export default function Verweise({ themen, formeln, kapitel, folie }: { themen?:
         <a key={id} className="chip chip-formel" href={formelLink(id)}>
           ƒ {formelNach.get(id)?.name ?? id}
         </a>
+      ))}
+      {(stichworte ?? []).map((s) => (
+        <span key={s} className="stichwort">
+          #{s}
+        </span>
       ))}
     </div>
   );

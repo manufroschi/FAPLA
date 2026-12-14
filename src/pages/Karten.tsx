@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { kapitel, karten } from '../data';
 import type { Karte } from '../types';
@@ -36,6 +36,13 @@ export default function Karten() {
   const [pos, setPos] = useState(0);
   const [umgedreht, setUmgedreht] = useState(false);
   const [ergebnis, setErgebnis] = useState({ richtig: 0, falsch: 0 });
+
+  useEffect(() => {
+    const k = Number(params.get('kap'));
+    if (k) setAuswahl([k]);
+    const m = params.get('modus') as Modus | null;
+    if (m) setModus(m);
+  }, [params]);
 
   const kandidaten = useMemo(
     () =>
@@ -124,7 +131,7 @@ export default function Karten() {
               <hr />
               <Html md={karte.antwort} className="antwort" />
               {karte.ergaenzung && <p className="ergaenzung-hinweis">Ergänzung, nicht direkt aus den Folien</p>}
-              <Verweise themen={karte.themen} formeln={karte.formeln} kapitel={karte.kapitel} folie={karte.folie} />
+              <Verweise themen={karte.themen} formeln={karte.formeln} kapitel={karte.kapitel} folie={karte.folie} buchabschnitt={karte.buchabschnitt} stichworte={karte.stichworte} />
             </>
           ) : (
             <p className="tipp">Antwort überlegen, dann tippen oder klicken</p>

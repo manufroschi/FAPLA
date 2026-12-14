@@ -25,6 +25,12 @@ export default function Aufgaben() {
   const [rueckmeldung, setRueckmeldung] = useState<Record<string, boolean>>({});
   const { f, setze } = useStore();
 
+  // Filter folgt dem Link (z. B. aus der Kapitelseite)
+  useEffect(() => {
+    const k = Number(params.get('kap')) || zielKap;
+    if (k) setKap(k);
+  }, [params, zielKap]);
+
   useEffect(() => {
     if (ziel) setTimeout(() => document.getElementById(`a-${ziel}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
   }, [ziel]);
@@ -83,7 +89,7 @@ export default function Aufgaben() {
               }}
             />
             {r !== undefined && <p className={`rueckmeldung ${r ? 'ok' : 'nok'}`}>{r ? 'Richtig!' : 'Noch nicht ganz. Schau dir die Markierungen an und versuch es erneut.'}</p>}
-            <Verweise themen={a.themen} formeln={a.formeln} kapitel={a.kapitel} folie={a.folie} />
+            <Verweise themen={a.themen} formeln={a.formeln} kapitel={a.kapitel} folie={a.folie} buchabschnitt={a.buchabschnitt} stichworte={a.stichworte} />
             {a.ergaenzung && <p className="ergaenzung-hinweis">Ergänzung, nicht direkt aus den Folien</p>}
           </section>
         );
