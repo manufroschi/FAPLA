@@ -126,6 +126,8 @@ export type SyncStatus = 'lokal' | 'verbinde' | 'synchron' | 'offline' | 'fehler
 interface Ctx {
   nutzer: Nutzer | null;
   bereit: boolean;
+  /** Firestore nutzbar (Gruppenkonto angemeldet) */
+  online: boolean;
   frei: boolean;
   entsperren: (passwort: string) => Promise<void>;
   cloud: boolean;
@@ -267,8 +269,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [uid]);
 
   const wert = useMemo(
-    () => ({ nutzer, bereit, frei, entsperren, cloud: firebaseAktiv, sync, anmelden, abmelden, f, setze, ersetze, gruppe }),
-    [nutzer, bereit, frei, entsperren, sync, anmelden, abmelden, f, setze, ersetze, gruppe],
+    () => ({ nutzer, bereit, online: !!uid, frei, entsperren, cloud: firebaseAktiv, sync, anmelden, abmelden, f, setze, ersetze, gruppe }),
+    [nutzer, bereit, uid, frei, entsperren, sync, anmelden, abmelden, f, setze, ersetze, gruppe],
   );
   return <StoreCtx.Provider value={wert}>{children}</StoreCtx.Provider>;
 }

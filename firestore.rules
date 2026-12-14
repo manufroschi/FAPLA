@@ -5,14 +5,42 @@ service cloud.firestore {
     function gruppe() {
       return request.auth != null && request.auth.token.email == 'gruppe@fapla.app';
     }
-    // Ein Lernstand je Person, nur die vier Namen, nur das erwartete Format. Löschen ist nicht erlaubt.
+    function mitglied(name) {
+      return name in ['Merges', 'Hannes', 'Manu', 'Marie'];
+    }
+
+    // Lernstand: einer je Person, nur das erwartete Format, Löschen verboten.
     match /fortschritt/{name} {
       allow read: if gruppe();
-      allow create, update: if gruppe()
-        && name in ['Merges', 'Hannes', 'Manu', 'Marie']
+      allow create, update: if gruppe() && mitglied(name)
         && request.resource.data.keys().hasOnly(['nutzer', 'stand', 'aktualisiert'])
         && request.resource.data.nutzer == name
         && request.resource.data.stand is map;
+      allow delete: if false;
+    }
+
+    // Eigene Notizen (LaTeX) je Person.
+    match /notizen/{name}/eintraege/{id} {
+      allow read: if gruppe();
+      allow create, update: if gruppe() && mitglied(name)
+        && request.resource.data.keys().hasOnly(['titel', 'text', 'erstellt', 'geaendert'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() < 200000;
+      allow delete: if gruppe();
+    }
+
+    // Gruppen-Doku im Chat-Stil: Einträge bleiben, nur der eigene Text darf geändert werden.
+    match /doku/{id} {
+      allow read: if gruppe();
+      allow create: if gruppe() && mitglied(request.resource.data.nutzer)
+        && request.resource.data.keys().hasOnly(['nutzer', 'text', 'zeit'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() < 20000
+        && request.resource.data.zeit == request.time;
+      allow update: if gruppe()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['text', 'bearbeitet'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() < 20000;
       allow delete: if false;
     }
   }

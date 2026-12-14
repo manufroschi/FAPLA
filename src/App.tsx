@@ -13,6 +13,8 @@ import Formeln from './pages/Formeln';
 import Karten from './pages/Karten';
 import Aufgaben from './pages/Aufgaben';
 import Fortschritt from './pages/Fortschritt';
+import Notizen from './pages/Notizen';
+import Doku from './pages/Doku';
 
 const SYNC_TEXT: Record<string, string> = {
   synchron: 'Gespeichert und synchronisiert',
@@ -30,6 +32,8 @@ const MENUE = [
   { to: '/karten', text: 'Karteikarten' },
   { to: '/aufgaben', text: 'Aufgaben' },
   { to: '/fortschritt', text: 'Fortschritt' },
+  { to: '/notizen', text: 'Notizen' },
+  { to: '/doku', text: 'Gruppen-Doku' },
 ];
 
 export default function App() {
@@ -85,6 +89,8 @@ export default function App() {
           <Route path="/karten" element={<Karten />} />
           <Route path="/aufgaben" element={<Aufgaben />} />
           <Route path="/fortschritt" element={<Fortschritt />} />
+          <Route path="/notizen" element={<Notizen />} />
+          <Route path="/doku" element={<Doku />} />
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
       </main>

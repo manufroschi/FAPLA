@@ -84,7 +84,7 @@ textarea { width: 100%; }
 .logo { font-weight: 800; font-size: 1.2rem; color: var(--text); }
 .logo span { font-weight: 400; color: var(--leise); font-size: 0.9rem; margin-left: 0.3em; }
 .kopf nav { display: flex; gap: 0.2rem; flex-wrap: wrap; flex: 1; }
-.kopf nav a { padding: 0.35em 0.7em; border-radius: 8px; color: var(--leise); }
+.kopf nav a { padding: 0.35em 0.55em; font-size: 0.95rem; border-radius: 8px; color: var(--leise); }
 .kopf nav a.active { background: var(--akzent-hell); color: var(--akzent); font-weight: 600; }
 .kopf nav a:hover { text-decoration: none; color: var(--text); }
 .wer { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; }
@@ -346,3 +346,37 @@ button.fach.gewaehlt { box-shadow: 0 0 0 3px var(--akzent-hell); border-color: v
 .klein-balken { height: 4px; margin-bottom: 0.4rem; }
 .filter-hinweis { background: var(--akzent-hell); padding: 0.4rem 0.8rem; border-radius: 8px; }
 .formel-kachel .formel-tex { overflow-x: auto; }
+
+/* LaTeX-Editor */
+.latex-editor { display: flex; flex-direction: column; gap: 0.5rem; }
+.bausteine { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.bausteine button { padding: 0.2em 0.55em; font-size: 0.85rem; min-width: 2.2em; }
+.bausteine select { font-size: 0.85rem; padding: 0.2em 0.4em; max-width: 260px; }
+.latex-editor textarea { font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 0.9rem; resize: vertical; }
+.vorschau { border: 1px dashed var(--linie); border-radius: 8px; padding: 0.5rem 0.9rem; background: var(--flaeche); }
+.vorschau > .klein { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+
+/* Notizen */
+.notizen-layout { display: grid; grid-template-columns: 240px 1fr; gap: 1.5rem; align-items: start; }
+.notizen-liste .primaer { margin: 0 0 0.6rem; width: 100%; }
+.notizen-liste ul { list-style: none; padding: 0; margin: 0; }
+.notizen-liste li button { width: 100%; text-align: left; display: flex; flex-direction: column; margin-bottom: 0.35rem; }
+.notizen-liste li.aktiv button { border-color: var(--akzent); box-shadow: 0 0 0 2px var(--akzent-hell); }
+.notizen-liste small { color: var(--leise); }
+.notiz-bereich { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); padding: 1rem 1.2rem; min-width: 0; }
+.notiz-kopf { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; }
+.notiz-titel { flex: 1; font-size: 1.15rem; font-weight: 600; }
+.notiz-uebersicht { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.8rem; }
+.notiz-karte { text-align: left; display: flex; flex-direction: column; gap: 0.4rem; max-height: 200px; overflow: hidden; }
+
+/* Gruppen-Doku */
+.doku-verlauf { display: flex; flex-direction: column; gap: 0.6rem; margin: 1rem 0; max-height: 60vh; overflow-y: auto; padding-right: 0.3rem; }
+.doku-tag { text-align: center; font-size: 0.8rem; color: var(--leise); margin: 0.6rem 0 0.2rem; }
+.doku-eintrag { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--radius); padding: 0.6rem 1rem; max-width: 85%; }
+.doku-eintrag.eigen { margin-left: auto; border-color: var(--akzent); background: var(--akzent-hell); }
+.doku-kopf { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+.doku-kopf .avatar { width: 1.6em; height: 1.6em; font-size: 0.8rem; }
+.doku-kopf .leise { margin-left: auto; font-size: 0.8rem; }
+.doku-eingabe { position: sticky; bottom: 0; background: var(--bg); padding: 0.6rem 0; border-top: 1px solid var(--linie); }
+.doku-eingabe .primaer { margin-top: 0.5rem; }
+@media (max-width: 800px) { .notizen-layout { grid-template-columns: 1fr; } .doku-eintrag { max-width: 100%; } }
