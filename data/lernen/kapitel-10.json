@@ -1,0 +1,570 @@
+{
+  "kapitel": 10,
+  "titel": "Integriertes Anlaufmanagement",
+  "quelle": "Burggräf/Schuh (Hrsg.): Fabrikplanung, 2. Aufl., Springer Vieweg 2021, Kap. 10 (Folien zu Termin 11 folgen)",
+  "quellentyp": "lehrbuch",
+  "stand": "2026-12-14",
+  "hinweis": "Folien liegen noch nicht vor. Inhalte aus dem Lehrbuch Burggräf/Schuh; Lernziele aus der Buchgliederung abgeleitet. Wird nach Eingang der Folien abgeglichen.",
+  "lernziele": [
+    {
+      "id": "lz10-1",
+      "text": "Das Anlaufmanagement in die Fabrikplanung einordnen"
+    },
+    {
+      "id": "lz10-2",
+      "text": "Die Spannungsfelder Produktion vs. Erprobung, Instabilität und Zielsysteme erklären"
+    },
+    {
+      "id": "lz10-3",
+      "text": "Einflussgrößen auf den Anlauf nennen"
+    },
+    {
+      "id": "lz10-4",
+      "text": "Die Anlaufkurve (Potenz- und S-Funktion) beschreiben und anwenden"
+    },
+    {
+      "id": "lz10-5",
+      "text": "Die Stufen Prototypen-, Vor-, Nullserie und Hochlauf unterscheiden"
+    },
+    {
+      "id": "lz10-6",
+      "text": "Aufgaben des Anlaufmanagements erläutern"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k10-001",
+      "frage": "Was ist Anlaufmanagement und wie ist es in die Fabrikplanung eingebunden?",
+      "antwort": "Es führt das neue Produktionssystem vom ersten Teil bis zur stabilen Serie. Statt erst nach der Ausführungsplanung setzt es im agilen, nicht-konsekutiven Planungsprozess früh an: Unterstützungsfunktion parallel zur Planung (Simultaneous Engineering), prüft ab Machbarkeit und Konzept den Reifegrad, gleicht Zielsysteme ab, behandelt Störungen und Änderungen systematisch.",
+      "typ": "begriff",
+      "themen": [
+        "anlaufmanagement"
+      ],
+      "lernziel": "lz10-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-002",
+      "frage": "Welche drei Spannungsfelder prägen den Anlauf?",
+      "antwort": "1 Produktion vs. Erprobung: kundenfähige Teile und Termine vs. System erproben, Erfahrung sammeln, qualifizieren (vom Prototyp bis zur Kammlinie ein bis zwei Jahre). 2 Instabilität: zeitveränderliche, kaum vorhersagbare Zustände; Ziel ist der stabile Zustand. 3 Abgleich der Zielsysteme: Leistung, Kosten, Zeit im Konflikt; lokale Abteilungsziele weichen vom globalen Ziel ab.",
+      "typ": "konzept",
+      "themen": [
+        "anlauf-spannungsfelder"
+      ],
+      "lernziel": "lz10-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-003",
+      "frage": "Woran lässt sich der Übergang in einen stabilen Zustand festmachen und welche Störungen sind typisch?",
+      "antwort": "Kriterien: Zeitpunkt nach Produktionsstart, erreichte Durchlaufzeit, Zahl fehlerfreier Teile, geplante Stückkosten, Qualitätsziele. Typische Störungen: Fehlteile, falsche Konstruktionsstände, Qualitätsmängel, fehlende Lager- und Bereitstellflächen, Unterkapazität, fehlende Werkzeug- oder Teilefreigabe.",
+      "typ": "konzept",
+      "themen": [
+        "anlauf-spannungsfelder"
+      ],
+      "lernziel": "lz10-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-004",
+      "frage": "Welche lokalen Ziele kollidieren im Anlauf?",
+      "antwort": "Entwicklung und Qualität wollen früh Informationen, aber einen späten Hochlauf; der Vertrieb will schnell hohe Stückzahlen; Produktionsplanung und Logistik wollen konstante Bedarfe. Globales Ziel ist der Erfolg des Serienanlaufs.",
+      "typ": "analyse",
+      "themen": [
+        "anlauf-spannungsfelder",
+        "zielkonflikte"
+      ],
+      "lernziel": "lz10-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-005",
+      "frage": "Nenne die elf Einflussgrößen auf den Anlauf.",
+      "antwort": "Vielfalt (Teile, Prozesse), Varianz (Varianten), Neuheitsgrad, Dimensionierung, Automatisierungsgrad, Mitarbeiterqualifikation, Produktionsform, Verkettung, Losgröße, Wertschöpfungstiefe, sprachliche und kulturelle Einflüsse – technologischer oder organisatorischer Natur.",
+      "typ": "begriff",
+      "themen": [
+        "anlauf-einflussgroessen"
+      ],
+      "lernziel": "lz10-3",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-006",
+      "frage": "Was zeigt die Anlaufkurve und wo endet sie?",
+      "antwort": "Das Produktionsvolumen je Zeitraum über die Anlaufperiode – von den ersten Teilen auf einer Qualifizierungslinie bis zur Kammlinie (geplante Normalproduktivität). Der steigende Verlauf folgt aus Lern- bzw. Erfahrungskurven.",
+      "typ": "begriff",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-007",
+      "frage": "Wie lautet die Anlaufkurve als Potenzfunktion?",
+      "antwort": "Yᵢ = α · xᵢ^β mit Yᵢ Output im Zeitraum i, xᵢ Zahl der Zeiträume seit Produktionsbeginn, α Output im ersten Zeitraum, β Anlaufexponent. Die Steigung wächst mit α und β. Am häufigsten verwendet.",
+      "typ": "rechnung",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "formeln": [
+        "anlaufkurve-potenz"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-008",
+      "frage": "Was ist die S-Kurve (Stanford-Kurve) des Anlaufs?",
+      "antwort": "In der Praxis typischer Verlauf: erst flach (Erprobung), dann steil (Lernen), dann Abflachen vor der Kammlinie. Mathematisch zwei Potenzfunktionen für zwei Bereiche: Bereich I Yᵢ = α_I · (xᵢ + c)^β_I, Bereich II Yᵢ = α_II · xᵢ^β_II.",
+      "typ": "rechnung",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "formeln": [
+        "anlaufkurve-s"
+      ],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-009",
+      "frage": "Wie wird eine Soll-Anlaufkurve aufgestellt?",
+      "antwort": "Zielgrößen festlegen (Kammlinienstückzahl, Markteintritt, kundenfähige Stückzahl bei Markteintritt), α aus Art der Umstellung und Produktionstests, β aus früheren ähnlichen Anläufen schätzen. Am Soll wird der Fortschritt gemessen; bei Abweichung greift das Anlaufmanagement ein.",
+      "typ": "konzept",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-010",
+      "frage": "Welche Stufen hat der Produktionsanlauf?",
+      "antwort": "1 Prototypenserie (Versuchswerkzeuge, Iterationen bis zum Serienwerkzeug), 2 Vorserie (nach Freigabe des Serienanlaufs, seriennahe Versuchswerkzeuge, noch nicht kundenfähig; Betriebsmittelplanung bis Ende Vorserie fertig), 3 Nullserie (alle Teile auf Serienwerkzeugen, Kaufteile aus Lieferantenserie, späteres Serienpersonal), 4 Produktionshochlauf vom SOP ('Job No. 1', erstes kundenfähiges Produkt) bis zur Kammlinie.",
+      "typ": "begriff",
+      "themen": [
+        "anlaufstufen"
+      ],
+      "lernziel": "lz10-5",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-011",
+      "frage": "Wie ist das Zielsystem im Anlauf nach Zeugträger aufgebaut?",
+      "antwort": "Drei Ebenen mit dynamischer Gewichtung: Ergebnisebene (Termin: Time-to-market, Time-to-volume; Effektivität; Effizienz), Betriebsebene (Phase 1 Qualität und Zuverlässigkeit der Anlagen, Phase 2 Mengenleistung, vor der Kammlinie organisatorische Maßnahmen), Basisebene (Erfahrungswissen als Kernkompetenz).",
+      "typ": "konzept",
+      "themen": [
+        "anlauf-zielsystem"
+      ],
+      "lernziel": "lz10-2",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-012",
+      "frage": "Warum ist Anlaufmanagement eine Querschnittsaufgabe?",
+      "antwort": "Im Anlauf werden alle zuvor getrennt geplanten Objekte und Disziplinen erstmals zusammengeführt – bei Hersteller und Zulieferern. Unterschiedliche Befugnisse und Interessen führen zu Reibungsverlusten, Kommunikationsdefiziten und Schuldzuweisungen; Fehler wirken auf nachfolgende Prozesse.",
+      "typ": "analyse",
+      "themen": [
+        "anlaufmanagement"
+      ],
+      "lernziel": "lz10-1",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.1"
+    },
+    {
+      "id": "k10-013",
+      "frage": "Parallele, sukzessive oder gestufte Produkteinführung?",
+      "antwort": "Parallel: alle Varianten gleichzeitig – kürzeste Time-to-market, aber Störungen überlagern sich. Sukzessiv: erst Grundvariante auf Kammlinie, dann Derivate – Probleme eindeutig zuordenbar, Erfahrung nutzbar, aber länger. Gestuft: sukzessiv mit möglichst großer Überlappung (Mischform).",
+      "typ": "analyse",
+      "themen": [
+        "produkteinfuehrung"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-014",
+      "frage": "Wie lässt sich ein Produktwechsel in der Fließfertigung gestalten?",
+      "antwort": "Radikaler Wechsel: fester Stopp, keine Mischproduktion – Risiko hoher Absatzverluste, steile Hochlaufkurve nötig. Blockumstellung und Leertaktmethode: gleitender Übergang auf derselben Linie – weniger Absatzverluste, aber höhere Anforderungen an Logistik und PPS.",
+      "typ": "konzept",
+      "themen": [
+        "produkteinfuehrung"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-015",
+      "frage": "Was ist das Ziel des Änderungsmanagements im Anlauf?",
+      "antwort": "Nicht die Zahl der Änderungen minimieren (sie bringen oft Qualität und Kostensenkung), sondern Änderungen in frühe Phasen vorverlagern. Phasen: Änderungsplanung (präventiv vermeiden, vorziehen, Auswirkungen abschätzen), Änderungsausführung, Änderungsabsicherung. Kostentreiber: isolierte Änderungen, unabgestimmte Einsatztermine, mehrere Änderungsstände, fehlende Dokumentation.",
+      "typ": "konzept",
+      "themen": [
+        "aenderungsmanagement"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-016",
+      "frage": "Wie funktioniert die Eskalation im Anlauf?",
+      "antwort": "Probleme, die das Gesamtziel gefährden, gehen an die nächsthöhere Ebene, die dann verantwortlich ist. Intern (Romberg) drei Stufen: Ressourcenkonflikte (nach zweimaliger erfolgloser Regelkommunikation muss eskaliert werden), Risikothemen (Änderungen, Planabweichungen), Budget/Projektverlust (bei Rechtsthemen oder Rückrufen Pflicht). Lieferanten: Kritikgespräch → Prozessaudit → höchste Stufe mit Ursachenanalyse.",
+      "typ": "konzept",
+      "themen": [
+        "aenderungsmanagement"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-017",
+      "frage": "Welche Störungen gibt es im Anlauf und wie geht man mit ihnen um?",
+      "antwort": "Extern (kein alleiniger Einfluss): Zulieferteile, Mitarbeitende, Anlagen, Informationen, Flächen, Dienstleistungen. Intern: unklare Verantwortung, falsche Stellenbesetzung, Fehler unter Zeitdruck. Prävention: Störungslisten, Simulation, Lieferantenbewertung, QS, fertigungsgerechte Konstruktion, Lean, TQM. Umgang: Planänderung vermeiden durch Antizipation (Reserven) oder Ignoranz (kleine Störungen) oder Planänderung durch Reaktion (Umplanung, Neuplanung).",
+      "typ": "konzept",
+      "themen": [
+        "stoerungsmanagement-anlauf"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-018",
+      "frage": "Wie wird im Anlauf qualifiziert?",
+      "antwort": "Multiplikatoren (Schlüsselpersonen, oft spätere Meister, früh in die Prozessentwicklung eingebunden, schulen später andere), Mentoring, anlaufgerechte Produktionsumgebung (Pilothalle, Pilot-/Qualifizierungslinie, temporär umgerüstete Serienlinie). Dilemma: viel Schulung senkt anfangs den Output ('lost sales'), wenig Schulung die Qualität → Linienpersonal früh einbinden; Erfahrungswissen sichern.",
+      "typ": "konzept",
+      "themen": [
+        "anlauf-qualifizierung"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-019",
+      "frage": "Was ist das Besondere an der Logistik im Anlauf?",
+      "antwort": "Vorserienlogistik muss schnell, flexibel und termintreu sein (Fehlteile verzögern den Anlauf) und ist eher technikorientiert, die Serienlogistik kostenorientiert. Anlauflager wegen Geheimhaltung, vieler Änderungsstände (verwechslungssicher) und paralleler Alt-/Neuteile.",
+      "typ": "konzept",
+      "themen": [
+        "anlaufmanagement",
+        "produktionslogistik"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-020",
+      "frage": "Warum und wie werden Lieferanten in den Anlauf integriert?",
+      "antwort": "Weil in der Produktentwicklung 50–70 % der späteren Kosten festgelegt werden – besonders Werkzeug- und Anlagenlieferanten früh einbinden. Formen: nicht koordinierte Einzel-F&E, koordinierte Einzel-F&E, gemeinsame F&E. Kritische Teilumfänge filtern und besonders begleiten.",
+      "typ": "konzept",
+      "themen": [
+        "lieferantenintegration"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    },
+    {
+      "id": "k10-021",
+      "frage": "Wie werden Personal- und Terminbedarf im Anlauf geplant?",
+      "antwort": "Personal (Ender): Modelldefinition (wenig Personal, hohe OEE), Eröffnungsverfahren (Heuristik oder lineare Optimierung), Verbesserungsverfahren (Anlaufsimulation mit Lerneffekten), Auswertung (Personalbedarfskennfelder). Termine (Gustmann): Anlaufkurven y = a · xᵇ mit Exponenten früherer Produkte (max. fünf Jahre alt), Aufwand des ersten Erzeugnisses per Regression. Produktionstests und Erstmusterprüfung nach PPAP.",
+      "typ": "konzept",
+      "themen": [
+        "anlaufmanagement",
+        "personalbedarf"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "formeln": [],
+      "ergaenzung": false,
+      "buchabschnitt": "10.2"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a10-01",
+      "typ": "reihenfolge",
+      "titel": "Stufen des Produktionsanlaufs",
+      "aufgabe": "Bringe die Stufen des Anlaufs in die richtige Reihenfolge.",
+      "themen": [
+        "anlaufstufen"
+      ],
+      "lernziel": "lz10-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Reihenfolge nach Burggräf/Schuh Abschn. 10.1.",
+      "buchabschnitt": "10.1",
+      "elemente": [
+        "Prototypenserie",
+        "Vorserie",
+        "Nullserie",
+        "SOP (Start of Production)",
+        "Produktionshochlauf bis zur Kammlinie",
+        "Serienbetrieb"
+      ]
+    },
+    {
+      "id": "a10-02",
+      "typ": "zuordnung",
+      "titel": "Merkmale der Anlaufstufen",
+      "aufgabe": "Ordne das Merkmal der Anlaufstufe zu.",
+      "themen": [
+        "anlaufstufen"
+      ],
+      "lernziel": "lz10-5",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 10.1 zusammengestellt.",
+      "buchabschnitt": "10.1",
+      "paare": [
+        {
+          "links": "Versuchswerkzeuge mit kurzer Lebensdauer, mehrere Iterationen",
+          "rechts": "Prototypenserie"
+        },
+        {
+          "links": "Seriennahe Versuchswerkzeuge, Teile noch nicht kundenfähig",
+          "rechts": "Vorserie"
+        },
+        {
+          "links": "Alle Teile auf Serienwerkzeugen, späteres Serienpersonal",
+          "rechts": "Nullserie"
+        },
+        {
+          "links": "Vom ersten kundenfähigen Produkt bis zur Kammlinie",
+          "rechts": "Produktionshochlauf"
+        }
+      ]
+    },
+    {
+      "id": "a10-03",
+      "typ": "zuordnung",
+      "titel": "Produkteinführung und Produktwechsel",
+      "aufgabe": "Ordne die Strategie ihrer Wirkung zu.",
+      "themen": [
+        "produkteinfuehrung"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aus Burggräf/Schuh Abschn. 10.2 zusammengestellt.",
+      "buchabschnitt": "10.2",
+      "paare": [
+        {
+          "links": "Parallele Einführung",
+          "rechts": "kürzeste Time-to-market, Störungen überlagern sich"
+        },
+        {
+          "links": "Sukzessive Einführung",
+          "rechts": "Probleme eindeutig zuordenbar, dauert länger"
+        },
+        {
+          "links": "Gestufte Einführung",
+          "rechts": "sukzessiv mit möglichst großer Überlappung"
+        },
+        {
+          "links": "Radikaler Wechsel",
+          "rechts": "fester Stopp, Risiko hoher Absatzverluste"
+        },
+        {
+          "links": "Leertaktmethode",
+          "rechts": "gleitender Übergang, höhere Anforderungen an Logistik und PPS"
+        }
+      ]
+    },
+    {
+      "id": "a10-04",
+      "typ": "wahr-falsch",
+      "titel": "Änderungs- und Störungsmanagement",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "aenderungsmanagement",
+        "stoerungsmanagement-anlauf"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aussagen aus Burggräf/Schuh Abschn. 10.2 zusammengestellt.",
+      "buchabschnitt": "10.2",
+      "aussagen": [
+        {
+          "aussage": "Ziel des Änderungsmanagements ist es, möglichst wenige Änderungen zuzulassen.",
+          "korrekt": false,
+          "begruendung": "Ziel ist die Vorverlagerung in frühe Phasen; Änderungen bringen oft Qualität und Kostensenkung."
+        },
+        {
+          "aussage": "Nach zweimaliger erfolgloser Regelkommunikation bei Ressourcenkonflikten muss eskaliert werden.",
+          "korrekt": true,
+          "begruendung": "Erste Eskalationsstufe nach Romberg."
+        },
+        {
+          "aussage": "Kleine Störungen bewusst nicht zu berücksichtigen, ist eine anerkannte Strategie.",
+          "korrekt": true,
+          "begruendung": "Ignoranz vermeidet Planänderungen bei kleinen Störungen."
+        },
+        {
+          "aussage": "Fehlende Bereitstellflächen sind eine interne Störung.",
+          "korrekt": false,
+          "begruendung": "Flächen zählen zu den externen Störungsobjekten (kein alleiniger Einfluss des Projekts)."
+        }
+      ]
+    },
+    {
+      "id": "a10-05",
+      "typ": "multiple-choice",
+      "titel": "Qualifizierungsdilemma",
+      "aufgabe": "Was ist der empfohlene Ausweg aus dem Dilemma 'viel Schulung kostet Output, wenig Schulung kostet Qualität'?",
+      "themen": [
+        "anlauf-qualifizierung"
+      ],
+      "lernziel": "lz10-6",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Frage aus Burggräf/Schuh Abschn. 10.2.",
+      "buchabschnitt": "10.2",
+      "optionen": [
+        "Schulung auf die Zeit nach der Kammlinie verschieben",
+        "Linienpersonal früh in die Prozessentwicklung einbinden (Multiplikatoren)",
+        "Nur externe Fachkräfte einsetzen",
+        "Den Anlauf mit Leiharbeit abdecken"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Multiplikatoren aus der Linie lernen das System in der Entwicklung kennen und schulen später die übrigen."
+    },
+    {
+      "id": "a10-06",
+      "typ": "rechnung",
+      "titel": "Anlaufkurve als Potenzfunktion",
+      "aufgabe": "Ein Anlauf folgt Yᵢ = 200 · xᵢ^0,5 (Stück je Monat). Wie hoch ist der Output im 9. Monat? Nach wie vielen Monaten ist die Kammlinie von 1.000 Stück/Monat erreicht?",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Funktion nach Burggräf/Schuh Abschn. 10.1.",
+      "buchabschnitt": "10.1",
+      "formeln": [
+        "anlaufkurve-potenz"
+      ],
+      "loesungsweg": [
+        "Y₉ = 200 · 9^0,5 = 200 · 3 = 600 Stück",
+        "1.000 = 200 · x^0,5 → x^0,5 = 5 → x = 25"
+      ],
+      "ergebnis": "600 Stück im 9. Monat; Kammlinie nach 25 Monaten.",
+      "antworten": [
+        {
+          "label": "Output Monat 9",
+          "wert": 600.0,
+          "einheit": "Stück",
+          "toleranz": 1
+        },
+        {
+          "label": "Monate bis Kammlinie",
+          "wert": 25.0,
+          "einheit": "Monate",
+          "toleranz": 0.5
+        }
+      ]
+    },
+    {
+      "id": "a10-07",
+      "typ": "rechnung",
+      "titel": "Einfluss des Anlaufexponenten",
+      "aufgabe": "Vergleiche zwei Anläufe mit α = 200: β = 0,5 und β = 0,6. Wie hoch ist jeweils der Output im 4. Monat?",
+      "themen": [
+        "anlaufkurve"
+      ],
+      "lernziel": "lz10-4",
+      "folie": null,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Übungsdaten frei gewählt; Funktion nach Burggräf/Schuh Abschn. 10.1.",
+      "buchabschnitt": "10.1",
+      "formeln": [
+        "anlaufkurve-potenz"
+      ],
+      "loesungsweg": [
+        "β = 0,5: 200 · 4^0,5 = 400 Stück",
+        "β = 0,6: 200 · 4^0,6 = 459,5 Stück",
+        "Größeres β → steilerer Anlauf"
+      ],
+      "ergebnis": "400 Stück gegenüber ≈ 459 Stück.",
+      "antworten": [
+        {
+          "label": "Output β = 0,5",
+          "wert": 400,
+          "einheit": "Stück",
+          "toleranz": 1
+        },
+        {
+          "label": "Output β = 0,6",
+          "wert": 459.5,
+          "einheit": "Stück",
+          "toleranz": 2
+        }
+      ]
+    }
+  ]
+}

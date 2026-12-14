@@ -1,0 +1,2041 @@
+{
+  "kapitel": 6,
+  "titel": "Ressourcenplanung: Fertigungsmittel und Personal",
+  "quelle": "FAPLAN_T7_Kapitel6.pdf (Blug, WS 2026/27, Termin 7)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz6-1",
+      "text": "Die vier Ressourcengruppen und ihre Schnittstellen zur Fabrik kennen"
+    },
+    {
+      "id": "lz6-2",
+      "text": "Aufstellarten von Werkzeugmaschinen begründet zuordnen"
+    },
+    {
+      "id": "lz6-3",
+      "text": "Die Zahl benötigter Maschinen aus einer Kapazitätsrechnung bestimmen"
+    },
+    {
+      "id": "lz6-4",
+      "text": "Den Personalbedarf quantitativ und qualitativ ermitteln"
+    },
+    {
+      "id": "lz6-5",
+      "text": "Lasten- und Pflichtenheft unterscheiden"
+    },
+    {
+      "id": "lz6-6",
+      "text": "Statische und dynamische Investitionsrechnungen anwenden"
+    },
+    {
+      "id": "lz6-7",
+      "text": "Die Anlagenliste der Halle erstellen und bewerten"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k6-001",
+      "frage": "Welche vier Ressourcengruppen unterscheidet die Ressourcenplanung?",
+      "antwort": "Personal, Fertigungsmittel, Montagemittel und Logistikmittel. Kern: Kapazitätsangebot gegen Kapazitätsbedarf → Anzahl der Ressourcen → Investitionsentscheidung.",
+      "typ": "begriff",
+      "themen": [
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 7,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-002",
+      "frage": "Welche Eingangsgrößen, Rahmenbedingungen und Ergebnisse hat die Ressourcenplanung?",
+      "antwort": "Eingang: vorhandener Maschinenkatalog, Personalbedarf, Kapazitätsbedarfsprofil. Aus dem Umfeld: tarifliche Arbeitszeit, Stunden je Schicht, Arbeitstage, Verfügbarkeit, Zeitnutzungsgrad. Rahmen: gesetzliche Vorgaben je Ressource und Standort (z. B. Brandschutz im Lager). Ergebnis: Anzahl der Ressourcen, Lastenheft, kapazitive Restriktionen, verfügbare Zeit je Person und Maschine; danach Vorgabezeiten, Investitions- und Betriebskosten, Qualifikationsprofil, Fläche.",
+      "typ": "konzept",
+      "themen": [
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 8,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-003",
+      "frage": "Wie führt der Weg vom Bedarf zur Investition?",
+      "antwort": "Kapazitätsplanung (Angebot gegen Bedarf) → Ressourcenmodule (Personal, Fertigung, Montage, Logistik) → Lasten- und Pflichtenheft → Bewertung (Geld und Nutzen) → Investitionsentscheidung (Kapitalbedarf, Zeitpunkt, Dauer). Bewertet wird quantitativ (Geld) und qualitativ (Nutzen); Kosten: Investition, Personal für den Betrieb, Betrieb und Wartung, Umsetzung.",
+      "typ": "konzept",
+      "themen": [
+        "ressourcenplanung",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 9,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-004",
+      "frage": "Warum ist Personal ein Erfolgsfaktor der Fabrikplanung?",
+      "antwort": "Erheblicher Kostenfaktor und zugleich strategischer Erfolgsfaktor; qualifizierte Leute braucht man mit Vorlauf; Wandlungsfähigkeit hängt an Technik und an Kompetenzen (fachliche Qualifikation plus Bereitschaft, sie in neuen Situationen einzusetzen). Anforderungen an Menschen folgen nicht beliebig aus der Technik.",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 11,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-005",
+      "frage": "Welche vier Faktoren bestimmen die menschliche Leistung?",
+      "antwort": "Konstitution (Körperbau, Erbanlagen – stabil, Arbeitsplatz anpassen), Disposition (Alter, Gesundheit – veränderlich, schwer beeinflussbar), Qualifikation und Kompetenz (Kenntnisse, Fertigkeiten – durch Lernen veränderbar), Anpassung (Ermüdung, Motivation – kurzfristig gestaltbar).",
+      "typ": "begriff",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 12,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-006",
+      "frage": "Nimmt die Leistung mit dem Alter ab?",
+      "antwort": "Generell nicht belegbar. Manche Fähigkeiten nehmen zu (soziale Kompetenz); was nachlässt (Sehen, Reaktion, Kraft), lässt sich oft ausgleichen; belastende Bedingungen ermüden Ältere schneller. Ziel: alternsgerechte, gesundheitserhaltende Arbeitsgestaltung.",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 13,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-007",
+      "frage": "Welche Bewertungsebenen menschengerechter Arbeit gibt es?",
+      "antwort": "Ausführbar → schädigungslos → erträglich → zumutbar → beeinträchtigungsfrei. Soziotechnischer Ansatz: soziales und technisches Teilsystem gleichzeitig gestalten; humane Arbeit ist zugleich effektiv und effizient; Technisierungsgrad und Prozesse legen Aufgaben fest, deshalb früh bewerten.",
+      "typ": "begriff",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 14,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-008",
+      "frage": "Was braucht und was liefert die Personalplanung im Planungsprozess?",
+      "antwort": "Sie braucht: Anforderungsprofile aus künftigen Aufgaben, quantitativen und qualitativen Bedarf, Zeit für Beschaffung und Entwicklung. Sie liefert früh: regionales Arbeitskräfteangebot, Personalkosten, Flexibilisierungspotenziale.",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-009",
+      "frage": "Wie werden Werkzeugmaschinen gegliedert?",
+      "antwort": "Einzelmaschinen: Universalmaschinen (spanend, Sonderverfahren, z. B. Fräsmaschine) und Einzweckmaschinen (eine Aufgabe, z. B. Kurbelwellen). Mehrmaschinensysteme: nicht universell (Rundtaktmaschine, Transferstraße) und universell (flexible Fertigungszelle, flexibles Fertigungssystem). Benennung nach dem Hauptverfahren; mehrere Verfahren: 'Bearbeitungs-', z. B. Bearbeitungszentrum.",
+      "typ": "begriff",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 16,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-010",
+      "frage": "Wie verhalten sich Produktivität und Flexibilität bei Werkzeugmaschinen?",
+      "antwort": "Mehrmaschinensysteme sind produktiver, aber weniger flexibel; Einzelmaschinen flexibler, aber weniger produktiv. Reihenfolge von produktiv nach flexibel: Transferstraße, Rundtaktmaschine, flexibles Fertigungssystem, flexible Fertigungszelle, Bearbeitungszentrum, Universalmaschine. Trend: modular und wandlungsfähig.",
+      "typ": "konzept",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 17,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-011",
+      "frage": "Was sind Werkzeuge und was ist die wirtschaftliche Standzeit?",
+      "antwort": "Fertigungsmittel, die durch Relativbewegung Form oder Lage ändern. Standzeit: vom Anschnitt bis zum Unbrauchbarwerden. Wirtschaftliche Standzeit: erreicht, wenn die Aufbereitung teurer ist als die Restwertdifferenz. Universal- gegen Sonderwerkzeuge: Kosten gegen Bearbeitungszeit; modular z. B. Wendeschneidplatte mit Klemmhalter.",
+      "typ": "begriff",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 19,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-012",
+      "frage": "Welche Aufgaben und Hauptforderungen haben Vorrichtungen?",
+      "antwort": "Werkstück positionieren, halten, spannen, ggf. Werkzeug führen. Hauptforderungen: Kräfte sicher aufnehmen, Arbeitsraum kollisionsfrei. Betätigung manuell, pneumatisch, hydraulisch, elektrisch. Einheitliche Schnittstellen (Steilkegel, Hohlschaftkegel, PSC) bestimmen, wie schnell sich eine Maschine umrüsten lässt.",
+      "typ": "begriff",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-013",
+      "frage": "Warum ist die Genauigkeit beim Fräsen nur so gut wie das schwächste Glied?",
+      "antwort": "Zwei Kraftflüsse laufen von der Wirkstelle ins Gestell (Werkstück–Vorrichtung–Tisch–Gestell und Werkzeug–Werkzeugaufnahme–Hauptspindel–Spindelkasten/Ständer–Gestell); jedes Glied verformt sich statisch, dynamisch, thermisch. Die Schnittstellen zwischen den Gliedern bestimmen die Wechselzeiten.",
+      "typ": "analyse",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 21,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-014",
+      "frage": "Welche Zusatzeinrichtungen brauchen Werkzeugmaschinen?",
+      "antwort": "Schmierung (Zentralschmierung, Verbrauchs- oder Umlaufanlage), Temperierung gegen thermische Verformung, Minimalmengenschmierung (10–50 ml je Prozessstunde, Aerosol durchs Werkzeug), Späneentsorgung (Fördern, Zentrifugieren, Brikettieren), Kühlschmierstoffaufbereitung (Sedimentieren, Filtrieren, Magnetabscheiden) – dezentral je Maschine oder zentral für mehrere.",
+      "typ": "begriff",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-015",
+      "frage": "Welche Aufstellart passt zu welcher Maschinengruppe?",
+      "antwort": "Kleine, steife Maschinen (Dreh-, Fräsmaschine): direkt auf dem Hallenboden, ggf. Stellelemente. Umformmaschinen (Presse, Hammer) erzeugen Erschütterungen: Aktivisolierung (weiche Abfederung). Feinbearbeitung (Schleifen, Feindrehen) ist empfindlich: Fundamentblock, elastisch gelagert (passiv). Große Maschinen (Portalfräse, Bohrwerk) mit zu wenig Eigensteifigkeit: Fundament versteift die Maschine.",
+      "typ": "konzept",
+      "themen": [
+        "aufstellarten"
+      ],
+      "lernziel": "lz6-2",
+      "folie": 23,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-016",
+      "frage": "Aktive vs. passive Isolierung – was ist der Unterschied?",
+      "antwort": "Aktiv: die Störquelle (z. B. Presse) wird weich abgefedert, damit ihre Erschütterungen nicht in die Umgebung gehen. Passiv: die empfindliche Maschine (z. B. Koordinatenmessmaschine, Schleifmaschine) steht auf einem elastisch gelagerten Fundamentblock und wird vor Erschütterungen von außen geschützt.",
+      "typ": "analyse",
+      "themen": [
+        "aufstellarten"
+      ],
+      "lernziel": "lz6-2",
+      "folie": 23,
+      "formeln": [],
+      "ergaenzung": true,
+      "hinweis": "Begriff 'passiv' steht auf Folie 26 (Koordinatenmessmaschine); die Gegenüberstellung aktiv/passiv ist hier zusammengefasst."
+    },
+    {
+      "id": "k6-017",
+      "frage": "Welche Medien und Emissionen muss man bei Werkzeugmaschinen einplanen?",
+      "antwort": "Strom (Anschlusswerte), Druckluft (Druck und Menge auch bei maximaler Auslastung), Prozessgase (z. B. Laserstrahlschweißen). Emissionen: Schwingungen, Staub, Dämpfe, Lärm, Felder → Absaugung. Kühlschmierstoff: vermeiden, reduzieren, ersetzen.",
+      "typ": "konzept",
+      "themen": [
+        "werkzeugmaschinen",
+        "aufstellarten"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 24,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-018",
+      "frage": "Welche Aufgaben umfasst die Montage?",
+      "antwort": "Fügen (DIN 8593, Hauptaufgabe), Handhaben (Speichern, Zuführen, Ordnen, Transportieren), Kontrollieren/Prüfen, Justieren, Inbetriebnahme (Parametrieren, Qualitätsprozesse). Bei mechatronischen Produkten gehört die Inbetriebnahme zur Montage.",
+      "typ": "begriff",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 28,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-019",
+      "frage": "Was gibt die Ordnungszahl an?",
+      "antwort": "Ordnungszahl = Orientierungsgrad / Positionierungsgrad, je 0 bis 3. Schüttgut in der Kiste: 0/0; orientiert in der Rinne: 3/2; greifbereit: 3/3. Wendelförderer ordnen durch Vibration (Gleiten oder Mikrowurf); höhere Amplitude fördert schneller, aber mit Mikrowurf und mehr Lärm. Werkstückträger sind die Schnittstelle zwischen Transport und Werkstück.",
+      "typ": "begriff",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 29,
+      "formeln": [
+        "ordnungszahl"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-020",
+      "frage": "Welche Bauformen von Industrierobotern gibt es?",
+      "antwort": "Portal (drei Linearachsen, großer Arbeitsraum), Knickarm (sechs Drehachsen, Allrounder), SCARA (schnell in der Ebene, Bestücken, Fügen), Zylinder- und Polarroboter (Dreh- und Schubachsen, kompakt). Hauptachsen positionieren (max. drei), Nebenachsen im Handgelenk orientieren. Flexibel, aber teuer – manchmal genügt ein einfaches Handhabungsgerät.",
+      "typ": "begriff",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 30,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-021",
+      "frage": "Welche Arten des Fügens nach DIN 8593 gibt es und was entscheidet über die Lösbarkeit?",
+      "antwort": "Zusammensetzen, Füllen, An- und Einpressen, Fügen durch Urformen (Umspritzen) und Umformen (Nieten), u. a. Schrauben und Kleben. Ob die Verbindung form-, kraft- oder stoffschlüssig ist, entscheidet über die Lösbarkeit. Schrauben: häufigstes Verfahren (sicher, werkstoffunabhängig, automatisierbar); Kleben immer wichtiger (Adhäsion und Kohäsion).",
+      "typ": "begriff",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 31,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-022",
+      "frage": "Welche Automatisierungsstufen gibt es beim Schrauben und wann sind sie sinnvoll?",
+      "antwort": "Manuell (Schraubendreher, Drehmomentschlüssel): Einzelstück, Versuch, Demontage. Handgeführt motorisch (Akkuschrauber mit Abschaltung): kleine Serien, wechselnde Teile. Stationär geführt (Gelenkarm, Reaktionsarm): hohe Momente, Ergonomie. Automatisch (Schraubspindel am Roboter, Mehrspindler): große Stückzahl, Dokumentationspflicht. Die Schwierigkeit steigt exponentiell mit der Zahl gleichzeitig zu verschraubender Teile.",
+      "typ": "konzept",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-023",
+      "frage": "Was gehört zur Inbetriebnahme – und was nicht?",
+      "antwort": "Dazu: Justage (geplant, gleicht Abweichungen aus), Parametrierung (Werte übergeben, z. B. Kennfelder), Funktionsprüfung. Nicht dazu: Nacharbeit (ungeplant, vermeiden). Tipp: produkteigene Sensorik und Aktorik nutzen, das spart Prüftechnik.",
+      "typ": "konzept",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-024",
+      "frage": "Woraus besteht ein Montagesystem und wie begegnet man Änderungen?",
+      "antwort": "Module: Basis (Profile, Plattform), Zuführung (Speicher, Greifer), Transport (mit/ohne Werkstückträger), Prozess (Schrauben, Kleben, Prüfen), Zusatz (Not-Aus, Lichtschranke, HMI). Änderungstreiber: Stückzahl und Variantenmix, Prozess- und Produktwechsel, Standortwechsel. Antwort: Modularisierung – Automatisierungsgrad skalieren, Module neu kombinieren; mehr Investition, aber längere Nutzung.",
+      "typ": "konzept",
+      "themen": [
+        "montagetechnik",
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 34,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-025",
+      "frage": "Welche Schnittstellen hat ein Montagesystem zur Fabrik?",
+      "antwort": "Energie (Strom, Druckluft, ggf. Wärme und Kälte), Daten (durchgängige Bauteildaten, Fabriknetze), Bau (Tragfähigkeit von Boden oder Decke), Logistik (Bereitstellung, Kommissionierbereich, Versand). Für jede Ein- und Ausgangsgröße eine definierte Schnittstelle.",
+      "typ": "konzept",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-026",
+      "frage": "Wie werden Ladungsträger eingeteilt und welche Funktionen haben sie?",
+      "antwort": "Tragend (Flach-, Rollpalette: stapelbare Güter), tragend + umschließend (Behälter, Gitterbox: schüttbar, schutzbedürftig), tragend + umschließend + abschließend (Container, Tankpalette: Gase, Flüssigkeiten). Funktionen: Schutz, Lagerung, Transport, Identifikation und Information. Ziel: wenige Varianten, geringe Investitions- und Prozesskosten.",
+      "typ": "begriff",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 37,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-027",
+      "frage": "Welche Belastungen wirken auf Ladungsträger und was brauchen Mehrwegsysteme?",
+      "antwort": "Physikalische, klimatische, biologische Belastungen – meist gleichzeitig; größtes Problem ist unsachgemäßer Gebrauch (z. B. Abladen mit dem Stapler). Mehrwegsysteme brauchen Rücktransport, Reinigung, Verwaltung; Pool-Systeme nutzen tauschbare Normträger wie Europalette und Gitterbox.",
+      "typ": "konzept",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 38,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-028",
+      "frage": "Nach welchen Aspekten unterscheidet man Lager und Lagerstrategien?",
+      "antwort": "Funktion (Vorrats-, Puffer-, Verteillager), Lagermittel (statisch: Block-/Zeilenlager; dynamisch: z. B. Durchlaufregal), Lagergut (Schütt- oder Stückgut, Gefahrgut gesondert), Platzvergabe (fest oder chaotisch), Auslagerung (Fifo gegen Überalterung oder Lifo; Wegoptimierung).",
+      "typ": "begriff",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 39,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-029",
+      "frage": "Wie gliedern sich Lagermittel?",
+      "antwort": "Statisch (Gut ruht): ohne Gestell (Blocklager, Bodenzeilenlager) oder mit Gestell (Fach-, Paletten-, Hochregal, Einfahrregal). Dynamisch (Gut bewegt sich): im Gestell (Verschiebe-, Durchlauf-, Umlaufregal) oder auf Fördermitteln. Auswahl nach Artikelzahl, Artikelverteilung und Beschaffenheit; Bedientechnik nach Ein- und Auslagerungen.",
+      "typ": "begriff",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 40,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-030",
+      "frage": "Stetig- vs. Unstetigförderer?",
+      "antwort": "Stetigförderer: kontinuierlicher Strom in eine Richtung (Band, Kette, Rollen-, Kugelbahn) – hoher Durchsatz, aber ortsfest. Unstetigförderer: Arbeitsspiele mit Last- und Leerfahrten; flurgebunden (Stapler, Hubwagen, Regalbediengerät) oder flurfrei (Brückenkran, Elektrohängebahn). Ein Stapler allein ohne Peripherie ist nur noch selten wirtschaftlich – Übergabestellen und Puffer mitplanen.",
+      "typ": "begriff",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 41,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-031",
+      "frage": "Wie verteilt sich die Kommissionierzeit und was folgt daraus?",
+      "antwort": "Wegzeit (Gehen, Fahren) 40–60 %, Orientierungszeit (Lesen, Suchen) 20–30 %, Rest Greifzeit und Sonstiges. Wege sind der größte Zeitanteil, deshalb setzen Optimierungen fast immer dort an.",
+      "typ": "analyse",
+      "themen": [
+        "logistiksysteme",
+        "kommissionierung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 42,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-032",
+      "frage": "Welche Entscheidung zur Fördertechnik fiel für die Halle?",
+      "antwort": "Kran geprüft und verworfen → Stapler und Hubwagen; dafür werden 482 m² Verkehrsfläche gebraucht.",
+      "typ": "analyse",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-7",
+      "folie": 41,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-033",
+      "frage": "In welchen Schritten läuft die Ressourcenplanung ab?",
+      "antwort": "6.2.1 Voruntersuchung (Anforderung, Kapazität), 6.2.2 Aufgaben und Personal, 6.2.3 Fertigungssysteme, 6.2.4 Montagesysteme, 6.2.5 Logistiksysteme. Ergebnis: Art und Anzahl der Betriebsmittel plus Anforderungen im Lastenheft. Grundlage: festgelegte Prozesse aus Fertigung und Montage.",
+      "typ": "konzept",
+      "themen": [
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 48,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-034",
+      "frage": "Welche Merkmale erfasst die Bauteilanalyse?",
+      "antwort": "Organisatorisch (Stückzahl, Losgröße, Termine, Varianten), technologisch (Verfahren, Werkstoff, Genauigkeit, Oberfläche), geometrisch (Werkstückgröße, Formelemente, Gewicht). Bauteil + Technologiekette → Bearbeitungsaufgabe → Anforderungen an die Maschine.",
+      "typ": "konzept",
+      "themen": [
+        "ressourcenplanung",
+        "profilabgleich"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 49,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-035",
+      "frage": "Was wird beim Profilabgleich verglichen?",
+      "antwort": "Bearbeitungsprofil des Bauteils (Werkstückgröße, Verfahren, Zahl der Formelemente, Geometrie, Genauigkeit) mit dem Ressourcenprofil der Maschine (Arbeitsraum, Steuerung, Genauigkeit, mögliche Verfahren, Wirtschaftlichkeit, Umwelt). Erst wenn das Bauteil qualitativ auf die Maschine passt, wird die Kapazität gerechnet.",
+      "typ": "konzept",
+      "themen": [
+        "profilabgleich"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 50,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-036",
+      "frage": "Wie berechnet man die Maschinenzahl?",
+      "antwort": "Bedarf = Σ [n · tₛ + n · (tᵣ / LG)] / (NG · ZG); Angebot je Maschine = h/Schicht · Schichten/Tag · Tage/Jahr; Maschinenzahl = ⌈Bedarf / Angebot⌉. n Stückzahl/Jahr, tₛ Stückzeit, tᵣ Rüstzeit je Los, LG Losgröße, NG Nutzungsgrad, ZG Zeitgrad (Erfahrungswerte).",
+      "typ": "rechnung",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 51,
+      "formeln": [
+        "maschinenzahl-ressourcen"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-037",
+      "frage": "Rechenbeispiel: 20.000 Teile/Jahr, 6 min Stückzeit, 1 h Rüsten je Los, LG 500, NG 0,85, ZG 1,0, 8 h · 1 Schicht · 220 d. Wie viele Maschinen?",
+      "antwort": "Bearbeitung 2.000 h + Rüsten 40 Lose · 1 h = 40 h → 2.040 h / 0,85 = 2.400 h. Angebot 8 · 1 · 220 = 1.760 h. 2.400 / 1.760 = 1,36 → 2 Maschinen – oder 1 Maschine in 2 Schichten mit 68 % Auslastung.",
+      "typ": "rechnung",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 52,
+      "formeln": [
+        "maschinenzahl-ressourcen"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-038",
+      "frage": "Nach welchen Kriterien gestaltet man Arbeitsaufgaben?",
+      "antwort": "Vollständigkeit (vorbereiten, ausführen, kontrollieren), Autonomie (Spielräume bei Inhalt, Zeit, Qualität), Kooperation (gemeinsame Aufgaben, räumliche Nähe), Anforderungsvielfalt (sensorisch, kognitiv, motorisch), Lernen (Qualifikation erhalten und erweitern). Zielkonflikt: kurze Takte gegen Spielräume – mit den Beschäftigten lösen.",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 55,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-039",
+      "frage": "Welche Arten des Personalbedarfs gibt es?",
+      "antwort": "Einsatzbedarf (für die Aufgaben) + Reservebedarf (Urlaub, Krankheit, Weiterbildung) = Bruttobedarf. Bruttobedarf − Bestand (Sollwert ± Zu- und Abgänge) = Nettobedarf. Netto positiv: Neubedarf (zusätzliche Stellen) oder Ersatzbedarf (Abgänge ersetzen). Netto negativ: Überdeckung → Versetzung, Freisetzung. Immer mit Anzahl, Art, Zeitpunkt, Dauer und Ort.",
+      "typ": "begriff",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 56,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-040",
+      "frage": "Welche Methoden der Personalbedarfsplanung gibt es und wie genau sind sie?",
+      "antwort": "Niedrig: Schätzung, Expertenbefragung (langfristig; Delphi, Szenariotechnik). Mittel: stochastische Verfahren (Bedarf als Funktion der Arbeitsmenge), Kennzahlenmethode (stabile Relation, z. B. Stück je Arbeitsstunde), Stellenplanmethode (alle Betriebsgrößen, auch qualitativ). Hoch: Rosenkranzformel (Bürotätigkeiten mit verschiedenen Bearbeitungszeiten), Personalbemessung (kurz-/mittelfristig, Zeiten nach REFA oder MTM).",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 57,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-041",
+      "frage": "Wie rechnet die Personalbemessung?",
+      "antwort": "Einsatzbedarf = Σ (Arbeitsmenge · Zeit je Vorgang) / verfügbare Zeit je Person; Bruttobedarf = Einsatzbedarf · (1 + Ausfallquote); danach Vergleich mit dem Bestand. Beispiel: 12.000 · 9 min = 1.800 h; / 1.600 h = 1,13; × 1,12 = 1,26 Personen.",
+      "typ": "rechnung",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 58,
+      "formeln": [
+        "personalbemessung"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-042",
+      "frage": "Wie funktioniert die Kennzahlenmethode im Beispiel Arbeitszeitverkürzung?",
+      "antwort": "Heute 200 Beschäftigte · 1.702 h = 340.400 h. Erforderlich 342.879 h/Jahr. Nach Verkürzung (35 h · 46 Wochen) 1.610 h je Beschäftigtem → 342.879 / 1.610 ≈ 213 Beschäftigte, also 13 mehr.",
+      "typ": "rechnung",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 59,
+      "formeln": [
+        "kennzahlenmethode"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-043",
+      "frage": "Wie ermittelt man den qualitativen Personalbedarf?",
+      "antwort": "Stellenbeschreibung (Aufgaben, Verantwortung, Befugnisse; Einordnung mit Bezeichnung, Vorgesetzten, Vertretung; Ziele der Stelle) und Anforderungsprofil (Fachkenntnisse, Berufserfahrung, intellektuelle Fähigkeiten, soziale Kompetenz, ggf. Führung). Anforderungsprofil (Soll) gegen Qualifikationsprofil (Ist) → Unter- oder Überdeckung.",
+      "typ": "konzept",
+      "themen": [
+        "anforderungsprofil",
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 60,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-044",
+      "frage": "Wie wird Personal beschafft, ausgewählt und entwickelt?",
+      "antwort": "Beschaffen: intern (Kenntnis, Vertrauen; §93 BetrVG interne Ausschreibung) oder extern, wenn intern nicht reicht. Auswählen: mehrere Instrumente, Gütekriterien Reliabilität, Validität, Objektivität; AGG: keine Benachteiligung. Entwickeln: Soll-Ist-Vergleich der Profile, Anlernen vor Inbetriebnahme, Herstellerschulungen. Fehlt qualifiziertes Personal, verzögert sich die Inbetriebnahme – auch bei fertiger Halle.",
+      "typ": "konzept",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 61,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-045",
+      "frage": "Welche Anforderungen sind bei der Planung von Fertigungssystemen zu beachten?",
+      "antwort": "Technologisch: Genauigkeit (statisch, dynamisch, thermisch), Festigkeit, Arbeitsraum, Technologieverträglichkeit (Erschütterungsquellen nicht neben Präzision). Wirtschaftlich: Automatisierung inkl. Materialfluss, Investition, Betrieb. Vorschriften: Maschinenrichtlinie bzw. ab 2027 Maschinenverordnung (EU) 2023/1230, DIN EN ISO 12100, Umwelt. Die Struktur folgt aus Stückzahl und Ähnlichkeit der Erzeugnisse.",
+      "typ": "konzept",
+      "themen": [
+        "werkzeugmaschinen",
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-046",
+      "frage": "Wie plant man Montagesysteme?",
+      "antwort": "Vom Produkt (Funktion, Aufbau, Stückliste) über den Prozess (Reihenfolge: Vorrangmatrix, Vorranggraph) und die Organisation (Takt, Vor- und Endmontage, Puffer) zu den Betriebsmitteln (aus den Prozessanforderungen). Wechselwirkungen statt Einbahnstraße: Montierbarkeit gehört in die Konstruktion; Takt oft nur durch Vervielfachen von Stationen erreichbar. Liefert Fläche und Anforderungen an die Bereitstellungslogistik.",
+      "typ": "konzept",
+      "themen": [
+        "montagetechnik",
+        "vorranggraph"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 63,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-047",
+      "frage": "Wie plant man Logistiksysteme?",
+      "antwort": "Teilefamilien nach Größe, Stückzahl, Orten bilden; je Familie Ladungsträger, Lager, Fördermittel festlegen; wenige Einzellösungen, hohe Kompatibilität; Förderketten per Nutzwertanalyse bewerten. Ladungsträgerentwicklung: Vorentwicklung, Detailentwicklung, Weiterentwicklung; Maße am häufigsten Transportmittel ausrichten. Lagertyp nach Raum, Zugriffsart und -häufigkeit, Artikelzahl und Lagergut.",
+      "typ": "konzept",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 64,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-048",
+      "frage": "Welche Investitionsarten gibt es und wonach wird entschieden?",
+      "antwort": "Erstinvestition (Gründung, Neubau), Ersatzinvestition (alte Anlage ersetzen), Rationalisierung (gleiche Leistung billiger), Erweiterung (mehr Kapazität); Mischformen sind die Regel. Ablauf: Aufgabe → Alternativen → Mengen und Werte → Rechnung → Entscheidung. Kriterien: Liquidität, Rentabilität, Risiko, Sozialwirkung.",
+      "typ": "begriff",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 66,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-049",
+      "frage": "Lastenheft vs. Pflichtenheft?",
+      "antwort": "Lastenheft (Auftraggeber): Was und wofür soll geleistet werden? Alle Anforderungen und Wünsche; Angebots- und Vertragsgrundlage. Pflichtenheft (Auftragnehmer): Wie und womit wird umgesetzt? Prüft die Realisierbarkeit, mit Kosten, Terminen, Meilensteinen; oft stufenweise, eng abgestimmt.",
+      "typ": "begriff",
+      "themen": [
+        "lastenheft-pflichtenheft"
+      ],
+      "lernziel": "lz6-5",
+      "folie": 67,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-050",
+      "frage": "Welche sieben Abschnitte hat ein Lastenheft?",
+      "antwort": "1 Anlass, Ziele, Randbedingungen; 2 Ist- und Soll-Zustand; 3 Schnittstellen; 4 Systemtechnik (Leistungsdaten, Verfügbarkeit, Sicherheit, Gewährleistung); 5 Inbetriebnahme und Einsatz (Dokumentation, Montage, Schulung, Betrieb); 6 Qualität (Abnahmen, Wartbarkeit, Qualitätsnachweis); 7 Projektabwicklung (Zuständigkeiten, Steuerung, Dokumentation).",
+      "typ": "begriff",
+      "themen": [
+        "lastenheft-pflichtenheft"
+      ],
+      "lernziel": "lz6-5",
+      "folie": 68,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-051",
+      "frage": "Welche Verfahren der Investitionsbewertung gibt es?",
+      "antwort": "Statisch: Kosten-, Gewinnvergleich, Rentabilität, Amortisation. Dynamisch: Kapitalwert, Endwert, Annuität, interner Zinsfuß, dynamische Amortisation, VoFi. Unsicherheit: Sensitivitätsanalyse, Szenariotechnik, Best/Worst Case. Nutzwert: Nutzwertanalyse, paarweiser Vergleich, Portfolio. Zwei Fragen: Lohnt es sich überhaupt? Welche Alternative ist besser?",
+      "typ": "konzept",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 69,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-052",
+      "frage": "Nenne Kriterium, Voraussetzung und Wahlregel der vier statischen Verfahren.",
+      "antwort": "Kostenvergleich: Abschreibung + kalk. Zinsen + Betriebskosten; gleiche Erlöse; geringste Kosten. Gewinnvergleich: Erlös − Kosten; Erlöse zurechenbar; höchster Gewinn. Rentabilität: Gewinn vor Zinsen / Ø Kapital; Vergleichszins bekannt; höchste Rendite. Amortisation: Investition / Ø Rückfluss; gleichmäßiger Rückfluss; kürzeste Zeit.",
+      "typ": "konzept",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 70,
+      "formeln": [
+        "kostenvergleich-statisch",
+        "rentabilitaet",
+        "amortisation-statisch"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-053",
+      "frage": "Was ist die Schwäche statischer Verfahren?",
+      "antwort": "Sie rechnen mit Durchschnitten und ignorieren den Zeitpunkt der Zahlungen. Maschine A (Gewinn 30 → 70 T€) und B (70 → 30 T€) haben beide 50 T€ im Schnitt und sind statisch gleich gut; dynamisch ist B besser, weil frühes Geld mehr wert ist.",
+      "typ": "analyse",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-054",
+      "frage": "Wie lautet der Kapitalwert und wie wird er gedeutet?",
+      "antwort": "C₀ = −I₀ + Σ (Eₜ − Aₜ) · (1 + i)⁻ᵗ. C₀ > 0: Die Investition verzinst sich über dem Kalkulationszins und schafft einen Mehrwert in Höhe des Kapitalwerts. Beispiel: I₀ 100.000 €, 30.000 €/Jahr, 5 Jahre, 8 % → RBF 3,9927, Barwert 119.781 €, C₀ = 19.781 €.",
+      "typ": "rechnung",
+      "themen": [
+        "kapitalwert-begriff",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 72,
+      "formeln": [
+        "kapitalwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-055",
+      "frage": "Was sagen Endwert und Annuität?",
+      "antwort": "Endwert: Wert am Ende, liquiditätswirksam (C₀ · (1+i)ⁿ, z. B. 19.781 · 1,08⁵ = 29.065 €). Annuität: gleicher Betrag pro Jahr (C₀ · Annuitätenfaktor, z. B. 19.781 · 0,2505 = 4.954 €/Jahr). Gleiche Rangfolge wie der Kapitalwert – drei Blickwinkel auf dieselbe Zahlungsreihe.",
+      "typ": "rechnung",
+      "themen": [
+        "kapitalwert-begriff",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 73,
+      "formeln": [
+        "endwert",
+        "annuitaet"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-056",
+      "frage": "Was ist der interne Zinsfuß und warum entscheidet im Zweifel der Kapitalwert?",
+      "antwort": "Der Zins r, bei dem der Kapitalwert null wird: 0 = −I₀ + Σ (Eₜ − Aₜ) · (1 + r)⁻ᵗ (Beispiel r ≈ 15,2 % > 8 %). Zinsfuß und Kapitalwert können verschieden entscheiden: A (−1 €, +10 €) hat 900 %, B (−10 €, +30 €) 200 %, aber bei 10 % Kapitalwert A 8,09 €, B 17,27 €. Maßgeblich ist der Kapitalwert → B.",
+      "typ": "analyse",
+      "themen": [
+        "kapitalwert-begriff",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 74,
+      "formeln": [
+        "interner-zinsfuss",
+        "kapitalwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-057",
+      "frage": "Statische vs. dynamische Amortisation im Beispiel?",
+      "antwort": "Statisch: 100.000 / 30.000 = 3,33 Jahre. Dynamisch (abgezinste Rückflüsse) ≈ 4,03 Jahre. Kurze Amortisation = geringes Risiko; Abzinsen verlängert die Zeit.",
+      "typ": "rechnung",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 75,
+      "formeln": [
+        "amortisation-statisch"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-058",
+      "frage": "Welche Größe ist im Kapitalwert-Beispiel am kritischsten?",
+      "antwort": "Rückfluss und Nutzungsdauer, nicht der Zins: Rückfluss −10 % → 7.803 € (lohnt), −20 % → −4.175 € (lohnt nicht), Zins 10 % → 13.724 € (lohnt), Nutzungsdauer 4 Jahre → −636 € (lohnt nicht).",
+      "typ": "analyse",
+      "themen": [
+        "sensitivitaetsanalyse",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 76,
+      "formeln": [
+        "kapitalwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-059",
+      "frage": "Wie wird das Flurförderzeug der Halle per Nutzwertanalyse gewählt?",
+      "antwort": "Kriterien und Gewichte: Flexibilität beim Rangieren 30 %, Großteile/Traglast 25 %, Flächenbedarf 15 %, Investition 15 %, Sicherheit 15 %. Nutzwerte: Stapler 7,35, Deichselstapler + Hubwagen 6,80, Deckenkran 5,75 → Stapler. Gewichte per paarweisem Vergleich herleiten; ergänzend Portfolio aus Wirtschaftlichkeit und Nutzwert.",
+      "typ": "rechnung",
+      "themen": [
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 77,
+      "formeln": [
+        "nutzwert"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-060",
+      "frage": "Welche Qualifikationen müssen für die Halle vor der Inbetriebnahme geschult sein?",
+      "antwort": "Laserschutz, Hochvolt, Stapler, Robotik und Sicherheit.",
+      "typ": "analyse",
+      "themen": [
+        "anforderungsprofil"
+      ],
+      "lernziel": "lz6-7",
+      "folie": 92,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k6-061",
+      "frage": "Was folgt aus Kapitel 6 für die Halle?",
+      "antwort": "Standard-Aufstellplätze machen künftige Maschinen planbar; Bodenplatte für die schwerste denkbare Anlage auslegen oder Zonen festlegen; Qualifikationen vor Inbetriebnahme (Laser, Hochvolt, Stapler, Robotik); Investitionen mit Betrieb und Sensitivität bewerten, nicht nur den Kaufpreis.",
+      "typ": "analyse",
+      "themen": [
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-7",
+      "folie": 95,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a6-01",
+      "typ": "zuordnung",
+      "titel": "Aufstellart wählen",
+      "aufgabe": "Ordne jeder Anlage der Halle die passende Aufstellung zu.",
+      "themen": [
+        "aufstellarten"
+      ],
+      "lernziel": "lz6-2",
+      "folie": 25,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Fräsmaschine (Feni-X)",
+          "rechts": "direkt auf dem Hallenboden, Stellelemente – Herstellerangabe prüfen"
+        },
+        {
+          "links": "Koordinatenmessmaschine",
+          "rechts": "passiv isoliert auf Fundamentblock, nicht neben Erschütterungsquellen"
+        },
+        {
+          "links": "Hydraulische Presse",
+          "rechts": "aktiv isoliert – schützt Messtechnik und Versuche in der Nähe"
+        },
+        {
+          "links": "Laserschneidanlage 4 × 6 m",
+          "rechts": "fest auf dem Hallenboden mit Schutzzone, Absaugung, Medien dauerhaft"
+        }
+      ]
+    },
+    {
+      "id": "a6-02",
+      "typ": "zuordnung",
+      "titel": "Maschinengruppe und Aufstellung",
+      "aufgabe": "Ordne die Maschinengruppen ihrer Aufstellart zu.",
+      "themen": [
+        "aufstellarten"
+      ],
+      "lernziel": "lz6-2",
+      "folie": 23,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Kleine, steife Maschinen (Dreh-, Fräsmaschine)",
+          "rechts": "direkt auf dem Hallenboden, ggf. Stellelemente"
+        },
+        {
+          "links": "Umformmaschinen (Presse, Hammer)",
+          "rechts": "Aktivisolierung: weiche Abfederung"
+        },
+        {
+          "links": "Feinbearbeitung (Schleifen, Feindrehen)",
+          "rechts": "Fundamentblock, elastisch gelagert"
+        },
+        {
+          "links": "Große Maschinen (Portalfräse, Bohrwerk)",
+          "rechts": "Fundament versteift die Maschine"
+        }
+      ]
+    },
+    {
+      "id": "a6-03",
+      "typ": "zuordnung",
+      "titel": "Ressourcen der Halle",
+      "aufgabe": "Welcher Ressourcengruppe gehört die Ressource an, und welche Schnittstelle zur Halle ist die wichtigste?",
+      "themen": [
+        "ressourcenplanung"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 43,
+      "herkunft": "folie-uebung",
+      "ergaenzung": true,
+      "hinweis": "Die Folie stellt die Übung ohne Lösung. Lösung abgeleitet aus Folien 17, 82–83 (Anlagenliste: Gruppe, Medien und Schutz).",
+      "paare": [
+        {
+          "links": "Laserschneidanlage",
+          "rechts": "Fertigungsmittel – Absaugung, Strom, Laserschutzzone"
+        },
+        {
+          "links": "Hebebühne",
+          "rechts": "Montagemittel – Strom, Bodentragfähigkeit"
+        },
+        {
+          "links": "Palettierroboter",
+          "rechts": "Logistikmittel – Strom, Daten, Schutzbereich"
+        },
+        {
+          "links": "Sicherheitscontainer Batterien",
+          "rechts": "Logistikmittel (Lager) – Aufstellung außen mit Sicherheitsabstand"
+        },
+        {
+          "links": "Bestückungszelle",
+          "rechts": "Montagemittel – Strom, Daten"
+        },
+        {
+          "links": "Stapler",
+          "rechts": "Logistikmittel – Stellplatz mit Ladepunkt, Verkehrsfläche"
+        },
+        {
+          "links": "Regalsystem",
+          "rechts": "Logistikmittel (Lager) – Fläche, Bodentragfähigkeit, Zugang"
+        },
+        {
+          "links": "Laserschutzbeauftragte Person",
+          "rechts": "Personal – Qualifikation vor Inbetriebnahme der Laser"
+        }
+      ]
+    },
+    {
+      "id": "a6-04",
+      "typ": "wahr-falsch",
+      "titel": "Kurzquiz Teil 1",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "werkzeugmaschinen",
+        "aufstellarten",
+        "montagetechnik",
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 45,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "aussagen": [
+        {
+          "aussage": "Mehrmaschinensysteme sind produktiver und flexibler als Einzelmaschinen.",
+          "korrekt": false,
+          "begruendung": "Produktiver, aber weniger flexibel (Abb. 6.1)."
+        },
+        {
+          "aussage": "Eine Presse wird aktiv isoliert, um die Umgebung zu schützen.",
+          "korrekt": true,
+          "begruendung": "Die weiche Abfederung hält Erschütterungen von der Umgebung fern."
+        },
+        {
+          "aussage": "Nacharbeit ist Teil der Inbetriebnahme.",
+          "korrekt": false,
+          "begruendung": "Nacharbeit ist ungeplant; Justage ist geplant und gehört dazu."
+        },
+        {
+          "aussage": "Schüttgut hat die Ordnungszahl 0/0.",
+          "korrekt": true,
+          "begruendung": "Weder orientiert noch positioniert."
+        },
+        {
+          "aussage": "Ein Stapler allein ist meist ein wirtschaftliches Fördersystem.",
+          "korrekt": false,
+          "begruendung": "Ohne steuernde Peripherie nur noch selten wirtschaftlich."
+        }
+      ]
+    },
+    {
+      "id": "a6-05",
+      "typ": "reihenfolge",
+      "titel": "Werkzeugmaschinen nach Produktivität",
+      "aufgabe": "Ordne von der produktivsten (am wenigsten flexiblen) zur flexibelsten Bauform.",
+      "themen": [
+        "werkzeugmaschinen"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 17,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Transferstraße",
+        "Rundtaktmaschine",
+        "flexibles Fertigungssystem",
+        "flexible Fertigungszelle",
+        "Bearbeitungszentrum",
+        "Universalmaschine"
+      ]
+    },
+    {
+      "id": "a6-06",
+      "typ": "zuordnung",
+      "titel": "Leistungsfaktoren des Menschen",
+      "aufgabe": "Ordne die Leistungsfaktoren ihrem Beispiel und ihrer Gestaltbarkeit zu.",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 12,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Konstitution",
+          "rechts": "Körperbau, Erbanlagen – stabil, Arbeitsplatz anpassen"
+        },
+        {
+          "links": "Disposition",
+          "rechts": "Alter, Gesundheit – veränderlich, schwer beeinflussbar"
+        },
+        {
+          "links": "Qualifikation und Kompetenz",
+          "rechts": "Kenntnisse, Fertigkeiten – durch Lernen veränderbar"
+        },
+        {
+          "links": "Anpassung",
+          "rechts": "Ermüdung, Motivation – kurzfristig gestaltbar"
+        }
+      ]
+    },
+    {
+      "id": "a6-07",
+      "typ": "zuordnung",
+      "titel": "Ladungsträger",
+      "aufgabe": "Ordne die Ladungsträgerart dem typischen Gut zu.",
+      "themen": [
+        "logistiksysteme"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 37,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "tragend (Flach-, Rollpalette)",
+          "rechts": "stapelbare Güter"
+        },
+        {
+          "links": "tragend + umschließend (Behälter, Gitterbox)",
+          "rechts": "schüttbare, schutzbedürftige Güter"
+        },
+        {
+          "links": "tragend + umschließend + abschließend (Container, Tankpalette)",
+          "rechts": "Gase, Flüssigkeiten"
+        }
+      ]
+    },
+    {
+      "id": "a6-08",
+      "typ": "zuordnung",
+      "titel": "Schrauben automatisieren",
+      "aufgabe": "Ordne die Automatisierungsstufe dem Einsatzfall zu.",
+      "themen": [
+        "montagetechnik"
+      ],
+      "lernziel": "lz6-1",
+      "folie": 32,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "manuell (Schraubendreher, Drehmomentschlüssel)",
+          "rechts": "Einzelstück, Versuch, Demontage"
+        },
+        {
+          "links": "handgeführt, motorisch (Akkuschrauber)",
+          "rechts": "kleine Serien, wechselnde Teile"
+        },
+        {
+          "links": "stationär geführt (Gelenkarm, Reaktionsarm)",
+          "rechts": "hohe Momente, Ergonomie"
+        },
+        {
+          "links": "automatisch (Schraubspindel am Roboter, Mehrspindler)",
+          "rechts": "große Stückzahl, Dokumentationspflicht"
+        }
+      ]
+    },
+    {
+      "id": "a6-09",
+      "typ": "rechnung",
+      "titel": "Rechenbeispiel Maschinenzahl",
+      "aufgabe": "Wie viele Maschinen werden gebraucht? Alternative: Wie hoch ist die Auslastung, wenn eine Maschine in zwei Schichten läuft?",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 52,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "maschinenzahl-ressourcen"
+      ],
+      "gegeben": [
+        "n = 20.000 Teile/Jahr, tₛ = 6 min",
+        "tᵣ = 60 min je Los, LG = 500",
+        "NG = 0,85, ZG = 1,0",
+        "Angebot: 8 h · 1 Schicht · 220 Tage"
+      ],
+      "gesucht": [
+        "Kapazitätsbedarf [h]",
+        "Angebot je Maschine [h]",
+        "Maschinenzahl",
+        "Auslastung bei 1 Maschine, 2 Schichten"
+      ],
+      "loesungsweg": [
+        "Bearbeitung: 20.000 · 6 min = 2.000 h",
+        "Rüsten: 40 Lose · 1 h = 40 h",
+        "Bedarf: 2.040 h / 0,85 = 2.400 h",
+        "Angebot: 8 · 1 · 220 = 1.760 h",
+        "2.400 / 1.760 = 1,36 → 2 Maschinen",
+        "Alternativ 1 Maschine, 2 Schichten: 2.400 / 3.520 = 68 % Auslastung"
+      ],
+      "ergebnis": "2 Maschinen in einer Schicht oder 1 Maschine in zwei Schichten mit 68 % Auslastung.",
+      "antworten": [
+        {
+          "label": "Kapazitätsbedarf",
+          "wert": 2400,
+          "einheit": "h",
+          "toleranz": 24.0
+        },
+        {
+          "label": "Angebot je Maschine",
+          "wert": 1760,
+          "einheit": "h",
+          "toleranz": 17.6
+        },
+        {
+          "label": "Maschinenzahl",
+          "wert": 2,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Auslastung 1 Maschine, 2 Schichten",
+          "wert": 68,
+          "einheit": "%",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a6-10",
+      "typ": "rechnung",
+      "titel": "Übung Maschinenzahl",
+      "aufgabe": "Wie viele Maschinen werden gebraucht, und wie hoch ist die Auslastung?",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 54,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "formeln": [
+        "maschinenzahl-ressourcen"
+      ],
+      "gegeben": [
+        "8.000 Teile/Jahr, Stückzeit 12 min",
+        "2 h Rüsten je Los, Losgröße 200",
+        "Nutzungsgrad 0,8, Zeitgrad 1,0",
+        "2 Schichten à 7,5 h, 230 Arbeitstage"
+      ],
+      "gesucht": [
+        "Kapazitätsbedarf [h]",
+        "Angebot je Maschine [h]",
+        "Maschinenzahl",
+        "Auslastung"
+      ],
+      "loesungsweg": [
+        "Bearbeitung: 8.000 · 12 min = 1.600 h",
+        "Rüsten: 40 Lose · 2 h = 80 h",
+        "Bedarf: 1.680 h / 0,8 = 2.100 h",
+        "Angebot: 7,5 h · 2 · 230 = 3.450 h",
+        "2.100 / 3.450 = 0,61 → 1 Maschine, Auslastung 61 %"
+      ],
+      "ergebnis": "1 Maschine, Auslastung 61 %.",
+      "antworten": [
+        {
+          "label": "Kapazitätsbedarf",
+          "wert": 2100,
+          "einheit": "h",
+          "toleranz": 21.0
+        },
+        {
+          "label": "Angebot je Maschine",
+          "wert": 3450.0,
+          "einheit": "h",
+          "toleranz": 34.5
+        },
+        {
+          "label": "Maschinenzahl",
+          "wert": 1,
+          "einheit": "",
+          "toleranz": 0
+        },
+        {
+          "label": "Auslastung",
+          "wert": 61,
+          "einheit": "%",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a6-11",
+      "typ": "rechnung",
+      "titel": "Kurzquiz: Maschinenzahl",
+      "aufgabe": "Bedarf 4.000 h, Nutzungsgrad 0,8, Angebot 1.600 h je Maschine: Wie viele Maschinen?",
+      "themen": [
+        "kapazitaetsbedarf"
+      ],
+      "lernziel": "lz6-3",
+      "folie": 79,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "formeln": [
+        "maschinenzahl-ressourcen"
+      ],
+      "loesungsweg": [
+        "4.000 h / 0,8 = 5.000 h",
+        "5.000 / 1.600 = 3,1 → aufrunden"
+      ],
+      "ergebnis": "4 Maschinen.",
+      "antworten": [
+        {
+          "label": "Maschinenzahl",
+          "wert": 4,
+          "einheit": "",
+          "toleranz": 0
+        }
+      ]
+    },
+    {
+      "id": "a6-12",
+      "typ": "rechnung",
+      "titel": "Personalbemessung",
+      "aufgabe": "Wie hoch sind Einsatz- und Bruttobedarf?",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 58,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "personalbemessung"
+      ],
+      "gegeben": [
+        "Arbeitsmenge 12.000 Vorgänge/Jahr, 9 min je Vorgang",
+        "verfügbare Zeit 1.600 h je Person",
+        "Ausfallquote 12 %"
+      ],
+      "gesucht": [
+        "Einsatzbedarf [Personen]",
+        "Bruttobedarf [Personen]"
+      ],
+      "loesungsweg": [
+        "12.000 · 9 min = 1.800 h",
+        "1.800 / 1.600 = 1,12 Personen (Einsatzbedarf)",
+        "1,12 · 1,12 = 1,26 Personen (Bruttobedarf)"
+      ],
+      "ergebnis": "Einsatzbedarf 1,12, Bruttobedarf 1,26 Personen.",
+      "antworten": [
+        {
+          "label": "Einsatzbedarf",
+          "wert": 1.12,
+          "einheit": "Personen",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Bruttobedarf",
+          "wert": 1.26,
+          "einheit": "Personen",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a6-13",
+      "typ": "rechnung",
+      "titel": "Kennzahlenmethode",
+      "aufgabe": "Wie viele Beschäftigte werden nach der Arbeitszeitverkürzung gebraucht?",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 59,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kennzahlenmethode"
+      ],
+      "gegeben": [
+        "heute 200 Beschäftigte à 1.702 h/Jahr",
+        "erforderlich 342.879 Arbeitsstunden/Jahr",
+        "künftig 35 h · 46 Wochen je Beschäftigtem"
+      ],
+      "gesucht": [
+        "Stunden je Beschäftigtem",
+        "Bruttopersonalbedarf",
+        "Mehrbedarf"
+      ],
+      "loesungsweg": [
+        "Heute: 200 · 1.702 = 340.400 h",
+        "Künftig: 35 · 46 = 1.610 h je Beschäftigtem",
+        "342.879 / 1.610 = 213,0 ≈ 213 Beschäftigte",
+        "Mehrbedarf 213 − 200 = 13"
+      ],
+      "ergebnis": "≈ 213 Beschäftigte (+13).",
+      "antworten": [
+        {
+          "label": "Stunden je Beschäftigtem",
+          "wert": 1610,
+          "einheit": "h",
+          "toleranz": 0
+        },
+        {
+          "label": "Bruttopersonalbedarf",
+          "wert": 213,
+          "einheit": "Beschäftigte",
+          "toleranz": 1
+        },
+        {
+          "label": "Mehrbedarf",
+          "wert": 13,
+          "einheit": "Beschäftigte",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a6-14",
+      "typ": "rechnung",
+      "titel": "Praxisphase A2: Personalbedarf der Halle",
+      "aufgabe": "Berechne Einsatz- und Bruttobedarf in VZÄ und vergleiche mit den geplanten ca. 6 VZÄ.",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 92,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": false,
+      "formeln": [
+        "personalbemessung"
+      ],
+      "gegeben": [
+        "Tätigkeiten in der Halle: 4.000 h/Jahr (Übungsdaten)",
+        "1.700 h je VZÄ, davon 40 % in der Halle",
+        "Reserve 10 %",
+        "geplant ca. 10 Personen bzw. 6 VZÄ"
+      ],
+      "gesucht": [
+        "verfügbare Hallenzeit je VZÄ",
+        "Einsatzbedarf [VZÄ]",
+        "Bruttobedarf [VZÄ]",
+        "Deckung"
+      ],
+      "loesungsweg": [
+        "1.700 h · 40 % = 680 h je VZÄ",
+        "4.000 / 680 = 5,9 VZÄ",
+        "5,9 · 1,1 = 6,5 VZÄ",
+        "geplant ca. 6 VZÄ → Unterdeckung ≈ 0,5 VZÄ",
+        "Profile: Laserschutz, Hochvolt, Stapler, Robotik und Sicherheit"
+      ],
+      "ergebnis": "5,9 VZÄ Einsatzbedarf, 6,5 VZÄ brutto, Unterdeckung ≈ 0,5 VZÄ.",
+      "antworten": [
+        {
+          "label": "verfügbare Zeit je VZÄ",
+          "wert": 680,
+          "einheit": "h",
+          "toleranz": 0
+        },
+        {
+          "label": "Einsatzbedarf",
+          "wert": 5.9,
+          "einheit": "VZÄ",
+          "toleranz": 0.05
+        },
+        {
+          "label": "Bruttobedarf",
+          "wert": 6.5,
+          "einheit": "VZÄ",
+          "toleranz": 0.05
+        },
+        {
+          "label": "Unterdeckung",
+          "wert": 0.5,
+          "einheit": "VZÄ",
+          "toleranz": 0.1
+        }
+      ]
+    },
+    {
+      "id": "a6-15",
+      "typ": "rechnung",
+      "titel": "Kapitalwert, Endwert, Annuität",
+      "aufgabe": "Berechne für die Investition Kapitalwert, Endwert und Annuität und entscheide, ob sie sich lohnt.",
+      "themen": [
+        "kapitalwert-begriff",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 72,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kapitalwert",
+        "endwert",
+        "annuitaet"
+      ],
+      "gegeben": [
+        "Investition I₀ = 100.000 €",
+        "Rückfluss 30.000 €/Jahr",
+        "Nutzungsdauer 5 Jahre",
+        "Kalkulationszins 8 %"
+      ],
+      "gesucht": [
+        "Rentenbarwertfaktor",
+        "Kapitalwert",
+        "Endwert",
+        "Annuität"
+      ],
+      "loesungsweg": [
+        "RBF = (1 − 1,08⁻⁵) / 0,08 = 3,9927",
+        "Barwert: 30.000 · 3,9927 = 119.781 €",
+        "C₀ = −100.000 + 119.781 = 19.781 €",
+        "Endwert: 19.781 · 1,08⁵ = 29.065 €",
+        "Annuität: 19.781 · 0,2505 = 4.954 €/Jahr",
+        "C₀ > 0 → lohnt sich gegenüber dem Kalkulationszins"
+      ],
+      "ergebnis": "C₀ = 19.781 €, Endwert 29.065 €, Annuität 4.954 €/Jahr – die Investition lohnt sich.",
+      "antworten": [
+        {
+          "label": "Rentenbarwertfaktor",
+          "wert": 3.9927,
+          "einheit": "",
+          "toleranz": 0.001
+        },
+        {
+          "label": "Kapitalwert",
+          "wert": 19781,
+          "einheit": "€",
+          "toleranz": 5
+        },
+        {
+          "label": "Endwert",
+          "wert": 29065,
+          "einheit": "€",
+          "toleranz": 10
+        },
+        {
+          "label": "Annuität",
+          "wert": 4954,
+          "einheit": "€/Jahr",
+          "toleranz": 5
+        }
+      ]
+    },
+    {
+      "id": "a6-16",
+      "typ": "rechnung",
+      "titel": "Interner Zinsfuß und Amortisation",
+      "aufgabe": "Für das Kapitalwert-Beispiel (100.000 €, 30.000 €/Jahr, 5 Jahre, 8 %): Bestimme die statische Amortisationszeit und schätze dynamische Amortisation und internen Zinsfuß.",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 75,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": true,
+      "hinweis": "Rechenweg für dynamische Amortisation und Zinsfuß selbst ergänzt; die Folien nennen nur die Ergebnisse.",
+      "formeln": [
+        "amortisation-statisch",
+        "interner-zinsfuss"
+      ],
+      "loesungsweg": [
+        "Statisch: 100.000 / 30.000 = 3,33 Jahre",
+        "Dynamisch: kumulierte Barwerte nach 4 Jahren = 99.364 €; Rest 636 € / Barwert Jahr 5 20.417 € → ≈ 4,03 Jahre",
+        "Zinsfuß: −100.000 + 30.000 · RBF(r; 5) = 0 → r ≈ 15,2 % (Iteration, z. B. RBF = 3,3333)",
+        "r > 8 % → lohnt sich"
+      ],
+      "ergebnis": "Statisch 3,33 Jahre, dynamisch ≈ 4,03 Jahre, interner Zinsfuß ≈ 15,2 %.",
+      "antworten": [
+        {
+          "label": "Amortisation statisch",
+          "wert": 3.33,
+          "einheit": "Jahre",
+          "toleranz": 0.02
+        },
+        {
+          "label": "Amortisation dynamisch",
+          "wert": 4.03,
+          "einheit": "Jahre",
+          "toleranz": 0.05
+        },
+        {
+          "label": "Interner Zinsfuß",
+          "wert": 15.2,
+          "einheit": "%",
+          "toleranz": 0.3
+        }
+      ]
+    },
+    {
+      "id": "a6-17",
+      "typ": "rechnung",
+      "titel": "Sensitivität des Kapitalwerts",
+      "aufgabe": "Berechne den Kapitalwert des Beispiels (100.000 €, 30.000 €/Jahr, 5 Jahre, 8 %) für vier Szenarien. Welche Größe ist kritisch?",
+      "themen": [
+        "sensitivitaetsanalyse",
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 76,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "kapitalwert"
+      ],
+      "loesungsweg": [
+        "Rückfluss −10 %: 7.803 € → lohnt",
+        "Rückfluss −20 %: -4.175 € → lohnt nicht",
+        "Zins 10 %: 13.724 € → lohnt",
+        "Nutzungsdauer 4 Jahre: -636 € → lohnt nicht",
+        "Kritisch: Rückfluss und Nutzungsdauer, nicht der Zins"
+      ],
+      "ergebnis": "7.803 € / −4.175 € / 13.724 € / −636 €; kritisch sind Rückfluss und Nutzungsdauer.",
+      "antworten": [
+        {
+          "label": "Rückfluss −10 %",
+          "wert": 7803,
+          "einheit": "€",
+          "toleranz": 10
+        },
+        {
+          "label": "Rückfluss −20 %",
+          "wert": -4175,
+          "einheit": "€",
+          "toleranz": 10
+        },
+        {
+          "label": "Zins 10 %",
+          "wert": 13724,
+          "einheit": "€",
+          "toleranz": 10
+        },
+        {
+          "label": "Nutzungsdauer 4 Jahre",
+          "wert": -636,
+          "einheit": "€",
+          "toleranz": 10
+        }
+      ]
+    },
+    {
+      "id": "a6-18",
+      "typ": "rechnung",
+      "titel": "Zinsfuß gegen Kapitalwert",
+      "aufgabe": "A: heute −1 €, nach 1 Jahr +10 €. B: heute −10 €, nach 1 Jahr +30 €. Berechne Zinsfuß und Kapitalwert bei 10 % und entscheide.",
+      "themen": [
+        "investitionsrechnung",
+        "kapitalwert-begriff"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 74,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "interner-zinsfuss",
+        "kapitalwert"
+      ],
+      "loesungsweg": [
+        "Zinsfuß A: 10/1 − 1 = 900 %; B: 30/10 − 1 = 200 %",
+        "Kapitalwert A: −1 + 10/1,1 = 8,09 €",
+        "Kapitalwert B: −10 + 30/1,1 = 17,27 €",
+        "Maßgeblich ist der Kapitalwert → B"
+      ],
+      "ergebnis": "Zinsfuß A 900 %, B 200 %; Kapitalwert A 8,09 €, B 17,27 € → B wählen.",
+      "antworten": [
+        {
+          "label": "Zinsfuß A",
+          "wert": 900,
+          "einheit": "%",
+          "toleranz": 1
+        },
+        {
+          "label": "Zinsfuß B",
+          "wert": 200,
+          "einheit": "%",
+          "toleranz": 1
+        },
+        {
+          "label": "Kapitalwert A",
+          "wert": 8.09,
+          "einheit": "€",
+          "toleranz": 0.02
+        },
+        {
+          "label": "Kapitalwert B",
+          "wert": 17.27,
+          "einheit": "€",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a6-19",
+      "typ": "rechnung",
+      "titel": "Nutzwertanalyse Flurförderzeug",
+      "aufgabe": "Berechne die Nutzwerte der drei Alternativen und wähle.",
+      "themen": [
+        "nutzwertanalyse"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 77,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "nutzwert"
+      ],
+      "gegeben": [
+        "Gewichte: Flexibilität 30 %, Großteile/Traglast 25 %, Flächenbedarf 15 %, Investition 15 %, Sicherheit 15 %",
+        "Stapler: 9 / 9 / 4 / 6 / 6",
+        "Deichselstapler + Hubwagen: 7 / 5 / 7 / 8 / 8",
+        "Deckenkran: 3 / 8 / 9 / 3 / 7"
+      ],
+      "loesungsweg": [
+        "Stapler: 0,30·9 + 0,25·9 + 0,15·4 + 0,15·6 + 0,15·6 = 7,35",
+        "Deichselstapler + Hubwagen: 0,30·7 + 0,25·5 + 0,15·7 + 0,15·8 + 0,15·8 = 6,80",
+        "Deckenkran: 0,30·3 + 0,25·8 + 0,15·9 + 0,15·3 + 0,15·7 = 5,75",
+        "Höchster Nutzwert: Stapler"
+      ],
+      "ergebnis": "Stapler 7,35, Deichselstapler + Hubwagen 6,80, Deckenkran 5,75 → Stapler.",
+      "antworten": [
+        {
+          "label": "Stapler",
+          "wert": 7.35,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Deichselstapler + Hubwagen",
+          "wert": 6.8,
+          "einheit": "",
+          "toleranz": 0.01
+        },
+        {
+          "label": "Deckenkran",
+          "wert": 5.75,
+          "einheit": "",
+          "toleranz": 0.01
+        }
+      ]
+    },
+    {
+      "id": "a6-20",
+      "typ": "rechnung",
+      "titel": "Praxisphase A3: Flurförderzeug kaufen oder mieten",
+      "aufgabe": "Vergleiche Kauf und Miete statisch und dynamisch, bestimme die Amortisation und prüfe die Sensitivität für 40 Einsatztage. Ab wie vielen Tagen lohnt der Kauf?",
+      "themen": [
+        "investitionsrechnung",
+        "kapitalwert-begriff"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 93,
+      "herkunft": "folie-praxisphase",
+      "ergaenzung": false,
+      "formeln": [
+        "kostenvergleich-statisch",
+        "kapitalwert",
+        "amortisation-statisch"
+      ],
+      "gegeben": [
+        "Kauf Elektrostapler: 45.000 €, Restwert 5.000 € nach 8 Jahren, laufend 2.500 €/Jahr",
+        "Miete: 150 € je Einsatztag, 60 Tage/Jahr, 12 Anlieferungen à 100 €",
+        "Kalkulationszins 5 %"
+      ],
+      "gesucht": [
+        "Kosten Kauf statisch [€/Jahr]",
+        "Kosten Miete [€/Jahr]",
+        "Kapitalwert Kauf − Miete",
+        "Amortisation statisch",
+        "Kapitalwert bei 40 Tagen",
+        "Break-even [Tage]"
+      ],
+      "loesungsweg": [
+        "Kauf: Abschreibung (45.000 − 5.000)/8 = 5.000 + kalk. Zinsen (45.000 + 5.000)/2 · 5 % = 1.250 + Betrieb 2.500 = 8.750 €/Jahr",
+        "Miete: 60 · 150 + 12 · 100 = 10.200 €/Jahr",
+        "Einsparung durch Kauf: 10.200 − 2.500 = 7.700 €/Jahr; RBF(5 %; 8) = 6,4632; Abzinsfaktor 1,05⁻⁸ = 0,6768",
+        "C₀ = −45.000 + 7.700 · 6,4632 + 5.000 · 0,6768 = 8.151 €",
+        "Amortisation statisch: 45.000 / 7.700 ≈ 5,8 Jahre",
+        "40 Tage: Miete 7.200 €, Einsparung 4.700 € → C₀ = -11.239 € → Miete besser",
+        "Break-even: C₀ = 0 bei ≈ 51,6 Tagen → ab ca. 52 Einsatztagen lohnt der Kauf"
+      ],
+      "ergebnis": "Kauf 8.750 €/Jahr gegen Miete 10.200 €/Jahr; C₀ = 8.151 €, Amortisation 5,8 Jahre; bei 40 Tagen −11.239 €; Kauf lohnt ab ca. 52 Tagen. Qualitativ für den Kauf: jederzeit verfügbar (Flusskonzept aus Termin 6).",
+      "antworten": [
+        {
+          "label": "Kosten Kauf statisch",
+          "wert": 8750,
+          "einheit": "€/Jahr",
+          "toleranz": 5
+        },
+        {
+          "label": "Kosten Miete",
+          "wert": 10200,
+          "einheit": "€/Jahr",
+          "toleranz": 5
+        },
+        {
+          "label": "Kapitalwert Kauf − Miete",
+          "wert": 8151,
+          "einheit": "€",
+          "toleranz": 20
+        },
+        {
+          "label": "Amortisation statisch",
+          "wert": 5.8,
+          "einheit": "Jahre",
+          "toleranz": 0.1
+        },
+        {
+          "label": "Kapitalwert bei 40 Tagen",
+          "wert": -11239,
+          "einheit": "€",
+          "toleranz": 20
+        },
+        {
+          "label": "Break-even",
+          "wert": 52,
+          "einheit": "Tage",
+          "toleranz": 1
+        }
+      ]
+    },
+    {
+      "id": "a6-21",
+      "typ": "multiple-choice",
+      "titel": "Kurzquiz: Pflichtenheft",
+      "aufgabe": "Wer schreibt das Pflichtenheft?",
+      "themen": [
+        "lastenheft-pflichtenheft"
+      ],
+      "lernziel": "lz6-5",
+      "folie": 79,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "optionen": [
+        "Der Auftraggeber",
+        "Der Auftragnehmer",
+        "Die Genehmigungsbehörde",
+        "Der Betriebsrat"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Der Auftragnehmer beschreibt im Pflichtenheft, wie und womit er die Anforderungen des Lastenhefts umsetzt."
+    },
+    {
+      "id": "a6-22",
+      "typ": "multiple-choice",
+      "titel": "Kurzquiz: Kapitalwert positiv",
+      "aufgabe": "Was heißt es, wenn der Kapitalwert positiv ist?",
+      "themen": [
+        "kapitalwert-begriff"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 79,
+      "herkunft": "folie-uebung",
+      "ergaenzung": false,
+      "optionen": [
+        "Die Investition amortisiert sich im ersten Jahr",
+        "Die Investition verzinst sich über dem Kalkulationszins und schafft einen Mehrwert in Höhe des Kapitalwerts",
+        "Der interne Zinsfuß ist kleiner als der Kalkulationszins",
+        "Die Erlöse sind größer als die Investition"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "C₀ > 0: Verzinsung über dem Kalkulationszins, Mehrwert in Höhe des Kapitalwerts."
+    },
+    {
+      "id": "a6-23",
+      "typ": "zuordnung",
+      "titel": "Lastenheft in sieben Abschnitten",
+      "aufgabe": "Ordne die Inhalte am Beispiel Laserschneidanlage dem Abschnitt des Lastenhefts zu.",
+      "themen": [
+        "lastenheft-pflichtenheft"
+      ],
+      "lernziel": "lz6-5",
+      "folie": 68,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Anlass, Ziele, Randbedingungen",
+          "rechts": "Trennprozesse für Re-X, Aufbau-Termin"
+        },
+        {
+          "links": "Ist- und Soll-Zustand",
+          "rechts": "heute keine Fläche – Soll: fester Platz ca. 40 m²"
+        },
+        {
+          "links": "Schnittstellen",
+          "rechts": "Absaugung und Filter, Strom, Daten, Laserschutzzone"
+        },
+        {
+          "links": "Systemtechnik",
+          "rechts": "Leistungsdaten, Verfügbarkeit, Sicherheit, Gewährleistung"
+        },
+        {
+          "links": "Inbetriebnahme und Einsatz",
+          "rechts": "Dokumentation, Montage, Schulung, Betrieb"
+        },
+        {
+          "links": "Qualität",
+          "rechts": "Abnahmen, Wartbarkeit, Qualitätsnachweis"
+        },
+        {
+          "links": "Projektabwicklung",
+          "rechts": "Zuständigkeiten, Steuerung, Dokumentation"
+        }
+      ]
+    },
+    {
+      "id": "a6-24",
+      "typ": "zuordnung",
+      "titel": "Lasten- oder Pflichtenheft?",
+      "aufgabe": "Ordne die Aussage dem richtigen Dokument zu.",
+      "themen": [
+        "lastenheft-pflichtenheft"
+      ],
+      "lernziel": "lz6-5",
+      "folie": 67,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Was und wofür soll geleistet werden?",
+          "rechts": "Lastenheft"
+        },
+        {
+          "links": "Wie und womit wird umgesetzt?",
+          "rechts": "Pflichtenheft"
+        },
+        {
+          "links": "Angebots- und Vertragsgrundlage",
+          "rechts": "Lastenheft"
+        },
+        {
+          "links": "Prüft die Realisierbarkeit mit Kosten, Terminen, Meilensteinen",
+          "rechts": "Pflichtenheft"
+        }
+      ]
+    },
+    {
+      "id": "a6-25",
+      "typ": "zuordnung",
+      "titel": "Statische Investitionsverfahren",
+      "aufgabe": "Ordne jedem Verfahren seine Wahlregel zu.",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 70,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Kostenvergleich",
+          "rechts": "geringste Kosten (Voraussetzung: gleiche Erlöse)"
+        },
+        {
+          "links": "Gewinnvergleich",
+          "rechts": "höchster Gewinn (Erlöse zurechenbar)"
+        },
+        {
+          "links": "Rentabilität",
+          "rechts": "höchste Rendite (Vergleichszins bekannt)"
+        },
+        {
+          "links": "Amortisation",
+          "rechts": "kürzeste Zeit (gleichmäßiger Rückfluss)"
+        }
+      ]
+    },
+    {
+      "id": "a6-26",
+      "typ": "zuordnung",
+      "titel": "Methoden der Personalbedarfsplanung",
+      "aufgabe": "Ordne die Methode ihrer Genauigkeit und Eignung zu.",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 57,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Schätzung, Expertenbefragung",
+          "rechts": "niedrig – langfristig, Delphi, Szenariotechnik"
+        },
+        {
+          "links": "Kennzahlenmethode",
+          "rechts": "mittel – bei stabiler Relation, z. B. Stück je Arbeitsstunde"
+        },
+        {
+          "links": "Stellenplanmethode",
+          "rechts": "mittel – alle Betriebsgrößen, auch qualitativ"
+        },
+        {
+          "links": "Rosenkranzformel",
+          "rechts": "hoch – Bürotätigkeiten mit verschiedenen Bearbeitungszeiten"
+        },
+        {
+          "links": "Personalbemessung",
+          "rechts": "hoch – kurz- und mittelfristig, Zeiten nach REFA oder MTM"
+        }
+      ]
+    },
+    {
+      "id": "a6-27",
+      "typ": "reihenfolge",
+      "titel": "Personalbedarf herleiten",
+      "aufgabe": "Bringe die Schritte der Personalbedarfsrechnung in die richtige Reihenfolge.",
+      "themen": [
+        "personalbedarf"
+      ],
+      "lernziel": "lz6-4",
+      "folie": 56,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Reihenfolge aus Folien 56 und 58 abgeleitet.",
+      "elemente": [
+        "Einsatzbedarf aus Arbeitsmenge und Zeit je Vorgang",
+        "Reservebedarf (Urlaub, Krankheit, Weiterbildung) zuschlagen → Bruttobedarf",
+        "Bestand (Sollwert ± Zu- und Abgänge) abziehen → Nettobedarf",
+        "Neu-/Ersatzbedarf decken oder Überdeckung abbauen"
+      ]
+    },
+    {
+      "id": "a6-28",
+      "typ": "wahr-falsch",
+      "titel": "Investitionsrechnung",
+      "aufgabe": "Richtig oder falsch?",
+      "themen": [
+        "investitionsrechnung"
+      ],
+      "lernziel": "lz6-6",
+      "folie": 74,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Aussagen aus den Folien 71–76 zusammengestellt.",
+      "aussagen": [
+        {
+          "aussage": "Statisch sind zwei Maschinen mit gleichem Durchschnittsgewinn gleich gut, auch wenn der Gewinn zu verschiedenen Zeitpunkten anfällt.",
+          "korrekt": true,
+          "begruendung": "Statische Verfahren rechnen mit Durchschnitten; erst dynamisch ist frühes Geld mehr wert."
+        },
+        {
+          "aussage": "Kapitalwert, Endwert und Annuität können zu unterschiedlichen Rangfolgen führen.",
+          "korrekt": false,
+          "begruendung": "Gleiche Rangfolge – drei Blickwinkel auf dieselbe Zahlungsreihe."
+        },
+        {
+          "aussage": "Bei Widerspruch zwischen internem Zinsfuß und Kapitalwert entscheidet der Kapitalwert.",
+          "korrekt": true,
+          "begruendung": "Beispiel A/B: B hat den kleineren Zinsfuß, aber den größeren Kapitalwert."
+        },
+        {
+          "aussage": "Die dynamische Amortisationszeit ist kürzer als die statische.",
+          "korrekt": false,
+          "begruendung": "Abzinsen verlängert die Zeit (3,33 statisch gegen ≈ 4,03 Jahre dynamisch)."
+        },
+        {
+          "aussage": "Im Beispiel ist der Kalkulationszins die kritischste Größe.",
+          "korrekt": false,
+          "begruendung": "Kritisch sind Rückfluss und Nutzungsdauer; bei 10 % Zins bleibt C₀ positiv."
+        }
+      ]
+    }
+  ]
+}

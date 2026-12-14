@@ -1,0 +1,1655 @@
+{
+  "kapitel": 1,
+  "titel": "Einführung in die Fabrikplanung",
+  "quelle": "FAPLAN_T2_Kapitel1.pdf (Blug, WS 2026/27, Termin 2)",
+  "quellentyp": "folien",
+  "stand": "2026-12-14",
+  "lernziele": [
+    {
+      "id": "lz1-1",
+      "text": "Erklären, warum Fabrikplanung eine komplexe Planungsaufgabe ist"
+    },
+    {
+      "id": "lz1-2",
+      "text": "Planungsgrundfälle kennen und die Halle einordnen"
+    },
+    {
+      "id": "lz1-3",
+      "text": "Eine Fabrik als System beschreiben: Ebenen, Funktionen, Objekte"
+    },
+    {
+      "id": "lz1-4",
+      "text": "Phasenorientiertes Vorgehen und Aachener Modell und deren Unterschied kennen"
+    },
+    {
+      "id": "lz1-5",
+      "text": "Den Return on Planning erklären"
+    },
+    {
+      "id": "lz1-6",
+      "text": "Die vier Zielkonflikte kennen und eine Fabrik darin positionieren"
+    },
+    {
+      "id": "lz1-7",
+      "text": "Eine erste Anforderungsliste für die Halle erstellen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "k1-001",
+      "frage": "Nenne die vier Gründe, warum Fabrikplanung komplex ist.",
+      "antwort": "1) Projektcharakter: einmalige Vorhaben, viele Fachdisziplinen. 2) Zeit: Fabrik und Produkte altern, Elemente haben verschiedene Lebensdauern, Planung ist Daueraufgabe. 3) Planungstiefe: vom Wertschöpfungsnetzwerk bis zum einzelnen Arbeitsplatz. 4) Planungsbreite: viele unterschiedliche Aufgaben, gebündelt in Planungsdomänen. Fabrik und Planung sind beide komplexe soziotechnische Systeme.",
+      "typ": "konzept",
+      "themen": [
+        "fabrikplanung"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 8,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-002",
+      "frage": "Was ist Planung (Definition nach Burggräf/Schuh)?",
+      "antwort": "Planung ist die gedankliche Vorwegnahme der künftigen Realität – der Entwurf eines anforderungsgerechten Plans. Der Plan ist ein Modell der Fabrik zum Zeitpunkt t1 (Soll-Zustand), ausgehend vom Ist-Zustand t0 und den Anforderungen.",
+      "typ": "begriff",
+      "themen": [
+        "fabrikplanung"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 9,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-003",
+      "frage": "Was ist der Planungsanlass?",
+      "antwort": "Eine Diskrepanz zwischen dem Ist-Zustand der Fabrik und den (inner- oder außerbetrieblichen) Anforderungen an sie. Die Größe der Diskrepanz bestimmt Umfang der Planung und Planungsgrundfall. Bei einer noch nicht vorhandenen Fabrik ist der Ist-Zustand: nichts.",
+      "typ": "begriff",
+      "themen": [
+        "planungsanlass"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 10,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-004",
+      "frage": "Welche Merkmale hat ein Projekt (nach DIN 69901)?",
+      "antwort": "Einmaliges Vorhaben mit eigenen Zielvorgaben; zeitlich, finanziell und personell begrenzt; eigene, spezifische Organisation. Projektmanagement soll es sach-, termin- und kostengerecht abwickeln.",
+      "typ": "begriff",
+      "themen": [
+        "projektmanagement"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 17,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-005",
+      "frage": "Welche vier Phasen hat das Projektmanagement in der Fabrikplanung und was gehört jeweils dazu?",
+      "antwort": "Projektdefinition (Projektgründung, Projektziel, Projektorganisation, Risikoanalyse) – Projektplanung (Strukturplanung, Ablaufplanung, Termine/Kosten/Ressourcen) – Projektdurchführung (Termin-, Sachfortschritts-, Kostenkontrolle, Dokumentation) – Projektabschluss (Abnahme, Abschlussanalyse, Aufwands- und Erfahrungssicherung, Projektauflösung). Präventives PM erkennt Abweichungen früh.",
+      "typ": "konzept",
+      "themen": [
+        "projektmanagement"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 18,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-006",
+      "frage": "Warum ist Projektplanung in der Fabrikplanung kein einmaliger Vorgang?",
+      "antwort": "Bei großen Vorhaben reicht die Detaillierung nur für die ersten Abschnitte; mit dem Projektfortschritt wird die Planung vertieft. Die Projekthistorie beeinflusst das weitere Vorgehen, nachträgliche Anforderungen können Rücksprünge in frühere Phasen erzwingen.",
+      "typ": "konzept",
+      "themen": [
+        "projektmanagement"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 19,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-007",
+      "frage": "Warum greift die Fabrikplanung kaum auf Standardlösungen zurück?",
+      "antwort": "Jedes Projekt hat eine andere Planungssituation; hoher Anteil an neuem Wissen, oft heuristische Methoden; Lösungen entstehen durch Vergleich und Bewertung von Varianten; das Wissen liegt bei vielen Personen.",
+      "typ": "konzept",
+      "themen": [
+        "fabrikplanung"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 20,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-008",
+      "frage": "Wie ist die Planungsorganisation aufgebaut (Kernteam, erweitertes Team, informiertes Umfeld)?",
+      "antwort": "Kernteam: je ein Mitglied aus den wichtigsten Fabrikbereichen (häufig Fabrikplanung, Produktion/Produktionsplanung, TGA, Facility Management), dauerhaft im Projekt. Erweitertes Team: Spezialisten für Detailfragen, zeitweise hinzugezogen, bleiben danach informiert. Funktionsteams klären einzelne Fragen. Informiertes Umfeld: nicht direkt planender Teil der Belegschaft und Externe (Politik, Nachbarschaft, Naturschutz); Ziel Vertrauen und Begeisterung durch transparente Planung.",
+      "typ": "konzept",
+      "themen": [
+        "planungsbeteiligte"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 22,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-009",
+      "frage": "Wann braucht es überhaupt Planung (statt Improvisation)?",
+      "antwort": "Wenn die Problemstruktur komplex und zunächst unbekannt ist und die Lösung mittel- oder langfristig Zeit braucht. Andernfalls genügt Improvisation oder Sofortentscheidung. Der Planungsaufwand muss sich lohnen (Return on Planning).",
+      "typ": "konzept",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 26,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-010",
+      "frage": "Beschreibe Fabrikplanung als permanenten Kreislauf.",
+      "antwort": "Anlass → Vorhaben (Problem abgrenzen, Ziele aufgreifen) → Planung (Varianten erarbeiten und bewerten) → Realisierung (Plan umsetzen, Ist mit Plan vergleichen) → Betrieb (bis zum nächsten Anlass, z. B. Alterung). Planung gleicht den Ist-Zustand laufend an veränderliche Anforderungen an.",
+      "typ": "konzept",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 25,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-011",
+      "frage": "Ordne die Fabrikelemente nach ihrer Nutzungsdauer (kurz → lang).",
+      "antwort": "Produkt – Organisation – Informationssystem – Fertigungs- und Lagereinrichtungen – Technische Gebäudeausrüstung – Ausbau (Wände, Böden, Decken) – Rohbau – Grundstück.",
+      "typ": "konzept",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 28,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-012",
+      "frage": "Was ist der Gebrauchswert und wie entwickelt er sich bei Produkt, Prozess und Gebäude?",
+      "antwort": "Gebrauchswert = Nützlichkeit eines Objekts, unabhängig vom ökonomischen Wert. Produkt: anfangs hoch, sinkt durch Alterung/neue Technologien, neue Generation hebt ihn kurz an. Prozess: Lern- und Skaleneffekte steigern die Produktivität, Effizienz sinkt mit der Menge, neue Technologie ersetzt den Prozess. Gebäude: ebenfalls begrenzt, Modernisierung/Sanierung verlängern die Nutzung über mehrere Produktgenerationen – darauf kann die Fabrikplanung gezielt Einfluss nehmen.",
+      "typ": "konzept",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 29,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-013",
+      "frage": "Warum empfiehlt Burggräf/Schuh, die Fabrik als Produkt zu betrachten?",
+      "antwort": "Die einzelnen Lebenszyklen der Fabrikelemente müssen aufeinander abgestimmt werden. Betrachtet man die Fabrik als Produkt mit definiertem Lebenszyklus, lassen sich Methoden und Werkzeuge des Produktdesigns übertragen.",
+      "typ": "konzept",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 31,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-014",
+      "frage": "Was ist der 'crossing life-cycles point'?",
+      "antwort": "Der Punkt, an dem sich Produkt- und Fabriklebenszyklus treffen: Im Betrieb wird aus Planung Realität. Davor sind Produkt und Fabrik digitale Modelle.",
+      "typ": "begriff",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 51,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-015",
+      "frage": "Was bedeuten Subjektivität und Interaktion als Herausforderungen der Planung?",
+      "antwort": "Subjektivität: Jeder Beteiligte sieht das Planungsobjekt anders, Informationen werden unterschiedlich gedeutet oder zurückgehalten, Pfadabhängigkeit früherer Entscheidungen. Interaktion: Planungsobjekte hängen voneinander ab, lokale Optimierung ohne Blick aufs Ganze, bei unsicheren Informationen am Anfang Zirkelschlüsse.",
+      "typ": "konzept",
+      "themen": [
+        "fabrikplanung"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 52,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-016",
+      "frage": "Nenne mindestens fünf der zehn Anforderungen an die Fabrikplanung.",
+      "antwort": "1 Hohe Planungsgeschwindigkeit und Sicherheit; 2 Umgang mit unvollständiger, unsicherer Informationsbasis; 3 Hohe Bedeutung von Erfahrungswissen; 4 Permanente statt einmalige Planung; 5 Vorwiegend Um- und Anpassungsplanung; 6 Planungsobjekte verändern sich durch Vernetzung; 7 Starke Vernetzung der Planungszusammenhänge; 8 Mehrdimensionale Planungsobjekte erfordern viele Beteiligte; 9 Hohe Bedeutung humansozialer und organisatorischer Aspekte; 10 Neue partizipative Planungs- und Steuerungsmethoden.",
+      "typ": "konzept",
+      "themen": [
+        "anforderungen-fabrikplanung"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 53,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-017",
+      "frage": "Welche äußeren Einflüsse wirken auf die Fabrik?",
+      "antwort": "Weltweiter Wettbewerb, wechselnde Handelsrestriktionen, kundenindividuelle Produkte; Differenzierung → kürzere Produktlebenszyklen, mehr Varianten; Kostenwettbewerb → schlanke Produktion, feingliedrige Netzwerke; neben hoher Auslastung zählt Flexibilität; Planungszeit soll drastisch sinken.",
+      "typ": "konzept",
+      "themen": [
+        "planungsbeteiligte"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 49,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-018",
+      "frage": "Welche Erwartungen haben die Anspruchsgruppen an Unternehmen und Fabrik?",
+      "antwort": "Kapitalgeber: Rendite (z. B. ROCE), Liquidität. Kunden: Preis, Produktmerkmale, Verfügbarkeit. Mitarbeitende: Lohn, Qualifikation. Lieferanten: Qualität, Prozessfähigkeit, Global Sourcing. Konkurrenz: Preiswettbewerb, Marktstrategie. Staat: Steuern, Umweltschutz. Öffentlichkeit: Umwelt- und Sozialverträglichkeit.",
+      "typ": "konzept",
+      "themen": [
+        "planungsbeteiligte"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 50,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-019",
+      "frage": "Welche Planungsgrundfälle gibt es?",
+      "antwort": "Neuplanung (Neubau, Greenfield) und Umplanung (Brownfield) mit Umgestaltung, Erweiterung, Rückbau und Revitalisierung bestehender Fabriken.",
+      "typ": "begriff",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 11,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-020",
+      "frage": "Was kennzeichnet die Neuplanung auf der grünen Wiese?",
+      "antwort": "Maximale Freiheitsgrade, dadurch weitgehend optimale Gestaltung möglich; aber Freiheitsgrade erhöhen Komplexität und Planungsaufwand; zusätzliche Aufgaben wie die Standortwahl fallen an.",
+      "typ": "konzept",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 12,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-021",
+      "frage": "Grenze Umgestaltung und Erweiterung voneinander ab.",
+      "antwort": "Umgestaltung: bestehende Anlagen, Prozesse, Gebäude werden modernisiert; Anlass Änderungen im Produktionsprogramm; Herausforderung bestehende Restriktionen (z. B. Infrastruktur). Erweiterung: vorhandene Kapazitäten reichen nicht; kann mit Standortwahl verbunden sein; für Zusatzkapazität entsteht oft ein Neuaufbau.",
+      "typ": "konzept",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 13,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-022",
+      "frage": "Grenze Rückbau und Revitalisierung voneinander ab.",
+      "antwort": "Rückbau: Gegenstück zur Erweiterung, Anlass Überkapazitäten (Outsourcing, Umsatzrückgang), Abbau über Restrukturierung und Redimensionierung. Revitalisierung: im Kern Sanierung, Ziel Neu- oder Wiedernutzung stillgelegter Industriebetriebe (Industriebrache wird wieder Produktionsstandort).",
+      "typ": "konzept",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 14,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-023",
+      "frage": "Folgt aus viel Veränderung automatisch hohe Komplexität?",
+      "antwort": "Nein. Neuplanung verändert fast alles, Umgestaltung wenig – aber gewachsene Strukturen machen Umplanungen oft schwieriger als die grüne Wiese. In allen Grundfällen ändern sich Produktionsstruktur und Produktionslogistik.",
+      "typ": "analyse",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 15,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-024",
+      "frage": "Welcher Planungsgrundfall liegt bei der Forschungshalle vor?",
+      "antwort": "Laut Folien: Neubau mit Restriktionen aus dem Campus (also keine reine grüne Wiese).",
+      "typ": "analyse",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 98,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-025",
+      "frage": "Nenne die fünf Hierarchieebenen der Planungstiefe.",
+      "antwort": "Wertschöpfungsnetzwerk – Fabrik – Bereich/Segment – Linie/Gruppe – Arbeitsplatz/Station.",
+      "typ": "begriff",
+      "themen": [
+        "hierarchieebenen"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 32,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-026",
+      "frage": "Was wird auf den einzelnen Hierarchieebenen geplant?",
+      "antwort": "Wertschöpfungsnetzwerk: Make-or-Buy, bei Kapazitätsmangel Kapazität aufbauen oder vergeben. Fabrik: Generalbebauung, Werkslayout, inner-/außerbetrieblicher Materialfluss, Trennung Personen-/Materialfluss, Grundstücksnutzung. Bereich/Segment: Linien und Gruppen strukturieren, QS und Instandhaltung im Layout. Linie/Gruppe: Arbeitsplätze zu Stationen/Gruppen zusammenfassen, nach Bearbeitungsprozess anordnen. Arbeitsplatz: Betriebsmittel, Material, Personal, Maschinenfläche mit Bedien-, Bereitstellungs-, Wartungsflächen.",
+      "typ": "konzept",
+      "themen": [
+        "hierarchieebenen"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 33,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-027",
+      "frage": "Was versteht man unter Planungsbreite?",
+      "antwort": "Fabrikplanung umfasst sehr viele projektspezifische, inhaltlich vernetzte Planungsaufgaben (z. B. Gebäude, Lager, Prozess, Technologie, Transportmittel). Jedes Projekt hat eine eigene Auswahl; Schnittstellen müssen geklärt werden. Bündelung in Planungsdomänen.",
+      "typ": "begriff",
+      "themen": [
+        "planungsdomaenen"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 34,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-028",
+      "frage": "Welche Planungsdomänen (Kapitel 2–10) unterscheidet die Vorlesung?",
+      "antwort": "2 Standortplanung, 3 Dimensionierung und Strukturierung, 4 Produktionsprozessplanung, 5 Produktionslogistikplanung, 6 Ressourcenplanung, 7 Produktionssteuerung, 8 Layoutplanung, 9 Infrastrukturplanung (Gebäude, TGA), 10 Anlaufmanagement (Querschnittsaufgabe).",
+      "typ": "begriff",
+      "themen": [
+        "planungsdomaenen"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 35,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-029",
+      "frage": "Welche Inputs transformiert die Fabrik als Ort der Wertschöpfung?",
+      "antwort": "Input: Boden, Arbeit, Kapital, Energie, Information → Transformation → Output: Produkt (qualitativ und quantitativ). Produktion = zielgerichtete, nutzenerhöhende Transformation; Betrieb = Wirtschaftseinheit, die der Wertschöpfung dient.",
+      "typ": "konzept",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 36,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-030",
+      "frage": "Was ist ein System?",
+      "antwort": "Elemente mit verschiedenen Eigenschaften, die durch Beziehungen zu einem Aufbau vernetzt sind; das Ganze hat Eigenschaften, die sich erst aus dem Aufbau ergeben. Systemgrenze trennt von der Umwelt; Subsysteme möglich. DIN 25424: technisch-organisatorische Mittel zur autonomen Erfüllung eines Aufgabenkomplexes.",
+      "typ": "begriff",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 37,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-031",
+      "frage": "Was trugen von Bertalanffy und Luhmann zur Systemtheorie bei?",
+      "antwort": "Von Bertalanffy (Biologe): Phänomene treten nie isoliert auf; bei Wechselbeziehungen und nichtlinearer Kopplung 'organisierte Komplexität' – das Ganze samt Vernetzung betrachten. Luhmann: Ziel der Systembildung ist Komplexitätsreduktion; die Systemgrenze begrenzt die Welt auf ein beherrschbares Maß.",
+      "typ": "konzept",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 38,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-032",
+      "frage": "Welche drei Systemkonzepte gibt es?",
+      "antwort": "Hierarchisch: System ist Teil eines Supersystems, zerlegbar in Subsysteme bis zum Element; eine Ebene allein reicht nicht. Funktional: Aufbau tritt zurück, Zweck im Vordergrund, Funktion als Input-Output-Transformation. Struktural: Elemente und ihre Relationen, nie losgelöst betrachten, Struktur bestimmt die Funktion. Eine Fabrik hat Eigenschaften aller drei → dreidimensionale Betrachtung (Würfelmodell).",
+      "typ": "konzept",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 39,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-033",
+      "frage": "Wie hängen Struktur und Funktion eines Systems zusammen?",
+      "antwort": "Die Struktur bestimmt die Funktion, aber nicht umgekehrt: Eine Funktion ist über verschiedene Strukturen erreichbar. Holistisches Gesetz: Elemente immer in Abhängigkeit von System und Umwelt sehen. Kopplungsrelationen verbinden Komponenten, Übertragungsrelationen Flussgrößen.",
+      "typ": "konzept",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 40,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-034",
+      "frage": "Nenne die vier Grundfunktionen einer Fabrik.",
+      "antwort": "Bearbeiten (Zustandsänderung), Transportieren (Ortsveränderung), Lagern, Unterstützen (hilft anderen Funktionen).",
+      "typ": "begriff",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 42,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-035",
+      "frage": "In welche drei Gruppen gliedern sich die Objekte einer Fabrik?",
+      "antwort": "Ressourcen (Grundstücke, Gebäude, Gebäudetechnik, Betriebsmittel), Prozesse (direkt: Fertigung, Montage; indirekt: PPS, QM, Instandhaltung, Rechnungswesen, Auftragsabwicklung), Organisation (Aufbau-, Arbeitsorganisation, Logistikkonzept, Raum- und Flächenkonzepte). Fabrikobjekt = physische oder nicht-physische Einheit, die die Fabrikplanung gestalten kann.",
+      "typ": "konzept",
+      "themen": [
+        "fabrikobjekte"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 43,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-036",
+      "frage": "Welche Arten von Betriebsmitteln unterscheidet man?",
+      "antwort": "Fertigungseinrichtungen (Urformen … Stoffeigenschaft ändern, DIN 8580), Montageeinrichtungen, Logistikeinrichtungen (Transport, Handhabung, Lagerung, Kommissionierung), Qualitätseinrichtungen (Mess-, Prüfvorrichtungen), Informations- und Kommunikationseinrichtungen.",
+      "typ": "begriff",
+      "themen": [
+        "fabrikobjekte"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 44,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-037",
+      "frage": "Unterscheide direkte und indirekte Prozesse.",
+      "antwort": "Direkte Prozesse (Kernprozesse) erzeugen den eigentlichen Wert: Fertigung (Werkstatt-, Gruppen-, Fließfertigung), Montage (Baustellen-, Gruppen-, Fließmontage). Indirekte Prozesse: PPS, Auftragsabwicklung und Rechnungswesen, QM, Instandhaltung.",
+      "typ": "begriff",
+      "themen": [
+        "fabrikobjekte"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 45,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-038",
+      "frage": "Was gehört zum Logistikkonzept als Teil der Organisation?",
+      "antwort": "Versorgung (Einzel-, Vorrats- oder produktionssynchrone Beschaffung), Lagerstrategie (feste oder freie Lagerplatzvergabe), Handhabung (interne Transporte), Distribution (Art und Anzahl der Stufen zum Kunden).",
+      "typ": "konzept",
+      "themen": [
+        "fabrikobjekte"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 46,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-039",
+      "frage": "Welche Wirkbeziehungen gibt es zwischen Fabrikobjekten und was folgt daraus für das Vorgehen?",
+      "antwort": "Beziehungen können stofflich, energetisch, informationell oder ökonomisch sein; zweistellig (z. B. Transport zwischen zwei Maschinen) oder mehrstellig (Durchlauf eines Erzeugnisses). Bei Wechselwirkungen ist sequenzielles Vorgehen unmöglich – es wird rekursiv/iterativ mit Varianten geplant.",
+      "typ": "analyse",
+      "themen": [
+        "fabrikobjekte"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 47,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-040",
+      "frage": "Wie entwickelten sich Fabrik und Planungsvorgehen historisch?",
+      "antwort": "Anfänge (Handwerk) → funktionsorientiert; Industrielle Revolution → phasenorientiert; Taylorismus (Massenproduktion) → prozessorientiert; Nachfragemarkt (Variantenvielfalt, Segmentierung) → modular; heute (hohe Neuplanungsfrequenz, Wandlungsfähigkeit) → agil (Aachener Modell).",
+      "typ": "konzept",
+      "themen": [
+        "phasenorientiertes-vorgehen",
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 56,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-041",
+      "frage": "Was ist das Grundprinzip phasenorientierter Planung und welche Phasen gibt es?",
+      "antwort": "Vom Groben zum Feinen, von der Ideal- zur Realplanung. Phasen: Vorbereitung (Ist-Analyse, Ziele, Aufgabe → Planungsgrundlage mit Lösungsprinzipien), Strukturplanung (Ablauf, Betriebsmittel, Flächen dimensionieren, räumlich strukturieren – erst ideal, dann real), Detailplanung (Feinlayout), Ausführungsplanung und Ausführung (Realisierung → gebaute Fabrik). Die Ideallösung ist Maßstab für die Realplanung.",
+      "typ": "konzept",
+      "themen": [
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 60,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-042",
+      "frage": "Welche sieben Phasen nennt die VDI 5200?",
+      "antwort": "1 Zielfestlegung, 2 Grundlagenermittlung, 3 Konzeptplanung, 4 Detailplanung, 5 Realisierungsvorbereitung, 6 Realisierungsüberwachung, 7 Hochlaufbetreuung.",
+      "typ": "begriff",
+      "themen": [
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 61,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-043",
+      "frage": "Wie hängen die HOAI-Leistungsphasen mit der Fabrikplanung zusammen?",
+      "antwort": "LP1 Grundlagenermittlung (Anforderungen aus Nutzung: Prozesse, Anlagen, Flächen), LP2 Vorplanung (Raumprogramm, Strukturvarianten), LP3 Entwurfsplanung (Layout, Lasten, Medien, Kran müssen feststehen), LP4 Genehmigungsplanung (Änderungen werden teuer), LP5–7 Ausführungsplanung/Vergabe (TGA-Details), LP8–9 Objektüberwachung/-betreuung.",
+      "typ": "konzept",
+      "themen": [
+        "hoai-leistungsphasen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 62,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-044",
+      "frage": "Wo liegen die Grenzen rein phasenorientierter Planung?",
+      "antwort": "Rein konsekutive Planung vernachlässigt Wirkzusammenhänge realer Projekte. Folgen: Wartezeiten, Abstimmungsprobleme, lokale Optimierung, späte Fehlentscheidungen → verspäteter Produktionsstart, verfehlte Ziele, fehlende Akzeptanz, höhere Kosten. Variantenvielfalt erfordert flexible, segmentierte Fabriken (modulare Fabrik 1988, fraktale Fabrik 1992).",
+      "typ": "analyse",
+      "themen": [
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 63,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-045",
+      "frage": "Was unterscheidet Bottom-up- und Top-down-Planung?",
+      "antwort": "Bottom-up: Schicht für Schicht vom leeren Papier aus aufbauen (klassisch phasenorientiert). Top-down: aus dem Block heraus, vom Konzept aus verfeinern (Aachener Modell startet mit Fabrikkonzept).",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 64,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-046",
+      "frage": "Was sind die Kernelemente des Aachener Modells der Fabrikplanung?",
+      "antwort": "Start mit ausführlicher Anforderungsliste und Fabrikkonzept; Planungsaufgaben in Modulen mit definierten Ein- und Ausgängen; je Projekt nur benötigte Module, passend konfiguriert; statisches Modell: transparente Vernetzung der Planungsinformationen (Modullandkarte); dynamisches Modell: agiles Projektmanagement statt fester Phasenfolge.",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 65,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-047",
+      "frage": "Was ist der zentrale Unterschied zwischen phasenorientiertem Vorgehen und Aachener Modell?",
+      "antwort": "Phasenorientiert: feste, konsekutive Phasenfolge vom Groben zum Feinen, bottom-up. Aachener Modell: modular (Module mit Ein-/Ausgängen, projektspezifisch ausgewählt), top-down vom Fabrikkonzept, agil/iterativ mit Startwerten; Änderungen lassen sich über die Modulvernetzung schnell nachverfolgen.",
+      "typ": "analyse",
+      "themen": [
+        "aachener-modell",
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 79,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-048",
+      "frage": "Wie ist ein Planungsmodul aufgebaut?",
+      "antwort": "Eingangsinformationen (aus Vorgängermodulen und externen Quellen) → Planungsmodul (Vorgehensweisen, Methoden und Werkzeuge, Bewertungskriterien; Alternativen je nach Detaillierung) → Ausgangsinformationen (an Nachfolgermodule oder dasselbe Modul im nächsten Durchlauf). Beispiel Modul Raumprogramm: Eingang Anforderungs- und Anlagenliste; Ausgang Flächen-, Last- und Medienbedarf.",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 70,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-049",
+      "frage": "Wie löst man Zirkelschlüsse in der Planung auf?",
+      "antwort": "Startwert oder Korridor setzen (z. B. Hallengröße 1.200–1.500 m², wenn Layout die Hallengröße braucht und umgekehrt), abstimmen, in der nächsten Iteration bestätigen oder anpassen. Besonders wichtig bei sprungfixen Abhängigkeiten (zusätzliche Maschine, zweiter Kran).",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 71,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-050",
+      "frage": "In welchen Schritten wird ein Planungsprojekt im Aachener Modell konfiguriert?",
+      "antwort": "1 Domänen und Module auswählen, 2 fehlende Vorgänger ergänzen, 3 Module instanziieren, 4 Detaillierung und Methoden wählen, 5 Projektplan (je Modul ein Arbeitspaket). Dimensionierung nach Budget und Ressourcen; Aufwand je Modul aus den Ausgangsinformationen abschätzbar.",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 72,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-051",
+      "frage": "Wie werden Änderungen im laufenden Projekt im Aachener Modell behandelt?",
+      "antwort": "1 Veränderung in einem Modul erkennen, 2 direkt betroffene Module über deren Ausgänge finden, 3 indirekt betroffene Module finden, 4 Änderungen in den Projektplan übernehmen. Ohne Module löst jede Änderung hohen Neuplanungs- und Abstimmungsaufwand aus.",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 73,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-052",
+      "frage": "Beschreibe die fünf Systeme der Fabrikplanung als lebensfähiges System (Dannapfel).",
+      "antwort": "System 1: Fabrikplanungsprojekte (weitgehend unabhängig). System 2: Wissensmanagement (passive Koordination über IT, Methoden). System 3: operatives Multiprojektmanagement (weisungsbefugt). System 4: Strategie und Technologie (Positionierung intern/extern). System 5: normatives Leitwerk (oberste Entscheidungsinstanz, Sinn und Zweck).",
+      "typ": "konzept",
+      "themen": [
+        "projektmanagement"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 76,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-053",
+      "frage": "Was ist BIM und welchen Nutzen bringt es mit dem Aachener Modell?",
+      "antwort": "Building Information Modeling: kooperative Planungsmethode mit informationsangereichertem 3D-Gebäudemodell als zentraler Informationsquelle. In der Praxis oft nur bauseitig genutzt (Produktion und Bau planen getrennt). Mit dem Aachener Modell verbunden wandern Aufwände nach vorn, Fehler und auch konzeptionelle Kollisionen fallen früh auf.",
+      "typ": "begriff",
+      "themen": [
+        "bim",
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 77,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-054",
+      "frage": "Was kennzeichnet Integrated Factory Modeling?",
+      "antwort": "Integration aller Fachbereiche und Stakeholder (Betroffene direkt informiert, agiles Management/SCRUM), Reifegrade des Modells (Volumen-, Störkanten-, As-built-Modell), Kooperation (digitale Durchgängigkeit ab frühen Phasen, weniger Informations- und Medienbrüche, gemeinsame Informationsbasis).",
+      "typ": "konzept",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 78,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-055",
+      "frage": "Wie werden die Planungskosten PK berechnet?",
+      "antwort": "PK = E · G + Z mit E = Planungseinzelkosten (Projekttage · Personalkostensatz), G = Gemeinkostensatz (Verwaltung, Reinigung, Energie), Z = Sondereinzelkosten.",
+      "typ": "rechnung",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 67,
+      "formeln": [
+        "return-on-planning"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-056",
+      "frage": "Wie berechnet man den Projektnutzen N₀?",
+      "antwort": "N₀ = Σ Nₜ / (1 + z)ᵗ für t ≥ SOP: Rückflüsse Nₜ ab Start of Production, mit Zinssatz z auf t = 0 abgezinst.",
+      "typ": "rechnung",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 67,
+      "formeln": [
+        "return-on-planning"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-057",
+      "frage": "Wie lauten die Formeln für PN_abs, PM und ROP?",
+      "antwort": "PN_abs = N₀ · PK / (PK + ΣXᵢ + ΣIᵢ) (der Planung zuzurechnender Nutzenanteil; X = andere Planungsleistungen, I = Investitionen). PM = PN_abs − PK (Planungsmehrwert). ROP = PM / PK (Planungsrendite).",
+      "typ": "rechnung",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 68,
+      "formeln": [
+        "return-on-planning"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-058",
+      "frage": "Wie interpretiert man ROP > 0 bzw. ROP < 0?",
+      "antwort": "ROP > 0: Mehrwert der Planung größer als ihr Aufwand. ROP < 0: Die Planung hat sich nicht gelohnt.",
+      "typ": "analyse",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 68,
+      "formeln": [
+        "return-on-planning"
+      ],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-059",
+      "frage": "Welche Ziele hat das Planungsprojekt (Effizienz vs. Effektivität)?",
+      "antwort": "Planungseffizienz (Kosten): Umfang (Breite, Tiefe, Lösungsraum), Intensität (Gleichzeitigkeit, Koordination), Inhalt (gewählte Module), Kompetenz (Erfahrung, Werkzeuge, Kostensätze). Planungseffektivität (Nutzen): Investitionskosten, Anlaufzeit, Fabrikproduktivität, Wandlungsfähigkeit. ROP = Verhältnis Nutzen zu Kosten der Planung.",
+      "typ": "konzept",
+      "themen": [
+        "return-on-planning",
+        "zielsystem"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 95,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-060",
+      "frage": "Was fließt in das Zielsystem der Fabrikplanung ein?",
+      "antwort": "1 Strategie (strategische Ausrichtung: Markt, Ressourcen, Kompetenzen), 2 Positionierung (Lage in den vier Zielkonflikten), 3 operative Ziele (Planungsprojekt, Anlauf, Betrieb), 4 Kultur (Unternehmenskultur, Fabrik als Sozialraum).",
+      "typ": "konzept",
+      "themen": [
+        "zielsystem"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 83,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-061",
+      "frage": "Wie ist die Fabrikplanung in die Unternehmensplanung eingebettet?",
+      "antwort": "Strategieplanung → Strukturplanung → Systemplanung → Ausführungsplanung → Ausführung → Fabrikmanagement (Planung → Betrieb), parallel zu Produkt-, Personal- und Finanzplanung. Die strategische Ausrichtung ist Vorgabe; Ziel der Strategie: dauerhafte Wettbewerbsvorteile.",
+      "typ": "konzept",
+      "themen": [
+        "zielsystem"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 84,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-062",
+      "frage": "Welche drei strategischen Ansätze gibt es und was folgt daraus für die Fabrikplanung?",
+      "antwort": "Marktorientiert (Porter): Vorteil durch Marktposition, von außen nach innen → Fabrik als Reaktion auf Marktanforderungen. Ressourcenorientiert: einzigartige, schwer übertragbare Ressourcen → wertvolle Ressourcen langfristig stabil aufbauen, andere flexibel halten. Kompetenzorientiert: Kernkompetenzen als Brücke → Kernkompetenzen festlegen, Produkt- und Ressourcenstrategie ableiten.",
+      "typ": "konzept",
+      "themen": [
+        "strategieansaetze"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 85,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-063",
+      "frage": "Was ist eine Kernkompetenz?",
+      "antwort": "Eine Kompetenz, die effizient, effektiv, nicht ersetzbar und nicht kopierbar ist.",
+      "typ": "begriff",
+      "themen": [
+        "kernkompetenz-portfolio"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 85,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-064",
+      "frage": "Wie wirken Porters fünf Wettbewerbskräfte auf die Fabrikplanung?",
+      "antwort": "Rivalität: Effizienz, sieben Verschwendungen beseitigen. Lieferanten: JIT erlaubt Bereitstellung am Arbeitsplatz, sonst Lager und Puffer. Neue Anbieter: Zugang schützen, Flexibilität für Produktivität und neues Design. Kunden: Qualität, Nachfragedynamik, Varianten, Lieferzeit, Marktgröße analysieren. Ersatzprodukte: Ressourcenflexibilität für andere Produkte oder Anlaufstrategie.",
+      "typ": "konzept",
+      "themen": [
+        "strategieansaetze"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 86,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-065",
+      "frage": "Nenne die vier Zielkonflikte der Fabrikplanung.",
+      "antwort": "Flexibilität vs. Effizienz; Verfügbarkeit vs. Auslastung; Scope vs. Scale; Redundanz vs. Komplementarität. Die Positionierung ist eine bewusste Entscheidung.",
+      "typ": "begriff",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 87,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-066",
+      "frage": "Erkläre den Zielkonflikt Effizienz vs. Flexibilität.",
+      "antwort": "Effizienz: Kostenoptimierung (Kostenführer), Prozesse am Rand des Machbaren, Ressourcen genau auf die Produktion zugeschnitten, braucht stabile Umgebung und große Mengen. Flexibilität: Anpassung an veränderte Randbedingungen; Dimensionen Bandbreite, Mobilität, Uniformität; Grundlage modulare Fabrikstruktur; kostet Zusatzfunktionen, die selten genutzt werden.",
+      "typ": "konzept",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 88,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-067",
+      "frage": "Erkläre den Zielkonflikt Auslastung vs. Verfügbarkeit.",
+      "antwort": "Auslastung = genutzte zur verfügbaren Arbeitszeit; hohe Auslastung senkt Stückkosten (Fixkostendegression), braucht aber Auftragsbestand vor der Maschine, Spitzen nicht bedienbar. Verfügbarkeit: Nachfrage im Mittel unter Kapazität, Eilaufträge möglich, weniger Bestand, kürzere Durchlaufzeit; Überkapazität kostet sicher, Mehrumsatz ist unsicher.",
+      "typ": "konzept",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 89,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-068",
+      "frage": "Erkläre den Zielkonflikt Economies of Scale vs. Economies of Scope.",
+      "antwort": "Scale: große Mengen gleichartiger Produkte, Lerneffekte, höherer Technisierungsgrad, Fixkosten auf viele Stück verteilt → passt zur Preisführerschaft. Scope: viele verschiedene Produkte, gemeinsame Nutzung von Infrastruktur und Ressourcen (Druckluft, Strom, gemeinsame Maschinen) → passt zur Differenzierung.",
+      "typ": "konzept",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 90,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-069",
+      "frage": "Erkläre den Zielkonflikt Redundanz vs. Komplementarität.",
+      "antwort": "Redundanz: funktional vergleichbare Ressourcen mehrfach; sichert bei Ausfall/Überlast, erzeugt Dezentralität, fördert Wandlungsfähigkeit, kostet ohne sicheren Störfall. Komplementarität: sich ergänzende Fähigkeiten (z. B. Einzweckmaschinen), wirtschaftlich, aber empfindlich – fällt ein Element aus, steht die Kette (so stark wie das schwächste Glied).",
+      "typ": "konzept",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 91,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-070",
+      "frage": "Wie unterscheiden sich Agilität, Wandlungsfähigkeit, Flexibilität, Rekonfigurierbarkeit und Umrüstbarkeit?",
+      "antwort": "Agilität (Unternehmen): neue Märkte strategisch erschließen. Wandlungsfähigkeit (Fabrik): Struktur ändern, über den Korridor hinaus. Flexibilität (Bereich): Anpassung innerhalb eines Korridors. Rekonfigurierbarkeit (System): Umbau für neue Werkstücke. Umrüstbarkeit (Maschine): Wechsel auf vordefinierte Operationen.",
+      "typ": "konzept",
+      "themen": [
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 92,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-071",
+      "frage": "Wie definiert die VDI 5201 Wandlungsfähigkeit?",
+      "antwort": "Die strukturelle Veränderungsfähigkeit eines Produktionssystems zur aktiven Begegnung dynamischer Umfeldveränderungen.",
+      "typ": "begriff",
+      "themen": [
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 92,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-072",
+      "frage": "Nenne die fünf Wandlungsbefähiger mit Bedeutung.",
+      "antwort": "Universalität (für unterschiedliche Anforderungen ausgelegt), Mobilität (örtlich mit geringem Aufwand beweglich), Skalierbarkeit (technisch, räumlich, personell erweiter- und reduzierbar), Modularität (standardisierte, funktionsfähige Einheiten), Kompatibilität (vernetzbar bei Material, Information, Medien).",
+      "typ": "begriff",
+      "themen": [
+        "wandlungsbefaehiger",
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 93,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-073",
+      "frage": "Wo liegen Werft und Golf-Band (um 2000) im Positionierungsprofil?",
+      "antwort": "Werft: Flexibilität, Verfügbarkeit, Scope, Redundanz. Golf-Band: Effizienz, Auslastung, Scale, Komplementarität. Beide sind für ihre Aufgabe optimal; die Halle liegt dazwischen (Positionen qualitativ, Einschätzung des Dozenten).",
+      "typ": "analyse",
+      "themen": [
+        "positionierungsprofil",
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 94,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-074",
+      "frage": "Welche Ziele gelten in Anlauf und Betrieb?",
+      "antwort": "Anlauf: Effektivität (Outputniveau, Qualität), Termin, Effizienz (geringe Anlaufkosten) – Ziel steile Anlaufkurve. Betrieb: Effizienz (Wertschöpfungsgrad, Spezialisierung, Lernen), Schnelligkeit (schnelle Prozesse, Leistungsabstimmung, kurze Übergangszeiten), Zuverlässigkeit (Qualität der Teilprozesse, Korrekturmöglichkeiten, Ressourceneignung). Oberziel: Gewinn (Output > Input).",
+      "typ": "konzept",
+      "themen": [
+        "zielsystem"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 96,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-075",
+      "frage": "Welche Rolle spielt die Unternehmenskultur für die Fabrik?",
+      "antwort": "Sozialraum (partizipative Planung, Ergonomie, Lärm, Luft, Barrierefreiheit, Gesundheit), Kommunikationsraum (Begegnung, nicht isolierte Arbeitsplätze, produktionsnahe Büros, Sozialräume), Unternehmensidentität (Selbstbild nach innen, Image nach außen, Architektur/gläserne Fabrik, Glaubwürdigkeit).",
+      "typ": "konzept",
+      "themen": [
+        "zielsystem"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 97,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-076",
+      "frage": "Welche drei Forderungsarten gibt es in einer Anforderungsliste?",
+      "antwort": "Festforderung: muss erfüllt sein. Mindestforderung: gilt ab einem Schwellenwert. Wunschforderung: verhandelbar. (Einteilung nach Burggräf/Schuh Abschn. 2.3.1.1.)",
+      "typ": "begriff",
+      "themen": [
+        "anforderungen-fabrikplanung",
+        "forderungsarten"
+      ],
+      "lernziel": "lz1-7",
+      "folie": 103,
+      "formeln": [],
+      "ergaenzung": false
+    },
+    {
+      "id": "k1-077",
+      "frage": "Welche Zentralanforderung ergibt sich für die Forschungshalle laut Fazit von Kapitel 1?",
+      "antwort": "Wandlungsfähigkeit – die Halle ist eine Fabrik, deren Produkt sich ständig ändert. Vorgehen modular mit Startwerten und Iterationen.",
+      "typ": "analyse",
+      "themen": [
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz1-7",
+      "folie": 98,
+      "formeln": [],
+      "ergaenzung": false
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "a1-01",
+      "typ": "rechnung",
+      "titel": "Return on Planning (Rechenbeispiel der Folie)",
+      "aufgabe": "Ein Planungsprojekt umfasst 100 Projekttage zu je 800 €. Der Gemeinkostensatz beträgt 1,25, die Sondereinzelkosten 20.000 €. Der abgezinste Projektnutzen beträgt 5.000.000 €. Andere Planungsleistungen kosten 280.000 €, die Investitionen 1.600.000 €. Berechne PK, PN_abs, PM und ROP.",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 69,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "formeln": [
+        "return-on-planning"
+      ],
+      "gegeben": [
+        {
+          "groesse": "Projekttage · Satz",
+          "wert": "100 · 800 €"
+        },
+        {
+          "groesse": "G",
+          "wert": "1,25"
+        },
+        {
+          "groesse": "Z",
+          "wert": "20.000 €"
+        },
+        {
+          "groesse": "N₀",
+          "wert": "5.000.000 €"
+        },
+        {
+          "groesse": "ΣX",
+          "wert": "280.000 €"
+        },
+        {
+          "groesse": "ΣI",
+          "wert": "1.600.000 €"
+        }
+      ],
+      "gesucht": "PK, PN_abs, PM, ROP",
+      "loesungsweg": [
+        "E = 100 · 800 € = 80.000 €",
+        "PK = 80.000 · 1,25 + 20.000 = 120.000 €",
+        "Nenner: 120.000 + 280.000 + 1.600.000 = 2.000.000 €",
+        "PN_abs = 5.000.000 · 120.000 / 2.000.000 = 300.000 €",
+        "PM = 300.000 − 120.000 = 180.000 €",
+        "ROP = 180.000 / 120.000 = 1,5"
+      ],
+      "ergebnis": "PK = 120.000 €, PN_abs = 300.000 €, PM = 180.000 €, ROP = 1,5 (Planung hat sich gelohnt)",
+      "antworten": [
+        {
+          "label": "PK",
+          "wert": 120000,
+          "einheit": "€",
+          "toleranz": 1200.0
+        },
+        {
+          "label": "PN_abs",
+          "wert": 300000,
+          "einheit": "€",
+          "toleranz": 3000.0
+        },
+        {
+          "label": "PM",
+          "wert": 180000,
+          "einheit": "€",
+          "toleranz": 1800.0
+        },
+        {
+          "label": "ROP",
+          "wert": 1.5,
+          "einheit": "",
+          "toleranz": 0.015
+        }
+      ]
+    },
+    {
+      "id": "a1-02",
+      "typ": "rechnung",
+      "titel": "Return on Planning (Variante)",
+      "aufgabe": "Ein kleineres Umbauprojekt: 60 Projekttage zu je 750 €, Gemeinkostensatz 1,2, Sondereinzelkosten 15.000 €. Abgezinster Projektnutzen 2.400.000 €, andere Planungsleistungen 150.000 €, Investitionen 900.000 €. Hat sich die Planung gelohnt?",
+      "themen": [
+        "return-on-planning"
+      ],
+      "lernziel": "lz1-5",
+      "folie": 69,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Zahlen frei gewählt nach dem Schema der Folie 69.",
+      "formeln": [
+        "return-on-planning"
+      ],
+      "gesucht": "PK, PN_abs, PM, ROP",
+      "loesungsweg": [
+        "E = 60 · 750 € = 45.000 €",
+        "PK = 45.000 · 1,2 + 15.000 = 69.000 €",
+        "Nenner: 69.000 + 150.000 + 900.000 = 1.119.000 €",
+        "PN_abs = 2.400.000 · 69.000 / 1.119.000 ≈ 147.989 €",
+        "PM = 147.989 − 69.000 ≈ 78.989 €",
+        "ROP = 78.989 / 69.000 ≈ 1,14"
+      ],
+      "ergebnis": "ROP ≈ 1,14 > 0 → die Planung hat sich gelohnt.",
+      "antworten": [
+        {
+          "label": "PK",
+          "wert": 69000.0,
+          "einheit": "€",
+          "toleranz": 690.0
+        },
+        {
+          "label": "PN_abs",
+          "wert": 147989,
+          "einheit": "€",
+          "toleranz": 1479.89
+        },
+        {
+          "label": "PM",
+          "wert": 78989,
+          "einheit": "€",
+          "toleranz": 789.89
+        },
+        {
+          "label": "ROP",
+          "wert": 1.14,
+          "einheit": "",
+          "toleranz": 0.02
+        }
+      ]
+    },
+    {
+      "id": "a1-03",
+      "typ": "zuordnung",
+      "titel": "Planungsgrundfälle zuordnen",
+      "aufgabe": "Ordne jedem Planungsgrundfall die passende Beschreibung zu.",
+      "themen": [
+        "planungsgrundfaelle"
+      ],
+      "lernziel": "lz1-2",
+      "folie": 11,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Neuplanung",
+          "rechts": "Fabrik auf der grünen Wiese mit maximalen Freiheitsgraden, inklusive Standortwahl"
+        },
+        {
+          "links": "Umgestaltung",
+          "rechts": "Bestehende Anlagen, Prozesse und Gebäude werden wegen Programmänderungen modernisiert"
+        },
+        {
+          "links": "Erweiterung",
+          "rechts": "Vorhandene Kapazitäten reichen nicht mehr, oft Neuaufbau für Zusatzkapazität"
+        },
+        {
+          "links": "Rückbau",
+          "rechts": "Abbau von Überkapazitäten über Restrukturierung und Redimensionierung"
+        },
+        {
+          "links": "Revitalisierung",
+          "rechts": "Sanierung, damit eine Industriebrache wieder Produktionsstandort wird"
+        }
+      ]
+    },
+    {
+      "id": "a1-04",
+      "typ": "zuordnung",
+      "titel": "Hierarchieebenen und Planungsinhalte",
+      "aufgabe": "Ordne jeder Ebene der Planungstiefe ihre typischen Planungsinhalte zu.",
+      "themen": [
+        "hierarchieebenen"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 33,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Wertschöpfungsnetzwerk",
+          "rechts": "Make-or-Buy, Kapazitätsdefizite durch Aufbau oder Vergabe decken"
+        },
+        {
+          "links": "Fabrik",
+          "rechts": "Generalbebauung, Werkslayout, Trennung von Personen- und Materialfluss"
+        },
+        {
+          "links": "Bereich / Segment",
+          "rechts": "Mehrere Linien und Gruppen strukturieren, QS und Instandhaltung im Layout"
+        },
+        {
+          "links": "Linie / Gruppe",
+          "rechts": "Arbeitsplätze zu Stationen zusammenfassen und nach dem Prozess anordnen"
+        },
+        {
+          "links": "Arbeitsplatz / Station",
+          "rechts": "Betriebsmittel, Material, Personal, Bedien- und Wartungsflächen"
+        }
+      ]
+    },
+    {
+      "id": "a1-05",
+      "typ": "zuordnung",
+      "titel": "Systemkonzepte",
+      "aufgabe": "Ordne die Aussagen dem passenden Systemkonzept zu.",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 39,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "paare": [
+        {
+          "links": "Hierarchisches Konzept",
+          "rechts": "System ist Teil eines Supersystems und zerlegbar in Subsysteme bis zum Element"
+        },
+        {
+          "links": "Funktionales Konzept",
+          "rechts": "Aufbau tritt zurück, Funktion als Input-Output-Transformation"
+        },
+        {
+          "links": "Strukturales Konzept",
+          "rechts": "Elemente und Relationen, die Struktur bestimmt die Funktion"
+        }
+      ]
+    },
+    {
+      "id": "a1-06",
+      "typ": "zuordnung",
+      "titel": "Grundfunktionen der Fabrik",
+      "aufgabe": "Ordne die Beispiele aus der Halle der passenden Grundfunktion zu.",
+      "themen": [
+        "fabrik-als-system"
+      ],
+      "lernziel": "lz1-3",
+      "folie": 42,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "hinweis": "Beispiele eigene Übertragung auf die Halle.",
+      "paare": [
+        {
+          "links": "Bearbeiten",
+          "rechts": "Laserschneidanlage trennt ein Probenblech (Zustandsänderung)"
+        },
+        {
+          "links": "Transportieren",
+          "rechts": "Stapler bringt einen Demonstrator vom Tor zum Versuchsplatz"
+        },
+        {
+          "links": "Lagern",
+          "rechts": "Probenbleche liegen im Materiallager"
+        },
+        {
+          "links": "Unterstützen",
+          "rechts": "Instandhaltung wartet den Kompressor"
+        }
+      ]
+    },
+    {
+      "id": "a1-07",
+      "typ": "zuordnung",
+      "titel": "Die vier Zielkonflikte",
+      "aufgabe": "Ordne jedem Pol seinen Gegenpol zu.",
+      "themen": [
+        "zielkonflikte"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 87,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Flexibilität",
+          "rechts": "Effizienz"
+        },
+        {
+          "links": "Verfügbarkeit",
+          "rechts": "Auslastung"
+        },
+        {
+          "links": "Scope",
+          "rechts": "Scale"
+        },
+        {
+          "links": "Redundanz",
+          "rechts": "Komplementarität"
+        }
+      ]
+    },
+    {
+      "id": "a1-08",
+      "typ": "zuordnung",
+      "titel": "Wandlungsbefähiger",
+      "aufgabe": "Ordne jedem Wandlungsbefähiger die Bedeutung und ein Beispiel aus der Halle zu.",
+      "themen": [
+        "wandlungsbefaehiger"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 93,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Universalität",
+          "rechts": "Auslegung für unterschiedliche Anforderungen – Versuchsfläche ohne feste Zuordnung"
+        },
+        {
+          "links": "Mobilität",
+          "rechts": "Örtlich mit geringem Aufwand beweglich – Anlagen ohne Einzelfundament"
+        },
+        {
+          "links": "Skalierbarkeit",
+          "rechts": "Erweiter- und reduzierbar – Erweiterungsfläche, Reserve in den Medien"
+        },
+        {
+          "links": "Modularität",
+          "rechts": "Standardisierte, funktionsfähige Einheiten – Rastermaß, standardisierte Versuchsfelder"
+        },
+        {
+          "links": "Kompatibilität",
+          "rechts": "Vernetzbar bei Material, Information, Medien – einheitliche Medienschnittstellen"
+        }
+      ]
+    },
+    {
+      "id": "a1-09",
+      "typ": "zuordnung",
+      "titel": "Begriffe der Wandlungsfähigkeit nach Ebene",
+      "aufgabe": "Ordne jedem Begriff die Ebene und Bedeutung zu.",
+      "themen": [
+        "wandlungsfaehigkeit"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 92,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Agilität",
+          "rechts": "Unternehmen: neue Märkte strategisch erschließen"
+        },
+        {
+          "links": "Wandlungsfähigkeit",
+          "rechts": "Fabrik: Struktur ändern, über den Korridor hinaus"
+        },
+        {
+          "links": "Flexibilität",
+          "rechts": "Bereich: Anpassung innerhalb eines Korridors"
+        },
+        {
+          "links": "Rekonfigurierbarkeit",
+          "rechts": "System: Umbau für neue Werkstücke"
+        },
+        {
+          "links": "Umrüstbarkeit",
+          "rechts": "Maschine: Wechsel auf vordefinierte Operationen"
+        }
+      ]
+    },
+    {
+      "id": "a1-10",
+      "typ": "zuordnung",
+      "titel": "Anspruchsgruppen und Erwartungen",
+      "aufgabe": "Ordne jeder Anspruchsgruppe ihre Erwartung zu.",
+      "themen": [
+        "planungsbeteiligte"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 50,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "paare": [
+        {
+          "links": "Kapitalgeber",
+          "rechts": "Rendite (z. B. ROCE), Liquidität"
+        },
+        {
+          "links": "Kunden",
+          "rechts": "Preis, Produktmerkmale, Verfügbarkeit"
+        },
+        {
+          "links": "Mitarbeitende",
+          "rechts": "Lohn, Qualifikation"
+        },
+        {
+          "links": "Lieferanten",
+          "rechts": "Qualität, Prozessfähigkeit, Global Sourcing"
+        },
+        {
+          "links": "Staat",
+          "rechts": "Steuern, Umweltschutz"
+        },
+        {
+          "links": "Öffentlichkeit",
+          "rechts": "Umwelt- und Sozialverträglichkeit"
+        }
+      ]
+    },
+    {
+      "id": "a1-11",
+      "typ": "reihenfolge",
+      "titel": "Nutzungsdauer der Fabrikelemente",
+      "aufgabe": "Bringe die Fabrikelemente in die Reihenfolge ihrer Nutzungsdauer – von kurz nach lang.",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 28,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Produkt",
+        "Organisation",
+        "Informationssystem",
+        "Fertigungs- und Lagereinrichtungen",
+        "Technische Gebäudeausrüstung",
+        "Ausbau (Wände, Böden, Decken)",
+        "Rohbau",
+        "Grundstück"
+      ]
+    },
+    {
+      "id": "a1-12",
+      "typ": "reihenfolge",
+      "titel": "Phasen nach VDI 5200",
+      "aufgabe": "Bringe die Phasen des Fabrikplanungsprozesses nach VDI 5200 in die richtige Reihenfolge.",
+      "themen": [
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 61,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Zielfestlegung",
+        "Grundlagenermittlung",
+        "Konzeptplanung",
+        "Detailplanung",
+        "Realisierungsvorbereitung",
+        "Realisierungsüberwachung",
+        "Hochlaufbetreuung"
+      ]
+    },
+    {
+      "id": "a1-13",
+      "typ": "reihenfolge",
+      "titel": "Phasenorientiertes Vorgehen",
+      "aufgabe": "Bringe die Phasen der klassischen phasenorientierten Fabrikplanung in die richtige Reihenfolge.",
+      "themen": [
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 60,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Vorbereitung: Ist-Analyse, Ziele, Aufgabe festlegen",
+        "Strukturplanung: erst ideal, dann real",
+        "Detailplanung: Feinlayout",
+        "Ausführungsplanung und Ausführung"
+      ]
+    },
+    {
+      "id": "a1-14",
+      "typ": "reihenfolge",
+      "titel": "Projekt im Aachener Modell konfigurieren",
+      "aufgabe": "Bringe die Schritte zur Konfiguration eines Planungsprojekts in die richtige Reihenfolge.",
+      "themen": [
+        "aachener-modell"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 72,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Domänen und Module auswählen",
+        "Fehlende Vorgänger ergänzen",
+        "Module instanziieren",
+        "Detaillierung und Methoden wählen",
+        "Projektplan: je Modul ein Arbeitspaket"
+      ]
+    },
+    {
+      "id": "a1-15",
+      "typ": "reihenfolge",
+      "titel": "Fabrikplanung als Kreislauf",
+      "aufgabe": "Bringe die Stationen des permanenten Planungskreislaufs in die richtige Reihenfolge.",
+      "themen": [
+        "fabriklebenszyklus"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 25,
+      "herkunft": "folie-beispiel",
+      "ergaenzung": false,
+      "elemente": [
+        "Anlass",
+        "Vorhaben",
+        "Planung",
+        "Realisierung",
+        "Betrieb"
+      ]
+    },
+    {
+      "id": "a1-16",
+      "typ": "wahr-falsch",
+      "titel": "Phasenorientiert oder Aachener Modell?",
+      "aufgabe": "Entscheide, ob die Aussage zutrifft.",
+      "themen": [
+        "aachener-modell",
+        "phasenorientiertes-vorgehen"
+      ],
+      "lernziel": "lz1-4",
+      "folie": 79,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "aussagen": [
+        {
+          "aussage": "Das Aachener Modell startet mit einer ausführlichen Anforderungsliste und einem Fabrikkonzept.",
+          "korrekt": true,
+          "begruendung": "Top-down vom Konzept aus (Folie 65)."
+        },
+        {
+          "aussage": "Im Aachener Modell werden in jedem Projekt alle Module durchlaufen.",
+          "korrekt": false,
+          "begruendung": "Je Projekt nur die benötigten Module, passend konfiguriert."
+        },
+        {
+          "aussage": "Rein konsekutive Planung berücksichtigt die Wirkzusammenhänge realer Projekte gut.",
+          "korrekt": false,
+          "begruendung": "Sie vernachlässigt sie – Folge sind Wartezeiten, lokale Optimierung, späte Fehlentscheidungen."
+        },
+        {
+          "aussage": "Das dynamische Modell des Aachener Modells ersetzt die feste Phasenfolge durch agiles Projektmanagement.",
+          "korrekt": true,
+          "begruendung": "Folie 65."
+        },
+        {
+          "aussage": "Beim phasenorientierten Vorgehen ist die Ideallösung der Maßstab für die Realplanung.",
+          "korrekt": true,
+          "begruendung": "Erst ideal, dann real (Folie 60)."
+        },
+        {
+          "aussage": "Viel Veränderung bedeutet immer auch hohe Komplexität.",
+          "korrekt": false,
+          "begruendung": "Gewachsene Strukturen machen Umplanungen oft schwieriger als die grüne Wiese (Folie 15)."
+        }
+      ]
+    },
+    {
+      "id": "a1-17",
+      "typ": "multiple-choice",
+      "titel": "Strategische Ansätze",
+      "aufgabe": "Welcher strategische Ansatz sieht den Wettbewerbsvorteil in einzigartigen, schwer übertragbaren Ressourcen und Fähigkeiten?",
+      "themen": [
+        "strategieansaetze"
+      ],
+      "lernziel": "lz1-6",
+      "folie": 85,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "optionen": [
+        "Marktorientiert (Porter)",
+        "Ressourcenorientiert",
+        "Kompetenzorientiert",
+        "Kostenorientiert"
+      ],
+      "korrekt": [
+        1
+      ],
+      "erklaerung": "Ressourcenorientiert: wertvolle Ressourcen langfristig und stabil aufbauen, andere flexibel halten. Kompetenzorientiert nutzt Kernkompetenzen als Brücke zwischen Ressourcen und Markt."
+    },
+    {
+      "id": "a1-18",
+      "typ": "multiple-choice",
+      "titel": "Kernteam",
+      "aufgabe": "Welche Aussagen zum Kernteam treffen zu? (mehrere richtig)",
+      "themen": [
+        "planungsbeteiligte"
+      ],
+      "lernziel": "lz1-1",
+      "folie": 23,
+      "herkunft": "neu",
+      "ergaenzung": true,
+      "optionen": [
+        "Je ein Mitglied aus den wichtigsten Fabrikbereichen",
+        "Dauerhaft im Projekt",
+        "Wird nur für Detailfragen zeitweise hinzugezogen",
+        "Kleine, eng vernetzte, heterarchische Gruppe"
+      ],
+      "korrekt": [
+        0,
+        1,
+        3
+      ],
+      "erklaerung": "Zeitweise für Detailfragen kommt das erweiterte Team hinzu (Folien 23 und 75)."
+    }
+  ]
+}
