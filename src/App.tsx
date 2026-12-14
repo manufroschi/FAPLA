@@ -4,6 +4,7 @@ import { istDemo } from './data';
 import Login from './pages/Login';
 import Sperre from './pages/Sperre';
 import ThemaSchalter from './thema';
+import Tooltip from './components/Tooltip';
 import Start from './pages/Start';
 import KapitelListe from './pages/KapitelListe';
 import KapitelSeite from './pages/KapitelSeite';
@@ -73,6 +74,7 @@ export default function App() {
           Demo-Inhalte: Die echten Zusammenfassungen und Karten werden gerade erstellt und erscheinen hier automatisch, sobald sie im Repo liegen.
         </div>
       )}
+      <Tooltip />
       <main>
         <Routes>
           <Route path="/" element={<Start />} />
