@@ -1,16 +1,19 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Nur die vier Lernkonten haben Zugriff (Liste bei Bedarf anpassen).
-    function istMitglied() {
-      return request.auth != null
-        && request.auth.token.email in ['merges@fapla.app', 'hannes@fapla.app', 'manu@fapla.app', 'marie@fapla.app'];
+    // Zugriff nur mit dem gemeinsamen Gruppenkonto (Passwort = Seitenpasswort).
+    function gruppe() {
+      return request.auth != null && request.auth.token.email == 'gruppe@fapla.app';
     }
-    // Jede Person schreibt nur ihren eigenen Lernstand, alle Mitglieder dürfen lesen (Gruppenübersicht).
-    match /fortschritt/{uid} {
-      allow read: if istMitglied();
-      allow write: if istMitglied() && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['nutzer', 'stand', 'aktualisiert']);
+    // Ein Lernstand je Person, nur die vier Namen, nur das erwartete Format. Löschen ist nicht erlaubt.
+    match /fortschritt/{name} {
+      allow read: if gruppe();
+      allow create, update: if gruppe()
+        && name in ['Merges', 'Hannes', 'Manu', 'Marie']
+        && request.resource.data.keys().hasOnly(['nutzer', 'stand', 'aktualisiert'])
+        && request.resource.data.nutzer == name
+        && request.resource.data.stand is map;
+      allow delete: if false;
     }
   }
 }

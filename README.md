@@ -40,21 +40,21 @@ Querverweise im Markdown: `[ABC-Analyse](#begriff:abc-analyse)`, `[Andler](#form
 Blockquotes, die mit `**Ergänzung:**` beginnen, werden gelb hervorgehoben. Formeln im Text gehen mit `$…$` und `$$…$$`.
 Die Kapitelliste mit Terminen und Lernzielen für noch fehlende Kapitel steht in `src/kapitel-meta.json`.
 
-## Speicherung und Login (Firebase)
+## Speicherung (Firebase)
 
-Mit Firebase-Konfiguration meldet sich jede Person mit Namen und Passwort an (Firebase Authentication, E-Mail `<name>@fapla.app`).
-Der Lernstand liegt in Firestore (`fortschritt/{uid}`) und ist auf allen Geräten gleich. Ohne Konfiguration läuft die Seite im lokalen Modus (nur Browser).
+Ein zentrales Seitenpasswort wird einmal je Browser abgefragt (das Passwort des gemeinsamen Firebase-Kontos `gruppe@fapla.app`; Firebase merkt sich die Anmeldung auch nach einem Neustart). Danach wählt man seinen Namen, ohne eigenes Passwort.
+Der Lernstand liegt in Firestore (`fortschritt/<Name>`) und ist auf allen Geräten gleich. Ohne Firebase-Konfiguration läuft die Seite im lokalen Modus (nur Browser).
 
 So geht nichts verloren:
 - Jede Änderung (Karte, Markierung, Favorit, Aufgabe, „gelesen“) bekommt einen Zeitstempel. Beim Abgleich gewinnt je Eintrag die jüngere Änderung, nichts wird pauschal überschrieben.
 - Ohne Internet speichert Firestore Änderungen im Browser und lädt sie später hoch. Zusätzlich bleibt immer eine Kopie im `localStorage`.
-- Ein vorhandener Browser-Lernstand von vor der Umstellung wird beim ersten Login mit dem Cloud-Stand zusammengeführt.
+- Ein vorhandener Browser-Lernstand wird beim ersten Öffnen mit dem Cloud-Stand zusammengeführt.
 - Export/Import auf der Fortschrittsseite bleibt als Sicherung; ein Import wird zusammengeführt, nicht ersetzt.
-- `firestore.rules`: Nur die vier Konten haben Zugriff, jede Person schreibt nur ihren eigenen Stand, alle dürfen lesen (Gruppenübersicht).
+- `firestore.rules`: nur mit dem Gruppenkonto, nur die vier Namen, nur das erwartete Format, Löschen verboten.
 
 ### Einrichtung
 
-1. Firebase-Projekt anlegen, **Authentication → E-Mail/Passwort** aktivieren und die vier Konten `merges@fapla.app`, `hannes@fapla.app`, `manu@fapla.app`, `marie@fapla.app` anlegen.
+1. Firebase-Projekt anlegen, unter **Authentication → Anmeldemethode** den Anbieter **E-Mail/Passwort** aktivieren und unter **Nutzer** das Konto `gruppe@fapla.app` mit dem Seitenpasswort anlegen.
 2. **Authentication → Einstellungen → Autorisierte Domains:** `manufroschi.github.io` ergänzen.
 3. **Firestore** anlegen (Produktionsmodus, z. B. `europe-west3`) und den Inhalt von `firestore.rules` unter **Regeln** veröffentlichen.
 4. Web-App registrieren und die Werte als GitHub-Repo-Variablen (Settings → Secrets and variables → Actions → Variables) eintragen: `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID`. Lokal: `.env.local` nach `.env.example`.

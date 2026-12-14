@@ -2,6 +2,7 @@ import { NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import { useStore } from './store';
 import { istDemo } from './data';
 import Login from './pages/Login';
+import Sperre from './pages/Sperre';
 import Start from './pages/Start';
 import KapitelListe from './pages/KapitelListe';
 import KapitelSeite from './pages/KapitelSeite';
@@ -30,8 +31,9 @@ const MENUE = [
 ];
 
 export default function App() {
-  const { nutzer, abmelden, bereit, cloud, sync } = useStore();
+  const { nutzer, abmelden, bereit, frei, cloud, sync } = useStore();
   if (!bereit) return <div className="login"><p className="unter">Lade …</p></div>;
+  if (!frei) return <Sperre />;
   if (!nutzer) return <Login />;
   return (
     <div className="rahmen">

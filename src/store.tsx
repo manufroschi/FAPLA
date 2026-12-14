@@ -1,25 +1,21 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { onAuthStateChanged, signInWithEmailAndPassword, signOut } from 'firebase/auth';
+import { onAuthStateChanged, signInWithEmailAndPassword } from 'firebase/auth';
 import { collection, doc, getDocs, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
 import { auth, db, firebaseAktiv } from './firebase';
 
+/** Gemeinsames Gruppenkonto in Firebase; sein Passwort ist das zentrale Seitenpasswort. */
+const GRUPPEN_EMAIL = import.meta.env.VITE_GRUPPEN_EMAIL || 'gruppe@fapla.app';
+/** Nur für den lokalen Modus ohne Firebase: SHA-256 des Seitenpassworts */
+const PASSWORT_HASH = '3769d3a71e7b32b044bea5ec058e85a581cee261b3ddf58be4e74540dce4e4d3';
+const FREI_SCHLUESSEL = 'fapla:v1:frei';
+
+async function sha256(text: string): Promise<string> {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
 export const NUTZER = ['Merges', 'Hannes', 'Manu', 'Marie'] as const;
 export type Nutzer = (typeof NUTZER)[number];
-
-/** Login-E-Mail je Person. Überschreibbar mit VITE_NUTZER_EMAILS='{"Manu":"..."}' */
-const EMAILS: Record<string, string> = {
-  ...Object.fromEntries(NUTZER.map((n) => [n, `${n.toLowerCase()}@fapla.app`])),
-  ...(() => {
-    try {
-      return JSON.parse(import.meta.env.VITE_NUTZER_EMAILS ?? '{}');
-    } catch {
-      return {};
-    }
-  })(),
-};
-const nutzerZuEmail = (n: Nutzer) => EMAILS[n];
-const emailZuNutzer = (e: string | null | undefined): Nutzer | null =>
-  (NUTZER.find((n) => EMAILS[n].toLowerCase() === (e ?? '').toLowerCase()) as Nutzer) ?? null;
 
 /** Phase-6-Fächer: Abstand in Tagen bis zur nächsten Abfrage, wenn eine Karte in Fach n landet. */
 export const FACH_INTERVALL = [0, 1, 2, 4, 8, 16, 32]; // Index 0 = neu, 1–6 = Fächer
@@ -130,9 +126,11 @@ export type SyncStatus = 'lokal' | 'verbinde' | 'synchron' | 'offline' | 'fehler
 interface Ctx {
   nutzer: Nutzer | null;
   bereit: boolean;
+  frei: boolean;
+  entsperren: (passwort: string) => Promise<void>;
   cloud: boolean;
   sync: SyncStatus;
-  anmelden: (n: Nutzer, passwort?: string) => Promise<void>;
+  anmelden: (n: Nutzer) => Promise<void>;
   abmelden: () => void;
   f: Fortschritt;
   setze: (fn: (f: Fortschritt) => void) => void;
@@ -144,12 +142,12 @@ const StoreCtx = createContext<Ctx | null>(null);
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [nutzer, setNutzer] = useState<Nutzer | null>(() => {
-    if (firebaseAktiv) return null;
     const n = localStorage.getItem(NUTZER_SCHLUESSEL);
     return (NUTZER as readonly string[]).includes(n ?? '') ? (n as Nutzer) : null;
   });
   const [uid, setUid] = useState<string | null>(null);
   const [bereit, setBereit] = useState(!firebaseAktiv);
+  const [frei, setFrei] = useState(() => !firebaseAktiv && localStorage.getItem(FREI_SCHLUESSEL) === PASSWORT_HASH);
   const [sync, setSync] = useState<SyncStatus>(firebaseAktiv ? 'verbinde' : 'lokal');
   const [f, setF] = useState<Fortschritt>(() => (nutzer ? ladeFortschritt(nutzer) : leer()));
   const [cloudGeladen, setCloudGeladen] = useState(false);
@@ -163,24 +161,33 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     if (nutzer) speichereLokal(nutzer, f);
   }, [f, nutzer]);
 
-  // Anmeldestatus von Firebase
+  // Gruppenanmeldung: Firebase merkt sie sich im Browser, auch nach einem Neustart
   useEffect(() => {
     if (!auth) return;
     return onAuthStateChanged(auth, (u) => {
-      const n = u ? emailZuNutzer(u.email) : null;
-      setCloudGeladen(false);
-      setUid(u && n ? u.uid : null);
-      setNutzer(n);
-      if (n) setF(ladeFortschritt(n));
+      const ok = !!u && u.email?.toLowerCase() === GRUPPEN_EMAIL.toLowerCase();
+      setUid(ok ? u!.uid : null);
+      setFrei(ok);
       setBereit(true);
     });
+  }, []);
+
+  const entsperren = useCallback(async (passwort: string) => {
+    if (auth) {
+      await signInWithEmailAndPassword(auth, GRUPPEN_EMAIL, passwort);
+      return;
+    }
+    const h = await sha256(passwort);
+    if (h !== PASSWORT_HASH) throw Object.assign(new Error('falsch'), { code: 'auth/invalid-credential' });
+    localStorage.setItem(FREI_SCHLUESSEL, h);
+    setFrei(true);
   }, []);
 
   // Cloud-Dokument abonnieren und mit lokalem Stand zusammenführen
   useEffect(() => {
     if (!db || !uid || !nutzer) return;
     setSync('verbinde');
-    const ref = doc(db, 'fortschritt', uid);
+    const ref = doc(db, 'fortschritt', nutzer);
     return onSnapshot(
       ref,
       { includeMetadataChanges: true },
@@ -212,26 +219,21 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     if (json === letzterUpload.current) return;
     const t = setTimeout(() => {
       letzterUpload.current = json;
-      setDoc(doc(db!, 'fortschritt', uid), { nutzer, stand: f, aktualisiert: serverTimestamp() }).catch(() => setSync('fehler'));
+      setDoc(doc(db!, 'fortschritt', nutzer), { nutzer, stand: f, aktualisiert: serverTimestamp() }).catch(() => setSync('fehler'));
     }, 600);
     return () => clearTimeout(t);
   }, [f, uid, nutzer, cloudGeladen, upTick]);
 
-  const anmelden = useCallback(async (n: Nutzer, passwort?: string) => {
-    if (auth) {
-      await signInWithEmailAndPassword(auth, nutzerZuEmail(n), passwort ?? '');
-      return;
-    }
+  const anmelden = useCallback(async (n: Nutzer) => {
     localStorage.setItem(NUTZER_SCHLUESSEL, n);
+    setCloudGeladen(false);
+    letzterUpload.current = '';
     setNutzer(n);
     setF(ladeFortschritt(n));
   }, []);
   const abmelden = useCallback(() => {
-    if (auth) {
-      signOut(auth);
-      return;
-    }
     localStorage.removeItem(NUTZER_SCHLUESSEL);
+    setCloudGeladen(false);
     setNutzer(null);
   }, []);
   const setze = useCallback((fn: (f: Fortschritt) => void) => {
@@ -253,8 +255,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       try {
         const s = await getDocs(collection(db, 'fortschritt'));
         s.forEach((d) => {
-          const x = d.data();
-          if (x.nutzer) r[x.nutzer] = normalisiere(x.stand);
+          r[d.id] = normalisiere(d.data().stand);
         });
         return r;
       } catch {
@@ -266,8 +267,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [uid]);
 
   const wert = useMemo(
-    () => ({ nutzer, bereit, cloud: firebaseAktiv, sync, anmelden, abmelden, f, setze, ersetze, gruppe }),
-    [nutzer, bereit, sync, anmelden, abmelden, f, setze, ersetze, gruppe],
+    () => ({ nutzer, bereit, frei, entsperren, cloud: firebaseAktiv, sync, anmelden, abmelden, f, setze, ersetze, gruppe }),
+    [nutzer, bereit, frei, entsperren, sync, anmelden, abmelden, f, setze, ersetze, gruppe],
   );
   return <StoreCtx.Provider value={wert}>{children}</StoreCtx.Provider>;
 }
