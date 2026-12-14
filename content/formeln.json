@@ -1,0 +1,2116 @@
+[
+  {
+    "id": "return-on-planning",
+    "name": "Return on Planning (Planungsrendite)",
+    "kapitel": 1,
+    "abschnitt": "return-on-planning",
+    "formel_text": "PK = E · G + Z;  N₀ = Σ Nₜ/(1+z)ᵗ (t ≥ SOP);  PN_abs = N₀ · PK/(PK + ΣXᵢ + ΣIᵢ);  PM = PN_abs − PK;  ROP = PM / PK",
+    "formel_latex": "PK = E\\cdot G + Z,\\quad N_0=\\sum_{t\\ge SOP}\\frac{N_t}{(1+z)^t},\\quad PN_{abs}=N_0\\cdot\\frac{PK}{PK+\\sum X_i+\\sum I_i},\\quad PM=PN_{abs}-PK,\\quad ROP=\\frac{PM}{PK}",
+    "variablen": [
+      {
+        "symbol": "PK",
+        "bedeutung": "Planungskosten",
+        "einheit": "€"
+      },
+      {
+        "symbol": "E",
+        "bedeutung": "Planungseinzelkosten = Projekttage · Personalkostensatz",
+        "einheit": "€"
+      },
+      {
+        "symbol": "G",
+        "bedeutung": "Gemeinkostensatz (Verwaltung, Reinigung, Energie), als Faktor",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Z",
+        "bedeutung": "Sondereinzelkosten",
+        "einheit": "€"
+      },
+      {
+        "symbol": "N₀",
+        "bedeutung": "Projektnutzen, abgezinst auf t = 0",
+        "einheit": "€"
+      },
+      {
+        "symbol": "Nₜ",
+        "bedeutung": "Rückfluss in Periode t",
+        "einheit": "€"
+      },
+      {
+        "symbol": "z",
+        "bedeutung": "Zinssatz",
+        "einheit": "–"
+      },
+      {
+        "symbol": "SOP",
+        "bedeutung": "Start of Production",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Xᵢ",
+        "bedeutung": "andere Planungsleistungen",
+        "einheit": "€"
+      },
+      {
+        "symbol": "Iᵢ",
+        "bedeutung": "Investitionen",
+        "einheit": "€"
+      },
+      {
+        "symbol": "PN_abs",
+        "bedeutung": "der Planung zurechenbarer Projektnutzen",
+        "einheit": "€"
+      },
+      {
+        "symbol": "PM",
+        "bedeutung": "Planungsmehrwert",
+        "einheit": "€"
+      },
+      {
+        "symbol": "ROP",
+        "bedeutung": "Return on Planning",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "ROP > 0: Mehrwert größer als Aufwand; ROP < 0: Planung hat sich nicht gelohnt. Buch: Formeln 1.1–1.5.",
+    "beispiel": {
+      "aufgabe": "100 Projekttage à 800 €, Gemeinkostenfaktor 1,25, Sondereinzelkosten 20.000 €; N₀ = 5 Mio. €; andere Leistungen 280.000 €, Investitionen 1,6 Mio. €.",
+      "rechnung": "E = 80.000 €; PK = 80.000 · 1,25 + 20.000 = 120.000 €; PN_abs = 5.000.000 · 120.000 / 2.000.000 = 300.000 €; PM = 180.000 €; ROP = 180.000/120.000",
+      "ergebnis": "ROP = 1,5"
+    },
+    "quelle": "Folie Kap. 1 (Rechenbeispiel eigenes Zahlenbeispiel des Dozenten); Burggräf/Schuh 2021, Abschn. 1.2.2, Formeln 1.1–1.5",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "nutzschwelle",
+    "name": "Nutzschwelle (Break-even Make or Buy)",
+    "kapitel": 2,
+    "abschnitt": "make-or-buy",
+    "formel_text": "k_F · x = K_fix + k_v · x  →  x* = K_fix / (k_F − k_v)",
+    "formel_latex": "k_F\\,x = K_{fix} + k_v\\,x \\;\\Rightarrow\\; x^* = \\frac{K_{fix}}{k_F-k_v}",
+    "variablen": [
+      {
+        "symbol": "x",
+        "bedeutung": "Menge (z. B. Stück oder Versuchstage pro Jahr)",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "k_F",
+        "bedeutung": "Stückpreis bei Fremdbezug",
+        "einheit": "€/ME"
+      },
+      {
+        "symbol": "K_fix",
+        "bedeutung": "Fixkosten der Eigenfertigung",
+        "einheit": "€"
+      },
+      {
+        "symbol": "k_v",
+        "bedeutung": "variable Stückkosten der Eigenfertigung",
+        "einheit": "€/ME"
+      },
+      {
+        "symbol": "x*",
+        "bedeutung": "Nutzschwelle (kritische Menge)",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Unter x*: Buy, darüber: Make. Varianten: kritische Dauer, Rabatte, sprungfixe Kosten. Formel als Gleichsetzen der Kostenfunktionen hergeleitet (Prinzip Abschn. 2.4.2.4).",
+    "beispiel": {
+      "aufgabe": "Fremdbezug 30 €/Stück; Eigenfertigung 30.000 € fix + 15 €/Stück.",
+      "rechnung": "30x = 30.000 + 15x → x = 30.000 / 15",
+      "ergebnis": "x* = 2.000 Stück"
+    },
+    "quelle": "Folie Kap. 2 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 2.4.2.4, Abb. 2.16",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "nutzwert",
+    "name": "Nutzwert (Nutzwertanalyse) und Gewichtung per Paarvergleich",
+    "kapitel": 2,
+    "abschnitt": "feinauswahl-mit-der-nutzwertanalyse",
+    "formel_text": "N_j = Σ gᵢ · e_ij;   gᵢ = Pᵢ / Σ P (Paarvergleich: 2 wichtiger, 1 gleich, 0 weniger wichtig)",
+    "formel_latex": "N_j=\\sum_i g_i\\, e_{ij},\\qquad g_i=\\frac{P_i}{\\sum_k P_k}",
+    "variablen": [
+      {
+        "symbol": "N_j",
+        "bedeutung": "Nutzwert der Alternative j",
+        "einheit": "Punkte"
+      },
+      {
+        "symbol": "gᵢ",
+        "bedeutung": "Gewicht des Kriteriums i (Summe = 1)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "e_ij",
+        "bedeutung": "Erfüllungsgrad von Alternative j bei Kriterium i (meist 1–10)",
+        "einheit": "Punkte"
+      },
+      {
+        "symbol": "Pᵢ",
+        "bedeutung": "Punktsumme des Kriteriums i im paarweisen Vergleich",
+        "einheit": "Punkte"
+      }
+    ],
+    "hinweise": "Kriterien eindeutig, vollständig, überschneidungsfrei; Wertebereiche vorher festlegen; immer Sensitivitätsprüfung.",
+    "beispiel": {
+      "aufgabe": "Gewichte 0,40/0,05/0,15/0,30/0,10; Fläche A erfüllt 8/6/9/5/7.",
+      "rechnung": "0,40·8 + 0,05·6 + 0,15·9 + 0,30·5 + 0,10·7 = 3,20 + 0,30 + 1,35 + 1,50 + 0,70",
+      "ergebnis": "N_A = 7,05 (B 6,60; C 6,00)"
+    },
+    "quelle": "Folie Kap. 2 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 2.3.2.3 und 2.4.1.9",
+    "verwandt": [
+      "profilmethode-distanz"
+    ]
+  },
+  {
+    "id": "profilmethode-distanz",
+    "name": "Profilmethode: euklidischer Abstand zum Idealprofil",
+    "kapitel": 2,
+    "abschnitt": "qualitative-methoden",
+    "formel_text": "d_j = √( Σ (I_i − a_ij)² )",
+    "formel_latex": "d_j=\\sqrt{\\sum_i (I_i-a_{ij})^2}",
+    "variablen": [
+      {
+        "symbol": "d_j",
+        "bedeutung": "Abstand der Alternative j zum Ideal (kleiner = besser)",
+        "einheit": "Punkte"
+      },
+      {
+        "symbol": "I_i",
+        "bedeutung": "Idealwert bei Kriterium i (z. B. Skala 1–7)",
+        "einheit": "Punkte"
+      },
+      {
+        "symbol": "a_ij",
+        "bedeutung": "Ausprägung der Alternative j bei Kriterium i",
+        "einheit": "Punkte"
+      }
+    ],
+    "hinweise": "Euklidische Distanz als Beispiel für die Abweichung vom Idealprofil (Folie).",
+    "beispiel": {
+      "aufgabe": "Ideal 7/5/6/6; Fläche A 6/4/7/4; Fläche B 4/7/3/6.",
+      "rechnung": "A: √(1+1+1+4) = √7; B: √(9+4+9+0) = √22",
+      "ergebnis": "d_A ≈ 2,6; d_B ≈ 4,7 → A näher am Ideal"
+    },
+    "quelle": "Folie Kap. 2 (eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 2.4.1.13",
+    "verwandt": [
+      "nutzwert"
+    ]
+  },
+  {
+    "id": "entscheidungsbaum-erwartungswert",
+    "name": "Erwartungswert im Entscheidungsbaum",
+    "kapitel": 2,
+    "abschnitt": "quantitative-methoden",
+    "formel_text": "EW(Alternative) = Σ p_k · W_k",
+    "formel_latex": "EW=\\sum_k p_k\\,W_k",
+    "variablen": [
+      {
+        "symbol": "p_k",
+        "bedeutung": "Eintrittswahrscheinlichkeit des Ereignisses k",
+        "einheit": "–"
+      },
+      {
+        "symbol": "W_k",
+        "bedeutung": "Wert/Kosten der Alternative bei Ereignis k",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Gewählt wird die Alternative mit dem besten Erwartungswert; Schwellenwahrscheinlichkeit, bei der zwei Alternativen gleich sind, prüfen.",
+    "beispiel": {
+      "aufgabe": "Groß bauen 10,0 Mio. €; klein bauen 7,0 Mio. € und mit p = 0,6 später für 4,5 Mio. € erweitern.",
+      "rechnung": "EW(klein) = 7 + 0,6 · 4,5 = 9,7 Mio. €; Gleichstand bei 7 + p·4,5 = 10 → p = 2/3",
+      "ergebnis": "klein bauen (9,7 < 10,0 Mio. €), solange p < 2/3"
+    },
+    "quelle": "Folie Kap. 2 (Zahlen frei gewählt); Burggräf/Schuh 2021, Abschn. 2.4.2.6",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "exponentielle-glaettung",
+    "name": "Exponentielle Glättung 1. Ordnung",
+    "kapitel": 3,
+    "abschnitt": "bedarfsermittlung",
+    "formel_text": "Pₙ₊₁ = Pₙ + α · (Bₙ − Pₙ),  0 < α < 1",
+    "formel_latex": "P_{n+1}=P_n+\\alpha\\,(B_n-P_n)",
+    "variablen": [
+      {
+        "symbol": "Pₙ",
+        "bedeutung": "Prognose für Periode n",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "Bₙ",
+        "bedeutung": "tatsächlicher Bedarf in Periode n",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "α",
+        "bedeutung": "Glättungsfaktor",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Großes α reagiert schnell, kleines α glättet stark. Für konstanten Verlauf; bei Trend 2. Ordnung, bei Saison mit Saisonindizes.",
+    "beispiel": {
+      "aufgabe": "α = 0,3, Startprognose 100; Bedarfe 104, 96, 110, 102.",
+      "rechnung": "P₂ = 100 + 0,3·4 = 101,2; P₃ = 101,2 + 0,3·(−5,2) = 99,6; P₄ = 99,6 + 0,3·10,4 = 102,7; P₅ = 102,7 + 0,3·(−0,7) = 102,5",
+      "ergebnis": "Prognose Periode 5 ≈ 102,5 (gleitender Mittelwert der letzten drei: 102,7)"
+    },
+    "quelle": "Folie Kap. 3 (eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 3.2.3.3",
+    "verwandt": [
+      "gleitender-mittelwert"
+    ]
+  },
+  {
+    "id": "gleitender-mittelwert",
+    "name": "Gleitender Mittelwert",
+    "kapitel": 3,
+    "abschnitt": "bedarfsermittlung",
+    "formel_text": "Pₙ₊₁ = (Bₙ + Bₙ₋₁ + … + Bₙ₋ₖ₊₁) / k",
+    "formel_latex": "P_{n+1}=\\frac{1}{k}\\sum_{i=0}^{k-1}B_{n-i}",
+    "variablen": [
+      {
+        "symbol": "k",
+        "bedeutung": "Anzahl einbezogener Perioden",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Bₙ",
+        "bedeutung": "Bedarf in Periode n",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Für konstanten Bedarfsverlauf.",
+    "beispiel": {
+      "aufgabe": "Letzte drei Bedarfe 96, 110, 102.",
+      "rechnung": "(96 + 110 + 102)/3",
+      "ergebnis": "102,7"
+    },
+    "quelle": "Folie Kap. 3; Burggräf/Schuh 2021, Abschn. 3.2.3.3",
+    "verwandt": [
+      "exponentielle-glaettung"
+    ]
+  },
+  {
+    "id": "variationskoeffizient",
+    "name": "Variationskoeffizient (XYZ-Analyse)",
+    "kapitel": 3,
+    "abschnitt": "abc-und-xyz-analyse",
+    "formel_text": "v = σ / μ",
+    "formel_latex": "v=\\frac{\\sigma}{\\mu}",
+    "variablen": [
+      {
+        "symbol": "σ",
+        "bedeutung": "Standardabweichung des Bedarfs",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "μ",
+        "bedeutung": "Mittelwert des Bedarfs",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "v",
+        "bedeutung": "Variationskoeffizient",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Grenzwerte (Folie als verbreitetes Beispiel ergänzt / Übungsannahme Kap. 5): X ≤ 0,25, Y ≤ 0,5, Z darüber.",
+    "beispiel": null,
+    "quelle": "Folie Kap. 3 und 5 (Grenzwerte als Ergänzung)",
+    "verwandt": []
+  },
+  {
+    "id": "flaechenkennzahl",
+    "name": "Flächenbedarf über Kennzahlen",
+    "kapitel": 3,
+    "abschnitt": "drei-arten-von-kapazitaetsbedarf",
+    "formel_text": "Fläche = Bezugsgröße × Kennzahl × Korrekturfaktor",
+    "formel_latex": "A = B\\cdot k\\cdot f",
+    "variablen": [
+      {
+        "symbol": "B",
+        "bedeutung": "Bezugsgröße (Volumen, Beschäftigte, Betriebsmittel)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "k",
+        "bedeutung": "Flächenkennzahl je Einheit der Bezugsgröße",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "f",
+        "bedeutung": "Korrekturfaktor (anderer Betrieb, Zeitraum, Zuschläge)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Früh in der Planung; stark branchenabhängig; genauere Ermittlung aus dem Betriebsmittelbedarf (Kap. 8).",
+    "beispiel": {
+      "aufgabe": "6 Versuchsstände à 40 m² Grundfläche, Zuschlag 2,5 für Bedien-, Wartungs-, Verkehrsflächen.",
+      "rechnung": "6 · 40 · 2,5",
+      "ergebnis": "600 m² Versuchsfläche"
+    },
+    "quelle": "Folie Kap. 3 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 3.3.1",
+    "verwandt": [
+      "maschinenanzahl"
+    ]
+  },
+  {
+    "id": "maschinenanzahl",
+    "name": "Maschinenanzahl (Kapazitätsbedarf, Kap. 3)",
+    "kapitel": 3,
+    "abschnitt": "maschinenanzahl",
+    "formel_text": "T_K = z · (t_r / z_L + t_e);  T_K* = T_K / (z_G · k_N);  T_V = T_S · z_S · z_da;  m = ⌈T_K* / T_V⌉",
+    "formel_latex": "T_K=z\\left(\\frac{t_r}{z_L}+t_e\\right),\\quad T_K^*=\\frac{T_K}{z_G\\,k_N},\\quad T_V=T_S\\,z_S\\,z_{da},\\quad m=\\left\\lceil\\frac{T_K^*}{T_V}\\right\\rceil",
+    "variablen": [
+      {
+        "symbol": "z",
+        "bedeutung": "Stückzahl pro Jahr",
+        "einheit": "Stk/a"
+      },
+      {
+        "symbol": "z_L",
+        "bedeutung": "(minimale) Losgröße",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "t_r",
+        "bedeutung": "Rüstzeit je Los",
+        "einheit": "h"
+      },
+      {
+        "symbol": "t_e",
+        "bedeutung": "Stückzeit",
+        "einheit": "h"
+      },
+      {
+        "symbol": "T_K",
+        "bedeutung": "notwendige Kapazität",
+        "einheit": "h/a"
+      },
+      {
+        "symbol": "z_G",
+        "bedeutung": "Zeitgrad, z. B. 1,05",
+        "einheit": "–"
+      },
+      {
+        "symbol": "k_N",
+        "bedeutung": "Nutzungsgrad, z. B. 0,75",
+        "einheit": "–"
+      },
+      {
+        "symbol": "T_K*",
+        "bedeutung": "korrigierte notwendige Kapazität",
+        "einheit": "h/a"
+      },
+      {
+        "symbol": "T_S",
+        "bedeutung": "Arbeitszeit je Schicht, z. B. 7,5 h",
+        "einheit": "h"
+      },
+      {
+        "symbol": "z_S",
+        "bedeutung": "Schichten pro Tag",
+        "einheit": "–"
+      },
+      {
+        "symbol": "z_da",
+        "bedeutung": "Arbeitstage pro Jahr, z. B. 250",
+        "einheit": "d/a"
+      },
+      {
+        "symbol": "T_V",
+        "bedeutung": "verfügbare Kapazität je Maschine",
+        "einheit": "h/a"
+      },
+      {
+        "symbol": "m",
+        "bedeutung": "Maschinenanzahl (aufrunden)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Das Schichtmodell ist ein starker Hebel. Gleiche Logik wie die Kapazitätsrechnung in Kap. 6 (Abb. 6.20).",
+    "beispiel": {
+      "aufgabe": "z = 12.000, z_L = 200, t_r = 90 min, t_e = 12 min, z_G = 1,05, k_N = 0,75, 7,5 h/Schicht, 250 Tage.",
+      "rechnung": "T_K = 12.000 · (90/200 + 12) min = 2.490 h; T_K* = 2.490/(1,05·0,75) = 3.162 h; T_V (2 Schichten) = 3.750 h → 0,84; T_V (1 Schicht) = 1.875 h → 1,69",
+      "ergebnis": "2 Schichten: 1 Maschine; 1 Schicht: 2 Maschinen"
+    },
+    "quelle": "Folie Kap. 3 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abb. 3.10",
+    "verwandt": [
+      "maschinenzahl-ressourcen",
+      "auftragszeit-refa"
+    ]
+  },
+  {
+    "id": "kooperationsgrad",
+    "name": "Kooperationsgrad nach Schmigalla",
+    "kapitel": 3,
+    "abschnitt": "auswahl",
+    "formel_text": "κ = (Σ kᵢ) / m",
+    "formel_latex": "\\kappa=\\frac{\\sum_i k_i}{m}",
+    "variablen": [
+      {
+        "symbol": "kᵢ",
+        "bedeutung": "Anzahl der Arbeitsplätze, mit denen Arbeitsplatz i unmittelbar verbunden ist",
+        "einheit": "–"
+      },
+      {
+        "symbol": "m",
+        "bedeutung": "Anzahl der Arbeitsplätze der Einheit",
+        "einheit": "–"
+      },
+      {
+        "symbol": "κ",
+        "bedeutung": "Kooperationsgrad",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Niedrig → Reihenstruktur, mittel → Gruppenstruktur, hoch → Werkstattstruktur (Bereiche qualitativ, abhängig von m).",
+    "beispiel": {
+      "aufgabe": "Fünf Plätze A–E: als Reihe bzw. stark vernetzt.",
+      "rechnung": "Reihe: k = 1+2+2+2+1 = 8 → 8/5; vernetzt: k = 3+3+4+3+3 = 16 → 16/5",
+      "ergebnis": "Reihe κ = 1,6; vernetzt κ = 3,2"
+    },
+    "quelle": "Folie Kap. 3 (Beispiel eigen); Burggräf/Schuh 2021, Abschn. 3.5.2.2, Abb. 3.14",
+    "verwandt": []
+  },
+  {
+    "id": "auftragszeit-refa",
+    "name": "Auftragszeit nach REFA",
+    "kapitel": 4,
+    "abschnitt": "zeitwirtschaft",
+    "formel_text": "T = t_r + t_a;  t_a = m · t_e;  t_e = t_g + t_er + t_v;  t_g = t_h + t_n;  t_r = t_rg + t_rer + t_rv",
+    "formel_latex": "T=t_r+m\\,t_e,\\quad t_e=t_g+t_{er}+t_v,\\quad t_g=t_h+t_n",
+    "variablen": [
+      {
+        "symbol": "T",
+        "bedeutung": "Auftragszeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_r",
+        "bedeutung": "Rüstzeit (Rüstgrund-, Rüsterholungs-, Rüstverteilzeit)",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_a",
+        "bedeutung": "Ausführungszeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "m",
+        "bedeutung": "Stückzahl (Auftragsmenge)",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "t_e",
+        "bedeutung": "Zeit je Einheit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_g",
+        "bedeutung": "Grundzeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_h",
+        "bedeutung": "Hauptzeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_n",
+        "bedeutung": "Nebenzeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_er",
+        "bedeutung": "Erholungszeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "t_v",
+        "bedeutung": "Verteilzeit (meist Zuschlag 5–15 %)",
+        "einheit": "min"
+      }
+    ],
+    "hinweise": "Die Losgröße zählt: Bei kleinen Losen dominiert der Rüstanteil.",
+    "beispiel": {
+      "aufgabe": "t_h = 6 min, t_n = 2 min, 5 % Erholung + 10 % Verteilzeit, 40 Stück, Rüsten 45 min + 10 % Rüstverteilzeit.",
+      "rechnung": "t_g = 8,0; t_e = 8,0 · 1,15 = 9,2 min; t_a = 40 · 9,2 = 368,0 min; t_r = 49,5 min; T = 49,5 + 368,0",
+      "ergebnis": "T = 417,5 min ≈ 7,0 h"
+    },
+    "quelle": "Folie Kap. 4 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abb. 4.16 (nach REFA)",
+    "verwandt": [
+      "soll-zeit-leistungsgrad",
+      "maschinenanzahl"
+    ]
+  },
+  {
+    "id": "soll-zeit-leistungsgrad",
+    "name": "Soll-Zeit aus REFA-Zeitaufnahme",
+    "kapitel": 4,
+    "abschnitt": "zeitwirtschaft",
+    "formel_text": "Soll-Zeit = Ist-Zeit × Leistungsgrad / 100 %",
+    "formel_latex": "t_{soll}=t_{ist}\\cdot\\frac{L}{100\\,\\%}",
+    "variablen": [
+      {
+        "symbol": "t_ist",
+        "bedeutung": "gemessene Ist-Zeit",
+        "einheit": "min"
+      },
+      {
+        "symbol": "L",
+        "bedeutung": "beurteilter Leistungsgrad",
+        "einheit": "%"
+      }
+    ],
+    "hinweise": "Leistungsgrad wird parallel zur Messung beurteilt.",
+    "beispiel": {
+      "aufgabe": "2,0 min gemessen bei 110 % Leistungsgrad.",
+      "rechnung": "2,0 · 1,10",
+      "ergebnis": "2,2 min Soll-Zeit"
+    },
+    "quelle": "Folie Kap. 4; Burggräf/Schuh 2021, Abschn. 4.3.3",
+    "verwandt": [
+      "auftragszeit-refa"
+    ]
+  },
+  {
+    "id": "andler-losgroesse",
+    "name": "Optimale Losgröße nach Andler (Fertigung)",
+    "kapitel": 4,
+    "abschnitt": "losgroessenplanung",
+    "formel_text": "x_opt = √( 2 · B · A / k_L )",
+    "formel_latex": "x_{opt}=\\sqrt{\\frac{2\\,B\\,A}{k_L}}",
+    "variablen": [
+      {
+        "symbol": "x_opt",
+        "bedeutung": "optimale Losgröße",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "B",
+        "bedeutung": "Bedarf pro Jahr",
+        "einheit": "Stk/a"
+      },
+      {
+        "symbol": "A",
+        "bedeutung": "losfixe Kosten (Rüsten, Bestellen)",
+        "einheit": "€/Los"
+      },
+      {
+        "symbol": "k_L",
+        "bedeutung": "Lager- und Zinskosten je Stück und Jahr",
+        "einheit": "€/(Stk·a)"
+      }
+    ],
+    "hinweise": "Annahmen: konstanter Verbrauch, kein Sicherheitsbestand. Kostenkurve flach: ½ oder 2 · x_opt kostet ca. +25 %. Im Optimum sind Rüst- und Lagerkosten gleich.",
+    "beispiel": {
+      "aufgabe": "B = 4.800 Stk/a, A = 120 €, k_L = 2 €/(Stk·a).",
+      "rechnung": "x_opt = √(2·4.800·120/2) ≈ 760; Kosten = 4.800/760·120 + 760/2·2 ≈ 758 + 760",
+      "ergebnis": "x_opt ≈ 760 Stück, ≈ 1.518 €/a (½ x_opt: 1.896 €, +25 %)"
+    },
+    "quelle": "Folie Kap. 4 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 4.3.5.1",
+    "verwandt": [
+      "andler-bestellmenge",
+      "dynamische-stueckkosten"
+    ]
+  },
+  {
+    "id": "taktzeit",
+    "name": "Taktzeit",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "formel_text": "Taktzeit = verfügbare Arbeitszeit / geforderte Stückzahl",
+    "formel_latex": "C=\\frac{T_{verf}}{n}",
+    "variablen": [
+      {
+        "symbol": "T_verf",
+        "bedeutung": "verfügbare Arbeitszeit je Periode",
+        "einheit": "min"
+      },
+      {
+        "symbol": "n",
+        "bedeutung": "geforderte Stückzahl je Periode",
+        "einheit": "Stk"
+      }
+    ],
+    "hinweise": "Keine Station darf die Taktzeit überschreiten.",
+    "beispiel": {
+      "aufgabe": "420 min Arbeitszeit, 42 Stück.",
+      "rechnung": "420/42",
+      "ergebnis": "10 min"
+    },
+    "quelle": "Folie Kap. 4; Burggräf/Schuh 2021, Abschn. 4.4.5",
+    "verwandt": [
+      "mindeststationszahl",
+      "linieneffizienz",
+      "ausgleichsverlust"
+    ]
+  },
+  {
+    "id": "mindeststationszahl",
+    "name": "Theoretische Mindeststationszahl",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "formel_text": "m_min = ⌈ Σ tᵢ / Taktzeit ⌉",
+    "formel_latex": "m_{min}=\\left\\lceil\\frac{\\sum t_i}{C}\\right\\rceil",
+    "variablen": [
+      {
+        "symbol": "tᵢ",
+        "bedeutung": "Zeit der Teilverrichtung i",
+        "einheit": "min"
+      },
+      {
+        "symbol": "C",
+        "bedeutung": "Taktzeit",
+        "einheit": "min"
+      }
+    ],
+    "hinweise": "Untere Schranke; wegen Vorrangbeziehungen ggf. mehr Stationen nötig.",
+    "beispiel": {
+      "aufgabe": "Σ tᵢ = 26 min, Takt 10 min.",
+      "rechnung": "26/10 = 2,6 → aufrunden",
+      "ergebnis": "mindestens 3 Stationen"
+    },
+    "quelle": "Folie Kap. 4 (eigenes Beispiel)",
+    "verwandt": [
+      "taktzeit"
+    ]
+  },
+  {
+    "id": "ausgleichsverlust",
+    "name": "Ausgleichsverlust",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "formel_text": "T_A = Σ (Taktzeit − Stationszeitᵢ)",
+    "formel_latex": "T_{A}=\\sum_i (C - T_{S,i})",
+    "variablen": [
+      {
+        "symbol": "C",
+        "bedeutung": "Taktzeit (Zykluszeit)",
+        "einheit": "min"
+      },
+      {
+        "symbol": "T_S,i",
+        "bedeutung": "Stationszeit der Station i",
+        "einheit": "min"
+      }
+    ],
+    "hinweise": "Buch Formel 4.1 (je Produkt j).",
+    "beispiel": {
+      "aufgabe": "Takt 10 min; Stationszeiten 9, 9, 8 min.",
+      "rechnung": "1 + 1 + 2",
+      "ergebnis": "T_A = 4 min"
+    },
+    "quelle": "Folie Kap. 4; Burggräf/Schuh 2021, Formel 4.1",
+    "verwandt": [
+      "linieneffizienz"
+    ]
+  },
+  {
+    "id": "linieneffizienz",
+    "name": "Linieneffizienz (Bandwirkungsgrad)",
+    "kapitel": 4,
+    "abschnitt": "leistungsabstimmung-austaktung-line-balancing",
+    "formel_text": "η = Σ tᵢ / (m · Taktzeit)",
+    "formel_latex": "\\eta=\\frac{\\sum t_i}{m\\cdot C}",
+    "variablen": [
+      {
+        "symbol": "tᵢ",
+        "bedeutung": "Zeiten der Teilverrichtungen",
+        "einheit": "min"
+      },
+      {
+        "symbol": "m",
+        "bedeutung": "Anzahl Stationen",
+        "einheit": "–"
+      },
+      {
+        "symbol": "C",
+        "bedeutung": "Taktzeit",
+        "einheit": "min"
+      }
+    ],
+    "hinweise": "",
+    "beispiel": {
+      "aufgabe": "Σ tᵢ = 26 min, 3 Stationen, Takt 10 min.",
+      "rechnung": "26/(3·10)",
+      "ergebnis": "≈ 87 %"
+    },
+    "quelle": "Folie Kap. 4 (eigenes Beispiel)",
+    "verwandt": [
+      "ausgleichsverlust",
+      "taktzeit"
+    ]
+  },
+  {
+    "id": "mtm-tmu",
+    "name": "MTM-Zeiteinheit TMU",
+    "kapitel": 4,
+    "abschnitt": "zeiten-in-der-montage",
+    "formel_text": "1 TMU = 1/100.000 h = 0,036 s",
+    "formel_latex": "1\\,\\mathrm{TMU}=10^{-5}\\,\\mathrm{h}=0{,}036\\,\\mathrm{s}",
+    "variablen": [
+      {
+        "symbol": "TMU",
+        "bedeutung": "Time Measurement Unit",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "MTM-Grundverfahren ca. 8 TMU je Baustein, Standarddaten ca. 15, MTM-UAS ca. 53–100.",
+    "beispiel": {
+      "aufgabe": "Ein Vorgang mit 250 TMU.",
+      "rechnung": "250 · 0,036 s",
+      "ergebnis": "9 s"
+    },
+    "quelle": "Folie Kap. 4; Burggräf/Schuh 2021, Abschn. 4.4.4",
+    "verwandt": [
+      "auftragszeit-refa"
+    ]
+  },
+  {
+    "id": "kostenvergleich-montage",
+    "name": "Montagesystembezogene Kostenvergleichsrechnung",
+    "kapitel": 4,
+    "abschnitt": "4-5-bewertung",
+    "formel_text": "K_F = K_VO / N_G + K_AW / N_A + K_AF + K_ZU / N_P",
+    "formel_latex": "K_F=\\frac{K_{VO}}{N_G}+\\frac{K_{AW}}{N_A}+K_{AF}+\\frac{K_{ZU}}{N_P}",
+    "variablen": [
+      {
+        "symbol": "K_F",
+        "bedeutung": "Fertigungskosten je Stück",
+        "einheit": "€/Stk"
+      },
+      {
+        "symbol": "K_VO",
+        "bedeutung": "einmalige Vorbereitungskosten",
+        "einheit": "€"
+      },
+      {
+        "symbol": "N_G",
+        "bedeutung": "Gesamtstückzahl",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "K_AW",
+        "bedeutung": "Auftragswiederholungskosten",
+        "einheit": "€"
+      },
+      {
+        "symbol": "N_A",
+        "bedeutung": "Stückzahl je Auftrag (Losgröße)",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "K_AF",
+        "bedeutung": "Ausführungskosten je Stück",
+        "einheit": "€/Stk"
+      },
+      {
+        "symbol": "K_ZU",
+        "bedeutung": "Zusatzkosten je Periode",
+        "einheit": "€"
+      },
+      {
+        "symbol": "N_P",
+        "bedeutung": "Stückzahl je Periode",
+        "einheit": "Stk"
+      }
+    ],
+    "hinweise": "Für größere Investitionen dynamische Verfahren nutzen.",
+    "beispiel": {
+      "aufgabe": "K_VO = 50.000 €, N_G = 10.000; K_AW = 300 €, N_A = 100; K_AF = 12 €; K_ZU = 20.000 €, N_P = 2.000.",
+      "rechnung": "5 + 3 + 12 + 10",
+      "ergebnis": "K_F = 30 € je Stück"
+    },
+    "quelle": "Folie Kap. 4 (Zahlen eigenes Beispiel); Burggräf/Schuh 2021, Formel 4.2",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "dynamische-stueckkosten",
+    "name": "Gleitende wirtschaftliche Losgröße (dynamische Stückkosten)",
+    "kapitel": 5,
+    "abschnitt": "bestellmengenplanung",
+    "formel_text": "K_G,n = (C_F + C_L · Σ_{t=1..n} B_m,t) / x_G,n  → Perioden zusammenfassen, solange K_G,n sinkt",
+    "formel_latex": "K_{G,n}=\\frac{C_F+C_L\\sum_{t=1}^{n}B_{m,t}}{x_{G,n}}",
+    "variablen": [
+      {
+        "symbol": "K_G,n",
+        "bedeutung": "Kosten pro Stück bei n zusammengefassten Perioden",
+        "einheit": "€/Stk"
+      },
+      {
+        "symbol": "C_F",
+        "bedeutung": "auflagefixe Kosten",
+        "einheit": "€"
+      },
+      {
+        "symbol": "C_L",
+        "bedeutung": "Lagerkosten pro Stück und Periode",
+        "einheit": "€"
+      },
+      {
+        "symbol": "B_m,t",
+        "bedeutung": "(mittlerer) Lagerbestand der Periode t",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "x_G,n",
+        "bedeutung": "kumulierte Losgröße über n Perioden",
+        "einheit": "Stk"
+      }
+    ],
+    "hinweise": "Auch in Kap. 4 (Abb. 4.23). Bedarf der Periode k liegt (k−1) Perioden auf Lager.",
+    "beispiel": {
+      "aufgabe": "Bedarfe 60, 30, 80, 50; C_F = 250 €; C_L = 1,80 €/(Stk·Periode).",
+      "rechnung": "P1: 250/60 = 4,17; P1–2: (250 + 30·1,80)/90 = 3,38; P1–3: (304 + 80·2·1,80)/170 = 3,48 ↑; neu P3–4: (250 + 50·1,80)/130 = 2,62",
+      "ergebnis": "Lose 90 (Perioden 1–2) und 130 (Perioden 3–4)"
+    },
+    "quelle": "Folie Kap. 5 (eigenes Beispiel); Burggräf/Schuh 2021, Formel 5.22 und Abschn. 4.3.5.1",
+    "verwandt": [
+      "andler-bestellmenge",
+      "andler-losgroesse"
+    ]
+  },
+  {
+    "id": "kanban-kartenzahl",
+    "name": "Anzahl Kanban-Karten",
+    "kapitel": 5,
+    "abschnitt": "kanban",
+    "formel_text": "AK = (WBZm · VRm / LG) · (1 + S)  (aufrunden);  Höchstbestand = AK · LG",
+    "formel_latex": "AK=\\left\\lceil\\frac{WBZ_m\\cdot VR_m}{LG}\\,(1+S)\\right\\rceil",
+    "variablen": [
+      {
+        "symbol": "AK",
+        "bedeutung": "Anzahl Kanbans",
+        "einheit": "–"
+      },
+      {
+        "symbol": "WBZm",
+        "bedeutung": "mittlere Wiederbeschaffungszeit",
+        "einheit": "d"
+      },
+      {
+        "symbol": "VRm",
+        "bedeutung": "mittlere Verbrauchsrate",
+        "einheit": "ME/d"
+      },
+      {
+        "symbol": "LG",
+        "bedeutung": "Zugangslosgröße = Menge pro Behälter",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "S",
+        "bedeutung": "Sicherheitsaufschlag",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Immer aufrunden. S meist geschätzt, im Betrieb durch Zugabe/Entnahme von Karten justiert. Mit Sicherheitsbestand: AK = WBZm·Vm/LG + SB/LG (Formel 5.12).",
+    "beispiel": {
+      "aufgabe": "WBZ 2 d, 300 Stk/d, 50 Stk/Behälter, S = 20 %.",
+      "rechnung": "2 · 300 = 600; 600/50 = 12; 12 · 1,2 = 14,4 → aufrunden",
+      "ergebnis": "15 Karten, Höchstbestand 750 Stück"
+    },
+    "quelle": "Folie Kap. 5 (eigenes Beispiel); Burggräf/Schuh 2021, Formel 5.1",
+    "verwandt": [
+      "kanban-worst-case",
+      "sicherheitsbestand-quadratisch"
+    ]
+  },
+  {
+    "id": "kanban-worst-case",
+    "name": "Kanban-Karten nach Maximalverbrauch",
+    "kapitel": 5,
+    "abschnitt": "kanban",
+    "formel_text": "AK = Vmax / LG",
+    "formel_latex": "AK=\\frac{V_{max}}{LG}",
+    "variablen": [
+      {
+        "symbol": "Vmax",
+        "bedeutung": "maximaler Verbrauch in der maximalen Wiederbeschaffungszeit",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "LG",
+        "bedeutung": "Menge pro Behälter",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Worst Case, der durch Bestände abgedeckt werden soll.",
+    "beispiel": {
+      "aufgabe": "Max. 100 Stück Entnahme in der WBZ, 10 Teile je Behälter.",
+      "rechnung": "100/10",
+      "ergebnis": "10 Karten"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formel 5.2",
+    "verwandt": [
+      "kanban-kartenzahl"
+    ]
+  },
+  {
+    "id": "servicegrad",
+    "name": "Servicegrad",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "formel_text": "SG = ABN / AN · 100 %",
+    "formel_latex": "SG=\\frac{ABN}{AN}\\cdot 100\\,\\%",
+    "variablen": [
+      {
+        "symbol": "ABN",
+        "bedeutung": "Anzahl befriedigter Nachfragen",
+        "einheit": "–"
+      },
+      {
+        "symbol": "AN",
+        "bedeutung": "Anzahl aller Nachfragen",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Kennlinie oben flach: von 97 auf 99 % können sich die Lagerkosten bis verdoppeln.",
+    "beispiel": null,
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formel 5.3",
+    "verwandt": [
+      "sicherheitsbestand-quadratisch"
+    ]
+  },
+  {
+    "id": "losbestand",
+    "name": "Mittlerer Losbestand",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "formel_text": "LB0 = LG / 2 = Vm · ZIm / 2",
+    "formel_latex": "LB_0=\\frac{LG}{2}=\\frac{V_m\\cdot ZI_m}{2}",
+    "variablen": [
+      {
+        "symbol": "LB0",
+        "bedeutung": "mittlerer losgrößenbedingter Bestand",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "LG",
+        "bedeutung": "Zugangslosgröße",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "Vm",
+        "bedeutung": "mittlerer Verbrauch",
+        "einheit": "ME/d"
+      },
+      {
+        "symbol": "ZIm",
+        "bedeutung": "mittleres Zugangsintervall",
+        "einheit": "d"
+      }
+    ],
+    "hinweise": "Sägezahnmodell; beim Umlauf-Kanban im Ideal null.",
+    "beispiel": {
+      "aufgabe": "Losgröße 400.",
+      "rechnung": "400/2",
+      "ergebnis": "200 Stück"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formel 5.4",
+    "verwandt": [
+      "durchschnittsbestand",
+      "maximalbestand"
+    ]
+  },
+  {
+    "id": "losbestand-losgroessenwechsel",
+    "name": "Losbestand bei Losgrößenwechsel",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "formel_text": "LB1 = (LG1 + LG2)/2 − LG1 · LG2 / KGV(LG1, LG2)",
+    "formel_latex": "LB_1=\\frac{LG_1+LG_2}{2}-\\frac{LG_1\\cdot LG_2}{\\mathrm{KGV}(LG_1,LG_2)}",
+    "variablen": [
+      {
+        "symbol": "LG1",
+        "bedeutung": "Zugangs- bzw. Abgangslosgröße",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "LG2",
+        "bedeutung": "Abgangs- bzw. Zugangslosgröße",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "KGV",
+        "bedeutung": "kleinstes gemeinsames Vielfaches",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Nicht monoton – gleiche Losgrößen oder kleines gemeinsames Vielfaches wählen.",
+    "beispiel": {
+      "aufgabe": "Zugang LG1 = 20; Entnahme LG2 = 20 bzw. 40.",
+      "rechnung": "LG2 = 20: 20 − 400/20 = 0; LG2 = 40: 30 − 800/40 = 10",
+      "ergebnis": "0 bzw. 10 Stück"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formel 5.5",
+    "verwandt": [
+      "losbestand"
+    ]
+  },
+  {
+    "id": "sicherheitsbestand-prozent",
+    "name": "Sicherheitsbestand nach der Prozentmethode",
+    "kapitel": 5,
+    "abschnitt": "sicherheitsbestand",
+    "formel_text": "SB = Vm · ZIm · S = LG · S",
+    "formel_latex": "SB=V_m\\cdot ZI_m\\cdot S=LG\\cdot S",
+    "variablen": [
+      {
+        "symbol": "Vm",
+        "bedeutung": "mittlerer Verbrauch",
+        "einheit": "ME/d"
+      },
+      {
+        "symbol": "ZIm",
+        "bedeutung": "mittleres Zugangsintervall",
+        "einheit": "d"
+      },
+      {
+        "symbol": "S",
+        "bedeutung": "Sicherheitsfaktor",
+        "einheit": "%"
+      },
+      {
+        "symbol": "LG",
+        "bedeutung": "Losgröße",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Einfach, braucht Erfahrung. Konservativ: SBN,K = Vmax · ZIm − 2 · LB0 (Formel 5.6); statistisch über Standardabweichung (1σ ≈ 68,3 %, 2σ ≈ 95,4 %).",
+    "beispiel": null,
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formeln 5.6–5.9",
+    "verwandt": [
+      "sicherheitsbestand-quadratisch"
+    ]
+  },
+  {
+    "id": "sicherheitsbestand-quadratisch",
+    "name": "Gesamter Sicherheitsbestand (quadratische Zusammenführung)",
+    "kapitel": 5,
+    "abschnitt": "sicherheitsbestand",
+    "formel_text": "SB = √(SBN² + SBB² + SBL²)",
+    "formel_latex": "SB=\\sqrt{SB_N^2+SB_B^2+SB_L^2}",
+    "variablen": [
+      {
+        "symbol": "SBN",
+        "bedeutung": "Puffer für Nachfrageunsicherheit",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "SBB",
+        "bedeutung": "Puffer für Beschaffungs(zeit)unsicherheit",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "SBL",
+        "bedeutung": "Puffer für Liefermengenabweichung",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Alle drei Störungen gleichzeitig sind unwahrscheinlich; Addition wäre äußerst konservativ.",
+    "beispiel": {
+      "aufgabe": "SBN = 40, SBB = 30, SBL = 20.",
+      "rechnung": "√(1.600 + 900 + 400) = √2.900",
+      "ergebnis": "≈ 54 Stück (statt 90 addiert, −40 %)"
+    },
+    "quelle": "Folie Kap. 5 (eigenes Beispiel); Burggräf/Schuh 2021, Formel 5.10",
+    "verwandt": [
+      "sicherheitsbestand-prozent",
+      "durchschnittsbestand"
+    ]
+  },
+  {
+    "id": "durchschnittsbestand",
+    "name": "Durchschnittsbestand",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "formel_text": "DB = LB + SB",
+    "formel_latex": "DB=LB+SB",
+    "variablen": [
+      {
+        "symbol": "LB",
+        "bedeutung": "Losbestand",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "SB",
+        "bedeutung": "Sicherheitsbestand",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Maß für die Kapitalbindung.",
+    "beispiel": {
+      "aufgabe": "LG 200, SB 54.",
+      "rechnung": "100 + 54",
+      "ergebnis": "154 Stück"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formel 5.14",
+    "verwandt": [
+      "maximalbestand",
+      "losbestand"
+    ]
+  },
+  {
+    "id": "maximalbestand",
+    "name": "Maximalbestand",
+    "kapitel": 5,
+    "abschnitt": "bestandsplanung",
+    "formel_text": "verbrauchsorientiert: B0,max = 2 · LB + SB;  bedarfsorientiert: B1,max = max(LG1, ⌈LG1/LG2⌉ · LG2) + SB",
+    "formel_latex": "B_{0,max}=2\\,LB+SB,\\qquad B_{1,max}=\\max\\!\\left(LG_1,\\left\\lceil\\tfrac{LG_1}{LG_2}\\right\\rceil LG_2\\right)+SB",
+    "variablen": [
+      {
+        "symbol": "LB",
+        "bedeutung": "Losbestand",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "SB",
+        "bedeutung": "Sicherheitsbestand",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "LG1, LG2",
+        "bedeutung": "Zugangs- und Abgangslosgröße",
+        "einheit": "ME"
+      }
+    ],
+    "hinweise": "Maß für die Lagerfläche bzw. Lagerplätze.",
+    "beispiel": {
+      "aufgabe": "LG 200, SB 54 (verbrauchsorientiert).",
+      "rechnung": "2 · 100 + 54",
+      "ergebnis": "254 Stück"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formeln 5.15–5.16",
+    "verwandt": [
+      "durchschnittsbestand"
+    ]
+  },
+  {
+    "id": "andler-bestellmenge",
+    "name": "Wirtschaftliche Bestellmenge nach Andler (Logistik)",
+    "kapitel": 5,
+    "abschnitt": "bestellmengenplanung",
+    "formel_text": "LGopt = √( 2 · BT · CR / ((CL + CZ) · T) );  Kosten: KF = BT/LG · CR,  KL + KZ = LG/2 · (CL + CZ) · T",
+    "formel_latex": "LG_{opt}=\\sqrt{\\frac{2\\,B_T\\,C_R}{(C_L+C_Z)\\,T}}",
+    "variablen": [
+      {
+        "symbol": "BT",
+        "bedeutung": "Bedarf in der Periode T",
+        "einheit": "ME"
+      },
+      {
+        "symbol": "CR",
+        "bedeutung": "Kosten je Bestellung bzw. Rüstvorgang",
+        "einheit": "€"
+      },
+      {
+        "symbol": "CL",
+        "bedeutung": "Lagerkosten",
+        "einheit": "€/(Tag·ME)"
+      },
+      {
+        "symbol": "CZ",
+        "bedeutung": "Zinskosten",
+        "einheit": "€/(Tag·ME)"
+      },
+      {
+        "symbol": "T",
+        "bedeutung": "Periodenlänge",
+        "einheit": "Tage"
+      }
+    ],
+    "hinweise": "Im Optimum bestellfixe = Lagerkosten. Prämissen: Bedarf bekannt und konstant, gleiche Mengen, kontinuierlicher Abgang, keine Engpässe, kein SB, keine Rabatte. ±30 % kosten nur ca. 3–6 % mehr.",
+    "beispiel": {
+      "aufgabe": "BT = 12.000 Stück/Jahr, CR = 60 €, (CL + CZ)·T = 1,60 € je Stück und Jahr.",
+      "rechnung": "√(2·12.000·60/1,60) = √900.000",
+      "ergebnis": "≈ 949 Stück, ≈ 12,6 Bestellungen/Jahr, je ≈ 759 € bestellfix und Lager"
+    },
+    "quelle": "Folie Kap. 5 (eigenes Beispiel); Burggräf/Schuh 2021, Formeln 5.17–5.21",
+    "verwandt": [
+      "andler-losgroesse",
+      "dynamische-stueckkosten"
+    ]
+  },
+  {
+    "id": "milk-run-intervall",
+    "name": "Bereitstellungsintervall beim Milk-Run",
+    "kapitel": 5,
+    "abschnitt": "transportplanung",
+    "formel_text": "Bedarf wird übergeben (Kanban, s,Q): BI = MZ;  Logistiker trägt Material mit (T,S, JIS): BI = MZ / AL",
+    "formel_latex": "BI=MZ\\quad\\text{bzw.}\\quad BI=\\frac{MZ}{AL}",
+    "variablen": [
+      {
+        "symbol": "BI",
+        "bedeutung": "Bereitstellungsintervall",
+        "einheit": "min"
+      },
+      {
+        "symbol": "MZ",
+        "bedeutung": "Dauer eines Milk-Run-Zyklus",
+        "einheit": "min"
+      },
+      {
+        "symbol": "AL",
+        "bedeutung": "Anzahl der Logistiker",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Kürzeres Intervall: Route kürzen oder nach Bedarf fahren.",
+    "beispiel": {
+      "aufgabe": "Zyklus 45 min, Kanban (Bedarf wird übergeben).",
+      "rechnung": "BI = MZ",
+      "ergebnis": "45 min"
+    },
+    "quelle": "Folie Kap. 5; Burggräf/Schuh 2021, Formeln 5.24–5.25",
+    "verwandt": [
+      "kanban-kartenzahl"
+    ]
+  },
+  {
+    "id": "maschinenzahl-ressourcen",
+    "name": "Kapazitätsrechnung und Maschinenzahl (Kap. 6)",
+    "kapitel": 6,
+    "abschnitt": "voruntersuchung",
+    "formel_text": "Bedarf = Σ [n · tₛ + n · (tᵣ / LG)] / (NG · ZG);  Angebot = h/Schicht · Schichten/Tag · Tage/Jahr;  Maschinen = ⌈Bedarf / Angebot⌉",
+    "formel_latex": "\\text{Bedarf}=\\frac{\\sum\\left[n\\,t_s+n\\,\\frac{t_r}{LG}\\right]}{NG\\cdot ZG},\\quad M=\\left\\lceil\\frac{\\text{Bedarf}}{\\text{Angebot}}\\right\\rceil",
+    "variablen": [
+      {
+        "symbol": "n",
+        "bedeutung": "Stückzahl pro Jahr",
+        "einheit": "Stk/a"
+      },
+      {
+        "symbol": "tₛ",
+        "bedeutung": "Stückzeit",
+        "einheit": "h"
+      },
+      {
+        "symbol": "tᵣ",
+        "bedeutung": "Rüstzeit pro Los",
+        "einheit": "h"
+      },
+      {
+        "symbol": "LG",
+        "bedeutung": "Losgröße",
+        "einheit": "Stk"
+      },
+      {
+        "symbol": "NG",
+        "bedeutung": "Nutzungsgrad (Erfahrungswert)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "ZG",
+        "bedeutung": "Zeitgrad (Erfahrungswert)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Gleiche Logik wie Kap. 3 (Abb. 3.10). Erst Profilabgleich, dann Kapazität.",
+    "beispiel": {
+      "aufgabe": "n = 20.000, tₛ = 6 min, tᵣ = 60 min, LG = 500, NG 0,85, ZG 1,0; 8 h · 1 Schicht · 220 d.",
+      "rechnung": "Bearbeitung 2.000 h + Rüsten 40 h = 2.040 h; /0,85 = 2.400 h; Angebot 1.760 h; 2.400/1.760 = 1,36",
+      "ergebnis": "2 Maschinen (oder 1 Maschine in 2 Schichten, 68 % Auslastung)"
+    },
+    "quelle": "Folie Kap. 6 (eigenes Beispiel); Burggräf/Schuh 2021, Abb. 6.20",
+    "verwandt": [
+      "maschinenanzahl"
+    ]
+  },
+  {
+    "id": "personalbemessung",
+    "name": "Personalbemessung (Einsatz- und Bruttobedarf)",
+    "kapitel": 6,
+    "abschnitt": "aufgaben-und-personal",
+    "formel_text": "Einsatzbedarf = Σ (Arbeitsmenge · Zeit je Vorgang) / verfügbare Zeit je Person;  Bruttobedarf = Einsatzbedarf · (1 + Ausfallquote)",
+    "formel_latex": "P_E=\\frac{\\sum m_i\\,t_i}{T_{P}},\\qquad P_B=P_E\\,(1+q)",
+    "variablen": [
+      {
+        "symbol": "mᵢ",
+        "bedeutung": "Arbeitsmenge (Anzahl Vorgänge)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "tᵢ",
+        "bedeutung": "Zeit je Vorgang (REFA/MTM)",
+        "einheit": "h"
+      },
+      {
+        "symbol": "T_P",
+        "bedeutung": "verfügbare Zeit je Person",
+        "einheit": "h/a"
+      },
+      {
+        "symbol": "q",
+        "bedeutung": "Ausfall-/Reservequote",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Nettobedarf = Bruttobedarf − Bestand ± Zu-/Abgänge.",
+    "beispiel": {
+      "aufgabe": "12.000 Vorgänge à 9 min, 1.600 h je Person, Ausfallquote 12 %.",
+      "rechnung": "1.800 h / 1.600 h = 1,13; · 1,12",
+      "ergebnis": "≈ 1,26 Personen brutto"
+    },
+    "quelle": "Folie Kap. 6 (eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 6.2.2.2",
+    "verwandt": [
+      "kennzahlenmethode"
+    ]
+  },
+  {
+    "id": "kennzahlenmethode",
+    "name": "Kennzahlenmethode (Personalbedarf)",
+    "kapitel": 6,
+    "abschnitt": "aufgaben-und-personal",
+    "formel_text": "Bruttopersonalbedarf = erforderliche Arbeitsstunden / Arbeitsstunden je Beschäftigtem",
+    "formel_latex": "P_B=\\frac{h_{erf}}{h_{MA}}",
+    "variablen": [
+      {
+        "symbol": "h_erf",
+        "bedeutung": "erforderliche Arbeitsstunden pro Jahr",
+        "einheit": "h/a"
+      },
+      {
+        "symbol": "h_MA",
+        "bedeutung": "Jahresarbeitszeit je Beschäftigtem",
+        "einheit": "h/a"
+      }
+    ],
+    "hinweise": "Bei stabiler Relation, z. B. Stück je Arbeitsstunde.",
+    "beispiel": {
+      "aufgabe": "342.879 h erforderlich; nach Arbeitszeitverkürzung 1.610 h je Beschäftigtem (bisher 200 MA · 1.702 h).",
+      "rechnung": "342.879 / 1.610",
+      "ergebnis": "≈ 213 Beschäftigte (+13)"
+    },
+    "quelle": "Folie Kap. 6 (in Anlehnung an Tab. 6.3, vereinfacht)",
+    "verwandt": [
+      "personalbemessung"
+    ]
+  },
+  {
+    "id": "ordnungszahl",
+    "name": "Ordnungszahl (Handhabung)",
+    "kapitel": 6,
+    "abschnitt": "montagetechnik",
+    "formel_text": "Ordnungszahl = Orientierungsgrad / Positionierungsgrad (je 0–3)",
+    "formel_latex": "O = \\text{Orientierungsgrad}/\\text{Positionierungsgrad}",
+    "variablen": [
+      {
+        "symbol": "Orientierungsgrad",
+        "bedeutung": "0 (ungeordnet) bis 3 (voll orientiert)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Positionierungsgrad",
+        "bedeutung": "0 bis 3 (greifbereit positioniert)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Schüttgut 0/0, orientiert in der Rinne 3/2, greifbereit 3/3.",
+    "beispiel": null,
+    "quelle": "Folie Kap. 6; Burggräf/Schuh 2021, Abschn. 6.1.3.1, Abb. 6.8",
+    "verwandt": []
+  },
+  {
+    "id": "kostenvergleich-statisch",
+    "name": "Statischer Kostenvergleich",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "K = (I₀ − RW)/n + (I₀ + RW)/2 · i + K_B",
+    "formel_latex": "K=\\frac{I_0-RW}{n}+\\frac{I_0+RW}{2}\\,i+K_B",
+    "variablen": [
+      {
+        "symbol": "I₀",
+        "bedeutung": "Investition",
+        "einheit": "€"
+      },
+      {
+        "symbol": "RW",
+        "bedeutung": "Restwert",
+        "einheit": "€"
+      },
+      {
+        "symbol": "n",
+        "bedeutung": "Nutzungsdauer",
+        "einheit": "a"
+      },
+      {
+        "symbol": "i",
+        "bedeutung": "kalkulatorischer Zinssatz",
+        "einheit": "–"
+      },
+      {
+        "symbol": "K_B",
+        "bedeutung": "Betriebskosten pro Jahr",
+        "einheit": "€/a"
+      }
+    ],
+    "hinweise": "Abschreibung + kalkulatorische Zinsen auf das durchschnittlich gebundene Kapital + Betriebskosten; Voraussetzung gleiche Erlöse. Die Folie rechnet Zinsen auf (I₀ + RW)/2.",
+    "beispiel": {
+      "aufgabe": "Stapler 45.000 €, Restwert 5.000 € nach 8 Jahren, 5 %, Betrieb 2.500 €/a; Miete 60 Tage à 150 € + 12 · 100 €.",
+      "rechnung": "Kauf: 5.000 + 1.250 + 2.500 = 8.750 €/a; Miete: 9.000 + 1.200 = 10.200 €/a",
+      "ergebnis": "Kauf statisch günstiger"
+    },
+    "quelle": "Folie Kap. 6 (Musterlösung, Übungsdaten); Burggräf/Schuh 2021, Abschn. 6.3.5.1",
+    "verwandt": [
+      "kapitalwert",
+      "amortisation-statisch"
+    ]
+  },
+  {
+    "id": "rentabilitaet",
+    "name": "Rentabilität (statisch)",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "R = Gewinn vor Zinsen / durchschnittlich gebundenes Kapital",
+    "formel_latex": "R=\\frac{G+Z}{\\varnothing K}",
+    "variablen": [
+      {
+        "symbol": "G + Z",
+        "bedeutung": "Gewinn vor Zinsen pro Jahr",
+        "einheit": "€/a"
+      },
+      {
+        "symbol": "ØK",
+        "bedeutung": "durchschnittlich gebundenes Kapital",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Vergleich mit dem Vergleichszins; höchste Rendite wählen.",
+    "beispiel": null,
+    "quelle": "Folie Kap. 6; Burggräf/Schuh 2021, Abschn. 6.3.5.1",
+    "verwandt": [
+      "kostenvergleich-statisch"
+    ]
+  },
+  {
+    "id": "amortisation-statisch",
+    "name": "Statische Amortisationszeit",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "t_A = I₀ / Ø Rückfluss pro Jahr",
+    "formel_latex": "t_A=\\frac{I_0}{\\varnothing R}",
+    "variablen": [
+      {
+        "symbol": "I₀",
+        "bedeutung": "Investition",
+        "einheit": "€"
+      },
+      {
+        "symbol": "ØR",
+        "bedeutung": "durchschnittlicher jährlicher Rückfluss",
+        "einheit": "€/a"
+      }
+    ],
+    "hinweise": "Kurz = geringes Risiko; dynamisch (mit Abzinsung) länger.",
+    "beispiel": {
+      "aufgabe": "100.000 € Investition, 30.000 € Rückfluss pro Jahr (8 %).",
+      "rechnung": "100.000/30.000",
+      "ergebnis": "statisch 3,33 Jahre; dynamisch ≈ 4,03 Jahre"
+    },
+    "quelle": "Folie Kap. 6 (eigenes Beispiel); Burggräf/Schuh 2021, Abb. 6.40",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "kapitalwert",
+    "name": "Kapitalwert (Net Present Value)",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "C₀ = −I₀ + Σ (Eₜ − Aₜ) · (1 + i)⁻ᵗ;  bei gleichen Rückflüssen: C₀ = −I₀ + R · RBF,  RBF = ((1+i)ⁿ − 1) / (i · (1+i)ⁿ)",
+    "formel_latex": "C_0=-I_0+\\sum_{t=1}^{n}(E_t-A_t)(1+i)^{-t},\\qquad RBF=\\frac{(1+i)^n-1}{i(1+i)^n}",
+    "variablen": [
+      {
+        "symbol": "C₀",
+        "bedeutung": "Kapitalwert",
+        "einheit": "€"
+      },
+      {
+        "symbol": "I₀",
+        "bedeutung": "Anfangsinvestition",
+        "einheit": "€"
+      },
+      {
+        "symbol": "Eₜ − Aₜ",
+        "bedeutung": "Einzahlungsüberschuss im Jahr t",
+        "einheit": "€"
+      },
+      {
+        "symbol": "i",
+        "bedeutung": "Kalkulationszins",
+        "einheit": "–"
+      },
+      {
+        "symbol": "n",
+        "bedeutung": "Nutzungsdauer",
+        "einheit": "a"
+      },
+      {
+        "symbol": "RBF",
+        "bedeutung": "Rentenbarwertfaktor",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "C₀ > 0: Verzinsung über dem Kalkulationszins. Bei Konflikt mit dem internen Zinsfuß ist der Kapitalwert maßgeblich. Restwert am Ende mit (1+i)⁻ⁿ abzinsen.",
+    "beispiel": {
+      "aufgabe": "I₀ = 100.000 €, Rückfluss 30.000 €/a, 5 Jahre, i = 8 %.",
+      "rechnung": "RBF = 3,9927; Barwert = 30.000 · 3,9927 = 119.781 €",
+      "ergebnis": "C₀ = 19.781 € → lohnt sich"
+    },
+    "quelle": "Folie Kap. 6 (eigenes Beispiel); Burggräf/Schuh 2021, Abschn. 6.3.5.2, Formeln 6.1–6.2",
+    "verwandt": [
+      "endwert",
+      "annuitaet",
+      "interner-zinsfuss"
+    ]
+  },
+  {
+    "id": "endwert",
+    "name": "Endwert",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "Cₙ = C₀ · (1 + i)ⁿ",
+    "formel_latex": "C_n=C_0\\,(1+i)^n",
+    "variablen": [
+      {
+        "symbol": "Cₙ",
+        "bedeutung": "Endwert",
+        "einheit": "€"
+      },
+      {
+        "symbol": "C₀",
+        "bedeutung": "Kapitalwert",
+        "einheit": "€"
+      },
+      {
+        "symbol": "i",
+        "bedeutung": "Kalkulationszins",
+        "einheit": "–"
+      },
+      {
+        "symbol": "n",
+        "bedeutung": "Nutzungsdauer",
+        "einheit": "a"
+      }
+    ],
+    "hinweise": "Wert am Ende, liquiditätswirksam; gleiche Rangfolge wie der Kapitalwert.",
+    "beispiel": {
+      "aufgabe": "C₀ = 19.781 €, 8 %, 5 Jahre.",
+      "rechnung": "19.781 · 1,08⁵",
+      "ergebnis": "≈ 29.065 €"
+    },
+    "quelle": "Folie Kap. 6; Burggräf/Schuh 2021, Abb. 6.38",
+    "verwandt": [
+      "kapitalwert",
+      "annuitaet"
+    ]
+  },
+  {
+    "id": "annuitaet",
+    "name": "Annuität",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "A = C₀ · WGF,  WGF = i · (1+i)ⁿ / ((1+i)ⁿ − 1)",
+    "formel_latex": "A=C_0\\cdot\\frac{i(1+i)^n}{(1+i)^n-1}",
+    "variablen": [
+      {
+        "symbol": "A",
+        "bedeutung": "Annuität (gleicher Betrag pro Jahr)",
+        "einheit": "€/a"
+      },
+      {
+        "symbol": "WGF",
+        "bedeutung": "Wiedergewinnungsfaktor = 1/RBF",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "",
+    "beispiel": {
+      "aufgabe": "C₀ = 19.781 €, 8 %, 5 Jahre.",
+      "rechnung": "19.781 · 0,2505",
+      "ergebnis": "≈ 4.954 €/Jahr"
+    },
+    "quelle": "Folie Kap. 6; Burggräf/Schuh 2021, Abb. 6.39",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "interner-zinsfuss",
+    "name": "Interner Zinsfuß",
+    "kapitel": 6,
+    "abschnitt": "investitionsrechnung",
+    "formel_text": "0 = −I₀ + Σ (Eₜ − Aₜ) · (1 + r)⁻ᵗ  → r",
+    "formel_latex": "0=-I_0+\\sum_{t=1}^{n}(E_t-A_t)(1+r)^{-t}",
+    "variablen": [
+      {
+        "symbol": "r",
+        "bedeutung": "interner Zinsfuß (Rendite, bei der C₀ = 0)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "r > Kalkulationszins: lohnt. Rangfolge kann vom Kapitalwert abweichen – dann zählt der Kapitalwert.",
+    "beispiel": {
+      "aufgabe": "I₀ = 100.000 €, 30.000 €/a über 5 Jahre; Vergleich A (−1 €, +10 €) und B (−10 €, +30 €) bei 10 %.",
+      "rechnung": "r ≈ 15,2 % > 8 %; A: r = 900 %, C₀ = 8,09 €; B: r = 200 %, C₀ = 17,27 €",
+      "ergebnis": "B wählen (höherer Kapitalwert)"
+    },
+    "quelle": "Folie Kap. 6; Burggräf/Schuh 2021, Formel 6.3, Tab. 6.7",
+    "verwandt": [
+      "kapitalwert"
+    ]
+  },
+  {
+    "id": "logistikeffizienz",
+    "name": "Logistikeffizienz",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "Logistikeffizienz = Logistikleistung / Logistikkosten",
+    "formel_latex": "\\text{Logistikeffizienz}=\\frac{\\text{Logistikleistung}}{\\text{Logistikkosten}}",
+    "variablen": [
+      {
+        "symbol": "Logistikleistung",
+        "bedeutung": "Durchsatz, Durchlaufzeit, Termintreue",
+        "einheit": "–"
+      },
+      {
+        "symbol": "Logistikkosten",
+        "bedeutung": "Bestandskosten und Betriebskosten",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Übergeordnete Kennzahl zur Bewertung einer Steuerungskonfiguration. Die Auslastung ist bewusst keine eigene Zielgröße.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.1",
+    "verwandt": [
+      "durchlaufzeit-auftrag",
+      "termintreue",
+      "durchsatz-toc"
+    ]
+  },
+  {
+    "id": "durchlaufzeit-auftrag",
+    "name": "Durchlaufzeit eines Auftrags",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "ZDA = TAE − TAB",
+    "formel_latex": "ZDA=T_{AE}-T_{AB}",
+    "variablen": [
+      {
+        "symbol": "ZDA",
+        "bedeutung": "Durchlaufzeit des Auftrags",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TAE",
+        "bedeutung": "Bearbeitungsende des Auftrags",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TAB",
+        "bedeutung": "Bearbeitungsanfang des Auftrags (Freigabe)",
+        "einheit": "BKT"
+      }
+    ],
+    "hinweise": "BKT = Betriebskalendertage. Kenngröße ist die mittlere Durchlaufzeit der in einem Zeitraum fertiggestellten Aufträge.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.2",
+    "verwandt": [
+      "logistikeffizienz"
+    ]
+  },
+  {
+    "id": "termintreue",
+    "name": "Termintreue",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "TT = Anzahl Aufträge mit TA_UG ≤ TA ≤ TA_OG / Anzahl Aufträge · 100 %",
+    "formel_latex": "TT=\\frac{AnzAuf\\ (TA_{UG}\\le TA\\le TA_{OG})}{AnzAuf}\\cdot 100\\,\\%",
+    "variablen": [
+      {
+        "symbol": "AnzAuf",
+        "bedeutung": "Anzahl Aufträge im Zeitraum",
+        "einheit": "–"
+      },
+      {
+        "symbol": "TA",
+        "bedeutung": "Terminabweichung",
+        "einheit": "BKT"
+      },
+      {
+        "symbol": "TA_UG, TA_OG",
+        "bedeutung": "untere/obere Grenze der zulässigen Terminabweichung",
+        "einheit": "BKT"
+      }
+    ],
+    "hinweise": "Arten: Zugangs-, Abgangs-, relative Termintreue und Liefertreue (Kundenwunschtermin). Formel im Buch als Bild; hier aus dem Text rekonstruiert.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 7.3",
+    "verwandt": [
+      "logistikeffizienz",
+      "servicegrad"
+    ]
+  },
+  {
+    "id": "durchsatz-toc",
+    "name": "Durchsatz (Theory of Constraints)",
+    "kapitel": 7,
+    "abschnitt": "logistische-kenngroessen",
+    "formel_text": "Durchsatz = Nettoerlös − total variable Kosten der verkauften Produkte (je Zeitraum)",
+    "formel_latex": "D=E_{netto}-K_{var}",
+    "variablen": [
+      {
+        "symbol": "E_netto",
+        "bedeutung": "Nettoerlös der verkauften Produkte",
+        "einheit": "€"
+      },
+      {
+        "symbol": "K_var",
+        "bedeutung": "total variable Kosten (Material, Fremdbezug, Zölle, Transport)",
+        "einheit": "€"
+      }
+    ],
+    "hinweise": "Nicht verkaufte Produkte zählen als Bestand. Direkte Löhne und Gemeinkosten sind keine variablen Kosten.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 7.3.1.3",
+    "verwandt": [
+      "logistikeffizienz"
+    ]
+  },
+  {
+    "id": "kapazitaetsflexibilitaet",
+    "name": "Kapazitätsflexibilität",
+    "kapitel": 7,
+    "abschnitt": "entkopplungsmechanismen",
+    "formel_text": "Kapazitätsflexibilität = min(Betriebsmittelflexibilität; Mitarbeiterflexibilität)",
+    "formel_latex": "KF=\\min(KF_{BM};\\,KF_{MA})",
+    "variablen": [
+      {
+        "symbol": "KF_BM",
+        "bedeutung": "Kapazitätsflexibilität der Betriebsmittel",
+        "einheit": "–"
+      },
+      {
+        "symbol": "KF_MA",
+        "bedeutung": "Kapazitätsflexibilität der Mitarbeitenden",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Formel als Text im Buch formuliert. Jede Anpassung braucht eine Retardationszeit.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 7.2.2.3",
+    "verwandt": []
+  },
+  {
+    "id": "flaechennutzungsgrad",
+    "name": "Flächennutzungsgrad",
+    "kapitel": 8,
+    "abschnitt": "8-3-flaechenbedarfsplanung",
+    "formel_text": "Flächennutzungsgrad [%] = genutzte Fläche [m²] / insgesamt verfügbare Fläche [m²] · 100",
+    "formel_latex": "FNG=\\frac{A_{genutzt}}{A_{gesamt}}\\cdot 100\\,\\%",
+    "variablen": [
+      {
+        "symbol": "A_genutzt",
+        "bedeutung": "genutzte Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "A_gesamt",
+        "bedeutung": "insgesamt verfügbare Fläche",
+        "einheit": "m²"
+      }
+    ],
+    "hinweise": "Bewertungskriterium für das Werkslayout; ungenutzte Fläche wird oft zur Abstellfläche.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.2",
+    "verwandt": [
+      "flaechenkennzahl",
+      "total-traffic"
+    ]
+  },
+  {
+    "id": "total-traffic",
+    "name": "Transportaufwand (Total traffic)",
+    "kapitel": 8,
+    "abschnitt": "8-6-risikobetrachtung-und-bewertung",
+    "formel_text": "Total traffic = Σᵢ Σⱼ dᵢⱼ · vᵢⱼ",
+    "formel_latex": "TT=\\sum_{i=1}^{N}\\sum_{j=1}^{N} d_{ij}\\,v_{ij}",
+    "variablen": [
+      {
+        "symbol": "dᵢⱼ",
+        "bedeutung": "Abstand zwischen Maschine i und j",
+        "einheit": "m"
+      },
+      {
+        "symbol": "vᵢⱼ",
+        "bedeutung": "Transportvolumen zwischen i und j",
+        "einheit": "z. B. Transporte/Periode"
+      },
+      {
+        "symbol": "N",
+        "bedeutung": "Anzahl der Maschinen",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "Nach Afentakis et al. Im Buch wird dᵢⱼ für eine Ringanordnung als j − i bzw. N + j − i (für j < i) angegeben; Formel im Buch als Bild.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.3",
+    "verwandt": [
+      "flaechennutzungsgrad"
+    ]
+  },
+  {
+    "id": "tagesexpositionspegel",
+    "name": "Tages-Lärmexpositionspegel",
+    "kapitel": 8,
+    "abschnitt": "arbeitsumgebung",
+    "formel_text": "L_EX,8h = L_Aeq,T + 10 · lg(T / T_r)  dB(A),  T_r = 8 h",
+    "formel_latex": "L_{EX,8h}=L_{Aeq,T}+10\\,\\lg\\frac{T}{T_r}",
+    "variablen": [
+      {
+        "symbol": "L_Aeq,T",
+        "bedeutung": "zeitlicher Mittelwert des A-bewerteten Schalldruckpegels über T",
+        "einheit": "dB(A)"
+      },
+      {
+        "symbol": "T",
+        "bedeutung": "Expositionsdauer",
+        "einheit": "h"
+      },
+      {
+        "symbol": "T_r",
+        "bedeutung": "Bezugsdauer 8 h",
+        "einheit": "h"
+      }
+    ],
+    "hinweise": "Obere Auslöseschwelle 85 dB(A): Gehörschutz, Vorsorge, Lärmminderungsprogramm.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formel 8.1",
+    "verwandt": []
+  },
+  {
+    "id": "rlt-volumenstrom-schadstoff",
+    "name": "RLT-Volumenstrom aus Schadstoffbilanz",
+    "kapitel": 9,
+    "abschnitt": "raumlufttechnische-anlage",
+    "formel_text": "Bilanz: V̇_AU · C_AU + Ġ = V̇_AB · C_AB;  mit V̇_AU = V̇_AB = V̇ und C_AB = C_R:  V̇ = Ġ / (C_R − C_AU)",
+    "formel_latex": "\\dot V=\\frac{\\dot G}{C_R-C_{AU}}",
+    "variablen": [
+      {
+        "symbol": "V̇",
+        "bedeutung": "notwendiger Volumenstrom",
+        "einheit": "m³/h"
+      },
+      {
+        "symbol": "Ġ",
+        "bedeutung": "freigesetzter Schadstoffstrom",
+        "einheit": "mg/h"
+      },
+      {
+        "symbol": "C_R",
+        "bedeutung": "zulässige Raumluftkonzentration (AGW)",
+        "einheit": "mg/m³"
+      },
+      {
+        "symbol": "C_AU",
+        "bedeutung": "Konzentration der Außenluft (oft 0)",
+        "einheit": "mg/m³"
+      }
+    ],
+    "hinweise": "Formel 9.1 steht im Buch als Text; 9.2 ist ein Bild und hier aus 9.1 umgestellt (Mischlüftung, dichte Hülle). Es gilt der größere Volumenstrom aus Schadstoff- und Wärmelast.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formeln 9.1–9.2",
+    "verwandt": [
+      "rlt-volumenstrom-waerme"
+    ]
+  },
+  {
+    "id": "rlt-volumenstrom-waerme",
+    "name": "RLT-Volumenstrom aus Wärmelast",
+    "kapitel": 9,
+    "abschnitt": "raumlufttechnische-anlage",
+    "formel_text": "Δϑ = ϑ_AB − ϑ_ZU;  V̇ = Q̇_K / (c · ρ · Δϑ)",
+    "formel_latex": "\\dot V=\\frac{\\dot Q_K}{c\\,\\rho\\,\\Delta\\vartheta},\\quad \\Delta\\vartheta=\\vartheta_{AB}-\\vartheta_{ZU}",
+    "variablen": [
+      {
+        "symbol": "V̇",
+        "bedeutung": "Volumenstrom der RLT-Anlage",
+        "einheit": "m³/s"
+      },
+      {
+        "symbol": "Q̇_K",
+        "bedeutung": "Kühllast (innere Wärmelasten)",
+        "einheit": "W"
+      },
+      {
+        "symbol": "c",
+        "bedeutung": "spezifische Wärmekapazität der Luft",
+        "einheit": "J/(kg·K)"
+      },
+      {
+        "symbol": "ρ",
+        "bedeutung": "Dichte der Luft",
+        "einheit": "kg/m³"
+      },
+      {
+        "symbol": "Δϑ",
+        "bedeutung": "Temperaturdifferenz Abluft − Zuluft",
+        "einheit": "K"
+      }
+    ],
+    "hinweise": "Formeln im Buch als Bild; Variablenliste aus dem Buch, Zusammenhang daraus rekonstruiert. Wärmeabgabe je Person ca. 100–250 W (VDI 3802).",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Formeln 9.3–9.4",
+    "verwandt": [
+      "rlt-volumenstrom-schadstoff"
+    ]
+  },
+  {
+    "id": "anlaufkurve-potenz",
+    "name": "Anlaufkurve als Potenzfunktion",
+    "kapitel": 10,
+    "abschnitt": "anlaufkurve",
+    "formel_text": "Yᵢ = α · xᵢ^β",
+    "formel_latex": "Y_i=\\alpha\\,x_i^{\\beta}",
+    "variablen": [
+      {
+        "symbol": "Yᵢ",
+        "bedeutung": "Outputmenge im Zeitraum i",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "xᵢ",
+        "bedeutung": "Anzahl Zeiträume nach Produktionsbeginn",
+        "einheit": "–"
+      },
+      {
+        "symbol": "α",
+        "bedeutung": "Output im ersten Zeitraum (Funktionswert bei x = 1)",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "β",
+        "bedeutung": "Anlaufexponent (Steigung)",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "β aus vergangenen ähnlichen Anläufen schätzen; Steigung wächst mit α und β.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abb. 10.8",
+    "verwandt": [
+      "anlaufkurve-s"
+    ]
+  },
+  {
+    "id": "anlaufkurve-s",
+    "name": "Anlaufkurve als S-Funktion",
+    "kapitel": 10,
+    "abschnitt": "anlaufkurve",
+    "formel_text": "Bereich I: Yᵢ = α_I · (xᵢ + c)^β_I;  Bereich II: Yᵢ = α_II · xᵢ^β_II",
+    "formel_latex": "Y_i=\\alpha_I(x_i+c)^{\\beta_I}\\ \\text{(I)},\\qquad Y_i=\\alpha_{II}\\,x_i^{\\beta_{II}}\\ \\text{(II)}",
+    "variablen": [
+      {
+        "symbol": "c",
+        "bedeutung": "Konstante (bei Monaten 1–10)",
+        "einheit": "–"
+      },
+      {
+        "symbol": "α_I",
+        "bedeutung": "Output im ersten Zeitraum",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "α_II",
+        "bedeutung": "Output im ersten Zeitraum von Bereich II",
+        "einheit": "Stück"
+      },
+      {
+        "symbol": "β_I, β_II",
+        "bedeutung": "Anlaufexponenten",
+        "einheit": "–"
+      }
+    ],
+    "hinweise": "In der Praxis typischer Verlauf (Stanford-Kurve): erst flach (Erprobung), dann steil (Lernen), dann Abflachen vor der Kammlinie.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abb. 10.9",
+    "verwandt": [
+      "anlaufkurve-potenz"
+    ]
+  },
+  {
+    "id": "beleuchtungsstaerke",
+    "name": "Beleuchtungsstärke",
+    "kapitel": 8,
+    "abschnitt": "arbeitsumgebung",
+    "formel_text": "E = Φ / A  [lx];  Leuchtdichte L = I / A",
+    "formel_latex": "E=\\frac{\\Phi}{A}",
+    "variablen": [
+      {
+        "symbol": "E",
+        "bedeutung": "Beleuchtungsstärke",
+        "einheit": "lx"
+      },
+      {
+        "symbol": "Φ",
+        "bedeutung": "Lichtstrom",
+        "einheit": "lm"
+      },
+      {
+        "symbol": "A",
+        "bedeutung": "beleuchtete Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "I",
+        "bedeutung": "Lichtstärke",
+        "einheit": "cd"
+      }
+    ],
+    "hinweise": "Richtwerte: Verkehrswege/Sanitär 50–100 lx, Büro/Maschinen/Montage ca. 250–500 lx, Mess- und Prüfplätze 750–1000 lx.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 8.5.1.2",
+    "verwandt": [
+      "tagesexpositionspegel"
+    ]
+  },
+  {
+    "id": "grundflaechenzahl",
+    "name": "Grundflächenzahl (GRZ)",
+    "kapitel": 9,
+    "abschnitt": "einflussfaktoren-auf-das-gebaeude",
+    "formel_text": "GRZ = bebaute Fläche / Grundstücksfläche",
+    "formel_latex": "GRZ=\\frac{A_{bebaut}}{A_{Grundstück}}",
+    "variablen": [
+      {
+        "symbol": "A_bebaut",
+        "bedeutung": "bebaute Fläche",
+        "einheit": "m²"
+      },
+      {
+        "symbol": "A_Grundstück",
+        "bedeutung": "Grundstücksfläche",
+        "einheit": "m²"
+      }
+    ],
+    "hinweise": "Legt die maximale Bebauungsdichte fest (Bebauungsplan); zusammen mit Geschossflächenzahl, Abstandsflächen, Baulinien und Baugrenzen.",
+    "beispiel": null,
+    "quelle": "Burggräf/Schuh 2021, Abschn. 9.1.2.1",
+    "verwandt": [
+      "flaechennutzungsgrad"
+    ]
+  }
+]
