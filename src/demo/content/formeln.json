@@ -1,0 +1,40 @@
+[
+  {
+    "id": "return-on-planning", "name": "Return on Planning", "kapitel": 1, "abschnitt": "return-on-planning",
+    "formel_text": "ROP = PM / PK mit PM = PN_abs − PK",
+    "formel_latex": "ROP = \\frac{PM}{PK}, \\quad PM = PN_{abs} - PK, \\quad PN_{abs} = N_0 \\cdot \\frac{PK}{PK + \\sum X_i + \\sum I_i}",
+    "variablen": [
+      { "symbol": "PK", "bedeutung": "Planungskosten = E · G + Z", "einheit": "€" },
+      { "symbol": "N₀", "bedeutung": "abgezinster Projektnutzen", "einheit": "€" },
+      { "symbol": "X, I", "bedeutung": "andere Planungsleistungen, Investitionen", "einheit": "€" }
+    ],
+    "hinweise": "ROP > 0: Planung hat sich gelohnt.",
+    "beispiel": { "aufgabe": "PK = 120.000 €, N₀ = 5 Mio. €, PK + ΣX + ΣI = 2 Mio. €", "rechnung": "PN = 5.000.000 · 120.000 / 2.000.000 = 300.000; PM = 180.000; ROP = 180.000 / 120.000", "ergebnis": "ROP = 1,5" },
+    "quelle": "Folien Kap. 1", "verwandt": []
+  },
+  {
+    "id": "maschinenanzahl", "name": "Maschinenanzahl", "kapitel": 3, "abschnitt": "",
+    "formel_text": "m = T_K* / T_V (aufrunden)",
+    "formel_latex": "T_K = z \\left(\\frac{t_r}{z_L} + t_e\\right), \\quad T_K^* = \\frac{T_K}{z_G \\cdot k_N}, \\quad m = \\left\\lceil \\frac{T_K^*}{T_S \\cdot z_S \\cdot z_{da}} \\right\\rceil",
+    "variablen": [
+      { "symbol": "z", "bedeutung": "Stückzahl pro Jahr", "einheit": "Stk/a" },
+      { "symbol": "z_G, k_N", "bedeutung": "Zeitgrad, Nutzungsgrad", "einheit": "–" }
+    ],
+    "hinweise": "Das Schichtmodell ist ein starker Hebel.",
+    "beispiel": { "aufgabe": "z = 12.000, z_L = 200, t_r = 90 min, t_e = 12 min, 2 Schichten", "rechnung": "T_K = 2.490 h/a; T_K* = 3.162 h/a; T_V = 3.750 h/a", "ergebnis": "0,84 → 1 Maschine" },
+    "quelle": "Folien Kap. 3", "verwandt": []
+  },
+  {
+    "id": "andler-losgroesse", "name": "Andler-Losgröße", "kapitel": 4, "abschnitt": "",
+    "formel_text": "x_opt = √(2 · B · A / k_L)",
+    "formel_latex": "x_{opt} = \\sqrt{\\frac{2 \\cdot B \\cdot A}{k_L}}",
+    "variablen": [
+      { "symbol": "B", "bedeutung": "Bedarf pro Jahr", "einheit": "Stk/a" },
+      { "symbol": "A", "bedeutung": "losfixe Kosten", "einheit": "€" },
+      { "symbol": "k_L", "bedeutung": "Lager- und Zinskosten je Stück und Jahr", "einheit": "€/(Stk·a)" }
+    ],
+    "hinweise": "Flache Kostenkurve: ½ bis 2 x_opt kosten nur bis zu 25 % mehr.",
+    "beispiel": { "aufgabe": "B = 4.800, A = 120 €, k_L = 2 €", "rechnung": "√(2 · 4.800 · 120 / 2)", "ergebnis": "≈ 760 Stück" },
+    "quelle": "Folien Kap. 4", "verwandt": []
+  }
+]

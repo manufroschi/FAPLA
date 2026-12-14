@@ -1,0 +1,29 @@
+{
+  "kapitel": 1,
+  "titel": "Einführung: Grundlagen, Vorgehen, Zielsystem",
+  "quelle": "Demo-Daten zum Testen der Website",
+  "lernziele": [
+    { "id": "lz1-1", "text": "Erklären, warum Fabrikplanung eine komplexe Planungsaufgabe ist" },
+    { "id": "lz1-2", "text": "Die Planungsgrundfälle kennen" }
+  ],
+  "karten": [
+    { "id": "k1-001", "frage": "Was ist Planung im Sinne der Fabrikplanung?", "antwort": "Die gedankliche Vorwegnahme der künftigen Realität – der Entwurf eines anforderungsgerechten Plans (Soll-Zustand zum Zeitpunkt t1).", "typ": "begriff", "themen": ["planung"], "lernziel": "lz1-1", "formeln": [], "folie": 9, "ergaenzung": false },
+    { "id": "k1-002", "frage": "Nenne die Planungsgrundfälle.", "antwort": "Neuplanung (Greenfield) sowie Umplanung (Brownfield) mit Umgestaltung, Erweiterung, Rückbau und Revitalisierung.", "typ": "begriff", "themen": ["planungsgrundfaelle"], "lernziel": "lz1-2", "formeln": [], "folie": 11, "ergaenzung": false },
+    { "id": "k1-003", "frage": "Warum ist eine Umplanung oft komplexer als eine Neuplanung?", "antwort": "Aus der Menge der Veränderung folgt nicht die Komplexität: Gewachsene Strukturen und bestehende Restriktionen erschweren die Umplanung.", "typ": "konzept", "themen": ["planungsgrundfaelle"], "lernziel": "lz1-2", "formeln": [], "folie": 15, "ergaenzung": false },
+    { "id": "k1-004", "frage": "Was ist der Kerngedanke des Aachener Modells?", "antwort": "Planungsaufgaben werden in Module mit definierten Ein- und Ausgängen gekapselt und je Projekt passend konfiguriert; agiles statt starres Vorgehen.", "typ": "konzept", "themen": ["aachener-modell"], "lernziel": "lz1-1", "formeln": [], "folie": 52, "ergaenzung": false },
+    { "id": "k1-005", "frage": "Wann ist ROP > 0 und was bedeutet das?", "antwort": "Wenn der Planungsmehrwert PM positiv ist, also der zurechenbare Planungsnutzen die Planungskosten übersteigt. Die Planung hat sich gelohnt.", "typ": "rechnung", "themen": ["aachener-modell"], "lernziel": "lz1-1", "formeln": ["return-on-planning"], "folie": 55, "ergaenzung": false },
+    { "id": "k1-006", "frage": "Nenne die vier Zielkonflikte der Fabrikplanung.", "antwort": "Flexibilität vs. Effizienz, Verfügbarkeit vs. Auslastung, Scope vs. Scale, Redundanz vs. Komplementarität.", "typ": "begriff", "themen": ["zielkonflikte"], "lernziel": "lz1-1", "formeln": [], "folie": 88, "ergaenzung": false }
+  ],
+  "aufgaben": [
+    { "id": "a1-01", "typ": "zuordnung", "titel": "Zielkonflikte: Pol und Gegenpol", "aufgabe": "Ordne jedem Pol seinen Gegenpol zu.", "themen": ["zielkonflikte"], "folie": 88, "herkunft": "folie-beispiel", "ergaenzung": false,
+      "paare": [ { "links": "Flexibilität", "rechts": "Effizienz" }, { "links": "Verfügbarkeit", "rechts": "Auslastung" }, { "links": "Scope", "rechts": "Scale" }, { "links": "Redundanz", "rechts": "Komplementarität" } ] },
+    { "id": "a1-02", "typ": "reihenfolge", "titel": "Phasen des phasenorientierten Vorgehens", "aufgabe": "Bringe die Phasen in die richtige Reihenfolge.", "themen": ["phasenmodell"], "folie": 44, "herkunft": "folie-beispiel", "ergaenzung": false,
+      "elemente": ["Vorbereitung", "Strukturplanung", "Detailplanung", "Ausführungsplanung und Ausführung"] },
+    { "id": "a1-03", "typ": "multiple-choice", "titel": "Grundfall Brownfield", "aufgabe": "Welche Planungsgrundfälle gehören zur Umplanung (Brownfield)?", "themen": ["planungsgrundfaelle"], "folie": 11, "herkunft": "neu", "ergaenzung": false,
+      "optionen": ["Neubau", "Umgestaltung", "Erweiterung", "Revitalisierung"], "korrekt": [1, 2, 3], "erklaerung": "Nur der Neubau ist Neuplanung auf der grünen Wiese." },
+    { "id": "a1-04", "typ": "wahr-falsch", "titel": "Aussagen zur Planung", "aufgabe": "Wahr oder falsch?", "themen": ["planung"], "folie": 15, "herkunft": "neu", "ergaenzung": false,
+      "aussagen": [ { "aussage": "Viel Veränderung bedeutet immer viel Komplexität.", "korrekt": false, "begruendung": "Gewachsene Strukturen machen gerade kleine Umplanungen oft schwierig." }, { "aussage": "Planung lohnt sich nur, wenn der Return on Planning positiv ist.", "korrekt": true, "begruendung": "ROP > 0: Mehrwert größer als Aufwand." } ] },
+    { "id": "a1-05", "typ": "rechnung", "titel": "Maschinenanzahl bei einer Schicht", "aufgabe": "Wie viele Maschinen braucht man bei einer Schicht?", "themen": [], "formeln": ["maschinenanzahl"], "folie": 55, "herkunft": "folie-beispiel", "ergaenzung": false,
+      "gegeben": [ { "groesse": "T_K*", "wert": "3.162 h/a" }, { "groesse": "T_V (1 Schicht)", "wert": "7,5 · 1 · 250 = 1.875 h/a" } ], "gesucht": "Maschinenanzahl m", "loesungsweg": ["m = 3.162 / 1.875 = 1,69", "aufrunden"], "ergebnis": "2 Maschinen" }
+  ]
+}

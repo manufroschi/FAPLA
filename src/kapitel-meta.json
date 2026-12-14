@@ -1,0 +1,90 @@
+[
+  {
+    "nr": 1,
+    "titel": "Einführung: Grundlagen, Vorgehen, Zielsystem",
+    "termin": "T2",
+    "status": "inhalt",
+    "lernziele": [
+      "Erklären, warum Fabrikplanung eine komplexe Planungsaufgabe ist",
+      "Die Planungsgrundfälle kennen und die Halle einordnen",
+      "Eine Fabrik als System beschreiben: Ebenen, Funktionen, Objekte",
+      "Phasenorientiertes Vorgehen und Aachener Modell unterscheiden",
+      "Den Return on Planning erklären",
+      "Die vier Zielkonflikte kennen und eine Fabrik darin positionieren"
+    ]
+  },
+  {
+    "nr": 2,
+    "titel": "Standortplanung",
+    "termin": "T3",
+    "status": "geplant",
+    "lernziele": [
+      "Standortwahl und Standortstrukturplanung unterscheiden",
+      "Motive für Standortentscheidungen und Formen der Wertschöpfungsverteilung kennen",
+      "Eine Make-or-Buy-Entscheidung strukturieren",
+      "Aus einer Anforderungsliste ein Standortanforderungsprofil ableiten",
+      "Globale, regionale und lokale Standortfaktoren kennen",
+      "Standorte über Vor-, Grob- und Feinauswahl bewerten, z. B. mit einer Nutzwertanalyse"
+    ]
+  },
+  {
+    "nr": 3,
+    "titel": "Dimensionierung und Strukturierung",
+    "termin": "T4",
+    "status": "geplant",
+    "lernziele": [
+      "Dimensionierung und Strukturierung unterscheiden und einordnen",
+      "Ein Produktionsprogramm unter Unsicherheit mit Szenarien und Korridoren planen",
+      "Verfahren der Bedarfsermittlung sowie ABC- und XYZ-Analyse kennen",
+      "Den Kapazitätsbedarf berechnen und daraus die Maschinenanzahl ableiten",
+      "Ansätze und Prinzipien der Produktionssegmentierung kennen",
+      "Fertigungs- und Montageformen auswählen, z. B. über den Kooperationsgrad"
+    ]
+  },
+  {
+    "nr": 4,
+    "titel": "Produktionsprozessplanung",
+    "termin": "T5",
+    "status": "geplant",
+    "lernziele": [
+      "Die vier Ziele der Produktionsprozessplanung und ihre Konflikte kennen",
+      "Eine Produktionsaufgabe analysieren und Teilefamilien bilden",
+      "Fertigungsverfahren nach DIN 8580 zuordnen und Technologieketten bilden",
+      "Vorgabezeiten aufbauen und einen Arbeitsplan erstellen",
+      "Wirtschaftliche Losgrößen bestimmen",
+      "Einen Vorranggraphen aufstellen und eine Montage austakten"
+    ]
+  },
+  {
+    "nr": 5,
+    "titel": "Produktionslogistik",
+    "termin": "T6",
+    "status": "geplant",
+    "lernziele": [
+      "Die Ziele der Materialbereitstellung und ihre Zielkonflikte kennen",
+      "Verbrauchs- und bedarfsorientierte Verfahren unterscheiden und zuordnen",
+      "Die Zahl der Kanban-Karten berechnen",
+      "Material nach ABC und XYZ klassifizieren",
+      "Losbestand, Sicherheitsbestand und Maximalbestand bestimmen",
+      "Eine wirtschaftliche Bestellmenge berechnen und einordnen"
+    ]
+  },
+  {
+    "nr": 6,
+    "titel": "Fertigungsmittel und Personal (Ressourcenplanung)",
+    "termin": "T7",
+    "status": "geplant",
+    "lernziele": [
+      "Die vier Ressourcengruppen und ihre Schnittstellen zur Fabrik kennen",
+      "Aufstellarten von Werkzeugmaschinen begründet zuordnen",
+      "Die Zahl benötigter Maschinen aus einer Kapazitätsrechnung bestimmen",
+      "Den Personalbedarf quantitativ und qualitativ ermitteln",
+      "Lasten- und Pflichtenheft unterscheiden",
+      "Statische und dynamische Investitionsrechnungen anwenden"
+    ]
+  },
+  { "nr": 7, "titel": "Produktionssteuerung", "termin": "T8", "status": "fehlt", "lernziele": [] },
+  { "nr": 8, "titel": "Layoutplanung", "termin": "T9", "status": "fehlt", "lernziele": [] },
+  { "nr": 9, "titel": "Infrastrukturplanung (Gebäude, TGA)", "termin": "T10", "status": "fehlt", "lernziele": [] },
+  { "nr": 10, "titel": "Anlaufmanagement", "termin": "T11", "status": "fehlt", "lernziele": [] }
+]
